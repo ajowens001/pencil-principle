@@ -1,0 +1,2 @@
+# never-trust-microsoft-or-GitHubCoPilot-to-respect-privacy-and-maintain-their-honor
+nuff said to infer nuff about questionable practices and disgusting examples of human greed and other behavior that makes me want to remove myself from the world that allowed this species to continue, in any way possible, to escape this despicable mess created by greedy, dishonorable, unimaginative and uninspired employees/boss leveraging AI for it
