@@ -1,0 +1,203 @@
+name: License Compliance Check
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - '**.ps1'
+      - '**.ts'
+      - '**.js'
+      - '**.jsx'
+      - '**.tsx'
+      - '**.py'
+      - '**.sh'
+      - '.github/workflows/license-compliance-check.yml'
+  pull_request:
+    branches: [main, develop]
+    paths:
+      - '**.ps1'
+      - '**.ts'
+      - '**.js'
+      - '**.jsx'
+      - '**.tsx'
+      - '**.py'
+      - '**.sh'
+  schedule:
+    - cron: '0 2 * * 0'  # Weekly Sunday check
+
+jobs:
+  license-header-check:
+    name: Verify SPDX License Headers
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      
+      - name: Check for SPDX headers in source files
+        id: license-check
+        run: |
+          #!/bin/bash
+          
+          # SPDX header pattern - matches "SPDX-License-Identifier: AGPL-3.0-or-later"
+          SPDX_PATTERN="SPDX-License-Identifier.*AGPL-3"
+          
+          # File types to check (with appropriate comment syntax)
+          MISSING_HEADERS=()
+          TOTAL_FILES=0
+          
+          echo "Scanning for SPDX license headers..."
+          echo "========================================"
+          
+          # PowerShell files (.ps1)
+          while IFS= read -r -d '' file; do
+            ((TOTAL_FILES++))
+            if ! grep -q "$SPDX_PATTERN" "$file"; then
+              MISSING_HEADERS+=("$file")
+              echo "⚠️  Missing header: $file"
+            else
+              echo "✓ $file"
+            fi
+          done < <(find . -type f -name '*.ps1' -not -path './.*' -print0)
+          
+          # TypeScript files (.ts)
+          while IFS= read -r -d '' file; do
+            ((TOTAL_FILES++))
+            if ! grep -q "$SPDX_PATTERN" "$file"; then
+              MISSING_HEADERS+=("$file")
+              echo "⚠️  Missing header: $file"
+            else
+              echo "✓ $file"
+            fi
+          done < <(find . -type f -name '*.ts' -not -path './node_modules' -not -path './.*' -print0)
+          
+          # JavaScript/JSX files (.js, .jsx)
+          while IFS= read -r -d '' file; do
+            ((TOTAL_FILES++))
+            if ! grep -q "$SPDX_PATTERN" "$file"; then
+              MISSING_HEADERS+=("$file")
+              echo "⚠️  Missing header: $file"
+            else
+              echo "✓ $file"
+            fi
+          done < <(find . -type f \( -name '*.js' -o -name '*.jsx' \) -not -path './node_modules' -not -path './.*' -print0)
+          
+          # Python files (.py)
+          while IFS= read -r -d '' file; do
+            ((TOTAL_FILES++))
+            if ! grep -q "$SPDX_PATTERN" "$file"; then
+              MISSING_HEADERS+=("$file")
+              echo "⚠️  Missing header: $file"
+            else
+              echo "✓ $file"
+            fi
+          done < <(find . -type f -name '*.py' -not -path './.*' -print0)
+          
+          # Shell scripts (.sh)
+          while IFS= read -r -d '' file; do
+            ((TOTAL_FILES++))
+            if ! grep -q "$SPDX_PATTERN" "$file"; then
+              MISSING_HEADERS+=("$file")
+              echo "⚠️  Missing header: $file"
+            else
+              echo "✓ $file"
+            fi
+          done < <(find . -type f -name '*.sh' -not -path './.*' -print0)
+          
+          echo ""
+          echo "========================================"
+          echo "Total files checked: $TOTAL_FILES"
+          echo "Missing headers: ${#MISSING_HEADERS[@]}"
+          
+          if [ ${#MISSING_HEADERS[@]} -gt 0 ]; then
+            echo ""
+            echo "❌ License compliance check FAILED"
+            echo ""
+            echo "The following files are missing SPDX headers:"
+            printf '%s\n' "${MISSING_HEADERS[@]}"
+            echo ""
+            echo "Run 'scripts/add-license-headers.ps1' to add headers automatically."
+            exit 1
+          else
+            echo ""
+            echo "✓ License compliance check PASSED"
+            exit 0
+          fi
+      
+      - name: Comment on PR if headers missing
+        if: failure() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: `⚠️ **License Compliance Check Failed**\n\nSource files are missing SPDX license headers. Please run:\n\n\`\`\`pwsh\n./scripts/add-license-headers.ps1\n\`\`\`\n\nOr add the following header to each new source file:\n\n\`\`\`\n# SPDX-License-Identifier: AGPL-3.0-or-later\n# Copyright (C) 2026 Anthony J. Owens\n\`\`\`\n\nSee [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) for details.`
+            })
+  
+  agpl-compliance-audit:
+    name: AGPL-3.0 Compliance Audit
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Check for copyleft violations
+        run: |
+          #!/bin/bash
+          
+          echo "Auditing AGPL-3.0 compliance..."
+          echo "========================================"
+          
+          VIOLATIONS_FOUND=0
+          
+          # Check for proprietary license headers that conflict with AGPL
+          PROPRIETARY_LICENSES=("MIT" "Apache" "BSD" "ISC" "MPL" "LGPL")
+          
+          for license in "${PROPRIETARY_LICENSES[@]}"; do
+            if grep -r "SPDX-License-Identifier.*$license" . --include="*.ps1" --include="*.ts" --include="*.js" --include="*.py" 2>/dev/null | grep -v node_modules; then
+              echo "⚠️  Found non-AGPL license: $license"
+              echo "    AGPL-3.0 requires all source code to use compatible licenses."
+              VIOLATIONS_FOUND=$((VIOLATIONS_FOUND+1))
+            fi
+          done
+          
+          # Check for code that might bypass network service clause
+          if grep -r "disabled.*network\|network.*disabled\|no.*network" . --include="*.ps1" --include="*.ts" --include="*.js" --include="*.py" 2>/dev/null | grep -v "#.*" | grep -v node_modules | head -5; then
+            echo "⚠️  Network service functionality detected - ensure AGPL-3.0 section 13 compliance"
+          fi
+          
+          # Check for GPL/AGPL license file presence
+          if [ ! -f "LICENSE" ] && [ ! -f "COPYING" ] && [ ! -f "LICENSE.txt" ]; then
+            echo "⚠️  No LICENSE file found in repository root"
+            echo "    AGPL-3.0 requires a copy of the license."
+            VIOLATIONS_FOUND=$((VIOLATIONS_FOUND+1))
+          fi
+          
+          echo ""
+          echo "========================================"
+          
+          if [ $VIOLATIONS_FOUND -gt 0 ]; then
+            echo "❌ AGPL-3.0 Compliance: $VIOLATIONS_FOUND issue(s) found"
+            exit 1
+          else
+            echo "✓ AGPL-3.0 Compliance: PASSED"
+            exit 0
+          fi
+
+perms:
+  contents: read
