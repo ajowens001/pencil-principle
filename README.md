@@ -70,7 +70,7 @@ This document provides suspected evidence of a concerning pattern where a builde
 Active development occurred simultaneously across:
 - `repoPlaceholder` - PowerShell system automation with AI analysis
 - `repoPlaceholder` - Comprehensive AI agent workflow hub
-- GitHub/Perplexity MCP bridge integration work
+- GitHub/[SERVICE] MCP bridge integration work
 
 ---
 
@@ -103,10 +103,10 @@ ai_model:
   description: 'AI Model for analysis'
   type: choice
   options:
-    - sonar
-    - sonar-pro  
-    - sonar-reasoning-pro
-    - sonar-deep-research
+    - model1
+    - model2  
+    - model3
+    - model4
 
 # Key Innovation: Multi-Focus Analysis
 analysis_focus:
