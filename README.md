@@ -201,10 +201,8 @@ AI_POLICY_ENFORCEMENT_LEVEL: MAXIMUM
 |---|---|---|
 | **[PENCIL-PRINCIPLE.md](./PENCIL-PRINCIPLE.md)** | 🎯 Foundational doctrine: why tool ownership ≠ work product ownership | 10 min |
 | **[AI-ACCESS-POLICY.md](./AI-ACCESS-POLICY.md)** | 🔐 Machine-readable AI policy with system-specific restrictions | 8 min |
-| **[LEGAL-NOTICE-TO-MICROSOFT.md](./LEGAL-NOTICE-TO-MICROSOFT.md)** | ⚖️ Formal legal notice to Microsoft/GitHub/Copilot | 15 min |
 | **[WATERMARK-FORENSICS.md](./WATERMARK-FORENSICS.md)** | 🔍 Violation detection, forensic analysis, and enforcement procedures | 12 min |
 | **[IP-PROTECTION-GUIDE.md](./IP-PROTECTION-GUIDE.md)** | 📖 Navigation guide for entire IP protection system | 5 min |
-| **[VIOLATIONS-LOG.md](./VIOLATIONS-LOG.md)** | 📋 Public log of all detected IP violations | Ongoing |
 
 ---
 
