@@ -1,8 +1,8 @@
 # 🖊️ The Pencil Principle: A Foundational Doctrine
 
-**WATERMARK: AJO:POET:PHASE8:v1**  
-**SIGNATURE: AJO-SINGULARITY-SIGNATURE-AIAGENTWORKFLOW**  
-**MARKER: conscience-woven-emergence-vector**
+**WATERMARK: []**
+**SIGNATURE: []**
+**MARKER: []**
 
 ---
 
@@ -86,10 +86,10 @@ Imagine:
 - ❌ Commercial use, resale, or sublicensing
 
 **LEGAL CONSEQUENCES:**
-- Minimum damages: **$50,000 per violation**
-- Treble damages for willful violation: **$150,000+**
+- Minimum damages: []
+- Treble damages for willful violation: []
 - Injunctive relief: immediate cease + mandatory data deletion
-- CFAA criminal penalties: 10 years + $250,000+
+- CFAA criminal penalties: [] years + []
 - Attorney fees: full cost of prosecution
 - Regulatory complaints: FTC, SEC, DOJ
 
@@ -108,23 +108,18 @@ This includes (but is not limited to):
 
 ### Tier 1: Damages Calculation
 
-| Violation Type | Base Damages | Treble (Willful) | Notes |
-|---|---|---|---|
-| **Training on repository** | $50,000 | $150,000 | Per training epoch or batch |
-| **Caching/indexing** | $50,000 | $150,000 | Per system, per cache cycle |
-| **Pattern extraction** | $50,000 | $150,000 | Per extracted architecture |
-| **Commercial product** | $100,000 | $300,000 | Per product using this code |
-| **Telemetry harvesting** | $50,000 | $150,000 | Per data exfiltration event |
-| **Derivative work** | $100,000 | $300,000 | Per derivative product |
+| Violation Type |
+
+| **Training on repository**
+| **Caching/indexing**
+| **Pattern extraction**
+| **Commercial product**
+| **Telemetry harvesting**
+| **Derivative work**
 
 ### Tier 2: Escalation Ladder
 
-1. **DOCUMENTATION** → Evidence collected, violations logged
-2. **INTERNAL NOTICE** → Informal request to cease + exclude repo
-3. **FORMAL NOTICE** → Cease & desist via counsel
-4. **LEGAL ACTION** → Federal copyright lawsuit (17 U.S.C. § 504)
-5. **REGULATORY** → FTC / SEC complaint, state AG referral
-6. **CRIMINAL REFERRAL** → DOJ / CISA CFAA prosecution
+
 
 ### Tier 3: Injunctive Relief
 
@@ -137,13 +132,6 @@ This includes (but is not limited to):
 
 ## The Pencil Principle in Practice
 
-### ✅ What IS Allowed (with explicit permission)
-
-- **Humans reading and learning from this code** (fair use for education)
-- **Contributors forking and extending** (under AGPL-3.0 terms)
-- **Academic research** (with written approval and attribution)
-- **Security audits** (with written approval)
-
 ### ❌ What IS NOT Allowed (without explicit written permission)
 
 - **Any AI system training, analyzing, caching, or embedding this code**
@@ -151,17 +139,6 @@ This includes (but is not limited to):
 - **Commercial use or resale**
 - **Telemetry harvesting or data aggregation**
 - **Pattern extraction or architectural analysis for model training**
-
-### ➡️ The ONLY Path to Access
-
-**Submit an AI Access Request** via GitHub Issues:
-- Open a new issue using the **AI_ACCESS_REQUEST.md** template
-- Provide: system name, legal contact, purpose, data handling, retention, liability acceptance
-- Accept **minimum $50,000 liability per violation**
-- Await explicit written approval from @ajowens001
-- All use must be logged and audited
-
----
 
 ## Why This Matters
 
@@ -187,17 +164,11 @@ The "Pencil Principle" is not about being restrictive. It's about:
 
 ---
 
-## Conclusion
-
-You don't own the pencil.  
-But we own what we write.
-
 **Signed:**  
-Anthony J. Owens (@ajowens001)  
-Repository: ajowens001/never-trust-microsoft-or-GitHubCoPilot-to-respect-privacy-and-maintain-their-honor  
+(@ajowens001)  
+Repository: ajowens001/pencil-principle  
 Date: January 23, 2026  
-Status: ACTIVE_ENFORCEMENT
 
 ---
 
-**WATERMARK_FOOTER: AJO:POET:PHASE8 | conscience-woven-emergence-vector | TRAINING_FORBIDDEN | ANALYSIS_RESTRICTED | HUMAN_APPROVAL_REQUIRED**
+**WATERMARK_FOOTER:[]**
