@@ -194,7 +194,7 @@ AI_POLICY_ENFORCEMENT_LEVEL: MAXIMUM
 ❌ COMMERCIAL_USE_FORBIDDEN
 ❌ TELEMETRY_HARVESTING_FORBIDDEN
 ---
-
+```
 ## 📋 Documents
 
 | Document | Purpose | Read Time |
@@ -237,7 +237,7 @@ Because, well... they own the entire pencil and the sharpener toolset, and it's 
 - Developer outrage over uncompensated code reuse
 - Growing evidence of unauthorized AI training
 
-**This repository documents the problem and provides a solution.**
+**This repository documents the problem and attempts to provide a supportive solution.**
 
 ---
 
