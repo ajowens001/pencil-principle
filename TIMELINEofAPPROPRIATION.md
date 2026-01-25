@@ -4,7 +4,7 @@
 
 ## Executive Summary
 
-This document provides suspected evidence of a concerning pattern where a builder's original IP/work on agentic workflow engineering chains appears to have been observed, analyzed, and potentially influenced product releases by GitHub/Microsoft. The immutable commit history and workflow run timestamps in GitHub serve as cryptographic proof of when I built what (and when *they* built what for their new product...
+This document provides suspected evidence of a concerning pattern where a builder's original IP/work on agentic workflow engineering chains appears to have been observed, analyzed, and potentially influenced product releases by GitHub/Microsoft. The immutable commit history and workflow run timestamps in GitHub serve as cryptographic proof of when I built what (and when *they* built what for their new product...)
 
 **The Pencil Principle Pattern:**
 1. Independent developer creates sophisticated, novel AI workflow integration
