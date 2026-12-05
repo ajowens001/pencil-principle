@@ -14,19 +14,10 @@ Owning an AI model ≠ owning the ideas analyzed by that model.
 
 This repository demonstrates that developers can protect their intellectual property, establish clear legal boundaries, and hold corporations accountable for unauthorized access and misuse.
 
-# TIMELINE: What I think to be Unethical Appropriation for monetary gain by GitHub/Microsoft
-
 ---
+## 💔 The Problem: Corporate Data Harvesting
 
-## Executive Summary
-
-This document provides suspected evidence of a concerning pattern where a builder's original IP/work on agentic workflow engineering chains appears to have been observed, analyzed, and potentially influenced product releases by GitHub/Microsoft. The immutable commit history and workflow run timestamps in GitHub serve as cryptographic proof of when I built what (and when *they* built what for their new product...)
-
-**The Pencil Principle Pattern:**
-1. Independent developer creates sophisticated, novel AI workflow integration
-2. Platform monitors usage patterns and compute costs closely
-3. After intensive development period analyzing flows across repositories, billing is suddenly blocked
-4. Shortly after, platform releases similar functionality as a "technical preview"
+**This repository documents the problem and attempts to provide a supportive solution.**
 
 ---
 
@@ -41,40 +32,23 @@ These are not isolated incidents (you are not alone). Independent developers hav
 5. **No Attribution** - Platform features launch without acknowledgment of independent work
 
 ### Questions That Deserve Answers:
-- Why did they release a similar technical preview release of your workflows after 20+ hours of intensive development?
+- Did they release a similar technical preview release of your workflows?
 - What telemetry data does GitHub collect on workflow patterns, runners, MCP toolset calls, etc...?
-- How are innovative workflow patterns from public repositories analyzed and what are the triggers for the monitoring and analysis systems that are meant to alert them of potential "inspiration and opportunity" before the original developer can get their meager resources pooled?
+- How are innovative workflow patterns from public repositories analyzed
+- How (and why) is the automated or manual process triggered which begins the repository indexing, monitoring and analysis systems?
 - What is the timeline between observing independent innovations and "technical preview" releases?
 
 ---
 
 ## Call to Action for Independent Developers
 
-If you're building innovative tools on platforms that can observe your work:
+If you're building innovative tools and deciding to place trust in human beings running online or cloud platforms that can observe your work:
 
 1. **Document Everything** - Timestamps, commit hashes, workflow runs
 2. **Maintain Public Records** - This repository exists for exactly this purpose
 3. **Share Your Experiences** - You may not be alone
 4. **Consider Platform Incentives** - Understand how your free innovation benefits them
 5. **Watermark Your Work** - Embed signatures that prove provenance
-
----
-
-## 💔 The Problem: Corporate Data Harvesting
-
-None of these corporate aggregators and inspiration-scrapers care about their honor. They only care about the next bit of money they can make by leveraging aggregated data "inspired by..." the person or project from which they obtained the information—with **no actual attribution**.
-
-Because, well... they own the entire pencil and the sharpener toolset, and it's cheaper to claim the project as their own.
-
-### GitHub Copilot & Microsoft's Questionable Timing
-
-**GitHub Copilot SDK release** coincided with:
-- Microsoft's acquisition of GitHub
-- Massive concerns about telemetry harvesting
-- Developer outrage over uncompensated code reuse
-- Growing evidence of unauthorized AI training
-
-**This repository documents the problem and attempts to provide a supportive solution.**
 
 ---
 
