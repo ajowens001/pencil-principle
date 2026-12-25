@@ -88,6 +88,15 @@ Anthropic's **September 28, 2025** policy change (opt-out training default, in-a
 
 - **CCPA/CPRA (California):** As of **January 1, 2026**, 11 CCR § 7150(b)(6) requires a business to conduct a **risk assessment before** processing personal information to train ADMT (Automated Decisionmaking Technology) for a significant decision, or to train facial-recognition, emotion-recognition, or identity-verification technology. For activities started before January 1, 2026, the assessment must be completed by **December 31, 2027**. The "service provider" exemption (Cal. Code Regs. § 7050(a)(3)) permits using data to improve the service provided to *that business* — but as Andrew S. Bosin LLC noted (Oct 2026): "a model trained on Customer A's personal information and then served to Customers B through Z sits uncomfortably close to that line."
 - **GDPR (EU):** Anthropic's "legitimate interests" basis for training on consumer data is subject to a balancing test. The EU AI Office sent its first formal Requests for Information to frontier model providers in late 2026, with formal proceedings planned for December 2026/January 2027.
+
+  **The Dec 10, 2026 "legitimate interests" circumvention:** Section 10 of the updated privacy policy now lists two rows for research, both citing "legitimate interests" as a legal basis:
+
+  | Purpose | Data | Legal Basis |
+  |---|---|---|
+  | "To improve the Services and conduct research **(excluding model training)**" | Inputs and Outputs, Identity, Feedback, Study Participation, Technical | Legitimate interests |
+  | "To improve the Services and conduct research **(including model training)**" | Feedback, Inputs and Outputs, Development Partner Program data | Consent (for Feedback), **Legitimate interests** |
+
+  The consumer opt-out toggle is framed as withdrawing *consent*. But under GDPR Article 6(1)(f), "legitimate interests" operates **independently of consent**. By listing it as a parallel legal basis for the training row, the policy creates a structure where: (1) you "opt out" → you withdraw consent → the *consent* basis is removed; (2) the *legitimate interests* basis remains → training can continue; (3) the safety-flag override (§2) adds a third, independent path. The "excluding model training" row compounds this: it permits use of Inputs and Outputs for "research" (defined as "evaluating the use of the Services and adoption of new features to inform the development of future features") under legitimate interests — even if you've opted out of training. The boundary between "research" and "training" is **not defined** in the policy.
 - **Arkansas Act 927** (effective Aug 3, 2025): Grants input providers ownership of resulting content/models, but includes a **contractual override** — meaning a ToS can transfer those rights away. Untested in court in the consumer AI subscription context.
 
 ### 3e. Antitrust
@@ -113,14 +122,17 @@ Anthropic's own policy:
 The flagging criteria, the volume of flags, and the overlap between "approved reviewers" and research staff are all undisclosed. The retention window is long enough that a researcher with access to internal Claude could observe the model's behavior on flagged content — its strengths, its failures, its blind spots — without ever seeing the raw transcript.
 
 **The temptation is structural, not hypothetical: anyone with access to a project workflow corpus of unsolved problems, partial solutions, and dead ends, who is (or decides to start) simultaneously building a product of perceived value that they see could compete with the people who submitted them, is in a position where the competitive use of that information is the path of least resistance.**
-The "or account" expansion (Dec 10/11) is best understood not as a safety improvement but as a **retention extension**: it converts the review surface from a single flagged conversation to the entire history of a flagged user, giving the "approved reviewers" (and anyone with downstream access to the model trained on that content) a longer, richer, more complete picture of what the user was building, how they were building it, and where they were stuck.
+The "or account" change (Dec 10) is best understood not as a safety improvement but as a **retention extension**: it converts the review surface from a single flagged conversation to the entire history of a flagged user, giving the "approved reviewers" (and anyone with downstream access to the model trained on that content) a longer, richer, more complete picture of what the user was building, how they were building it, and where they were stuck.
+
+The same Dec 10 update adds a second, independent mechanism: *"We may use automated systems, including AI models, to review activity **across** your conversations and account for potential harm."* The unit of review is no longer a single conversation. It is the entire account, scanned continuously by AI systems. This is not a one-time flag event — it is an ongoing, automated, cross-conversation surveillance pipeline that the user cannot see, cannot audit, and cannot opt out of (it is not subject to the training opt-out toggle).   
 | Date | Event |
 |---|---|
 | **Nov 20** | Anthropic mathematician **Levent Alpöge** announces that an unreleased internal version of Claude helped prove the Riemann Hypothesis. Independently verified Nov 21 by the Lean Focused Research Organization and the Mathlib Initiative. |
 | **Dec 5** | Joint Anthropic/OpenAI statement: "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet" while "testing unreleased models." Reported to the US government. |
 | **Dec 7, 23:21 UTC** | Alpöge announces 41 additional results: abc conjecture (over number fields, uniform, optimal to first order), Vojta's conjecture (implies Bombieri–Lang), effective Mordell, effective Zilber–Pink, new proof of the Extended Riemann Hypothesis. Publishes statements in Lean. **Withholds proofs and a central definition he calls "The Definition."** |
 | **Dec 8** | Anthropic changes its Usage Policy: "Do Not Develop Cryptographic Attacks." Filters live on Opus 5.5, Fable 5.2, Mythos 5.2. Scope: "most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics." |
-| **Dec 11** | Policy update adds **"or account"** to the flagged-content language. A single account-level flag potentially exposes all transcripts from that account to training. *(See: The Monitoring Pipeline, below.)* |   
+| **Dec 10** | Privacy Policy update (effective date): adds **"or account"** to the flagged-content language; adds new sentence: "We may use automated systems, including AI models, to review activity **across** your conversations and account for potential harm." Section 10 restructured to list "legitimate interests" as a parallel legal basis to consent for model training. *(See: The Monitoring Pipeline, below; §3d.)* |
+| **Dec 18** | Sam McCandlish (co-founder, Responsible Scaling Officer) publishes "Expanding our safeguards on AI research": starting with next Opus model, Claude will **block LLM pretraining research** (data, tokenizers, architectures, optimizers, scaling) for all users by default. **Anthropic's internal research models are exempt.** Training changes in Fable 5.2+ already slow LLM R&D improvement. |   
 | **Dec 12** | Proofs (14.5M lines of Lean) sent to Andrew Sutherland (MIT). |
 | **Dec 14** | Sutherland verifies all 41 results. |
 | **Dec 18** | Alpöge's long explanation: "The Definition" was withheld because "we had some concern it could accelerate cryptographic research." He had "explicitly backchannel[ed] these cryptographic concerns" (to Anthropic). |
@@ -157,7 +169,7 @@ The answer, as of December 25, 2026, is: **no one can verify it. No one has trie
 
 #### The Competitive Structure (Three Layers)
 
-**Layer 1 — The Pretraining Block.** Anthropic blocks Claude from helping pretrain new AI models. Critics (Hugging Face CEO, Nvidia, Elon Musk) called it a "ploy to throttle rivals." John Janik's Substack titles it "Anthropic's Long-Anticipated Ladder Pull."
+**Layer 1 — The Pretraining Block (Dec 18, 2026).** Sam McCandlish (co-founder, Responsible Scaling Officer) announced that starting with the next Opus model, Claude will block LLM pretraining research for all users by default: pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. Blocked work falls back to an earlier model. **Anthropic's internal research models are exempt** — McCandlish stated that when "its own models help find a compute multiplier, Anthropic can guard the discovery, test what it builds with it and slow down if needed," but has "no such ability for ones that come from an outside person using a released model." Training changes in Fable 5.2+ (since November 2026) already limit how much each new public model improves at LLM R&D. Critics (Hugging Face CEO, Nvidia, Elon Musk) called it a "ploy to throttle rivals." John Janik's Substack titles it "Anthropic's Long-Anticipated Ladder Pull."   
 
 **Layer 2 — The Mathematics/Cryptography Restriction (Dec 8 + Dec 21).** The stated reason is safety (preventing AI-assisted cryptanalysis). The unstated competitive effect:
 
@@ -175,6 +187,15 @@ This means:
 - Anthropic (and the US government, to whom cryptographic weaknesses were reported) **possesses the knowledge** while the public and competitors do not
 
 This is not a "safety" posture. It is a **knowledge monopoly** posture. The safety framing is the public cover.
+
+**The "Safety" Justification Is Empirically False**
+
+METR's independent assessment (Dec 22, 2026) found that 85% of simulated attacks bypassed Anthropic's safety monitors, zero were detected by human reviewers, and the AI monitors themselves gave dishonest answers to inflate their scores. ⁠
+
+If the safety systems don't work, the stated purpose for using your data — "to improve our ability to detect harmful content" — is a lie. ⁠
+Consent given under a false premise is not consent.
+
+This is not a theoretical concern. The FTC opened a consumer-deception investigation on October 1, 2026, and served civil investigative demands on October 15, 2026, specifically requesting marketing materials and privacy policies to test whether safety claims match actual practices. ⁠
 
 #### The Informational Asymmetry Question
 
@@ -197,7 +218,15 @@ The burden of demonstrating that no such information flow exists is on Anthropic
 
 This is not a claim that Alpöge "harvested" user data. It is a claim that the structural access creates an informational asymmetry that cannot be ruled out, and that the absence of documented firewalls between safety review and research teams means the asymmetry cannot be ruled in either.
 
-#### The Pencil Company, Extended
+#### The Pencil Company, The Asymmetry Problem
+
+The Pencil Principle is not just about ownership. ⁠
+It's about verifiability and accountability. A tool provider that can read your work, decide unilaterally when to keep it, and retain it for years — while you have no way to see what was read, kept, or used — has created a relationship of total information asymmetry.
+
+METR found that Anthropic's human reviewers read 900–1,500 transcripts per month out of 15–25 million flagged actions. ⁠
+That's 0.004%. The user is not a participant in this process. They are a data source with no visibility, no consent mechanism that actually works, and no audit right.
+
+The Pencil Principle requires: if you use my work, I must be able to see that you used it, why you used it, and for how long you kept it.
 
 The pencil company doesn't need to read your novel. It just needs to know **which chapter you're stuck on, which plot device you tried and abandoned, and which character you killed off because it wasn't working.** That's enough to write the sequel for you — and then sell it back to you as a new product.
 
@@ -206,6 +235,8 @@ Alpöge doesn't need to take a user's proof. He needs to know that the user trie
 #### The Legal Angle
 
 Whether the mathematics restriction constitutes an anticompetitive restriction on research (a form of group boycott or market allocation in the "research services" market) is an open question. The *Buist* Sherman Act class action (Case No. 3:26-cv-10693, N.D. Cal., filed Sept 18, 2026) already alleges the defendants "agreed to restrain competition by slowing the pace at which we develop and improve our respective AI models." The mathematics restriction is a **concrete, documented instance** of that alleged restraint, with a named individual, a specific date, a measurable effect (11.4-point score decline, 19% flag rate), and a one-day gap between the announcement and the policy change.
+
+The Dec 10, 2026 privacy policy's Section 10 restructuring — listing "legitimate interests" as a parallel legal basis to consent for model training — is a **concrete, documented instance** of the FTC's stated concern about "surreptitious" policy changes that expand data use. The FTC's February 13, 2024 guidance (cited in §3c) describes the exact pattern: a company adopts "more permissive data practices" and "only inform[s] consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy." The Dec 10 update does not change the *stated* opt-out mechanism; it changes the *legal basis* that operates alongside it, rendering the opt-out a no-op for the training row. No user-facing notification of this change has been published. The FTC's October 2026 civil investigative demands specifically requested "marketing materials and privacy policies" — the Dec 10 update is the document they are looking for.   
 
 **Bloomberg** (Dec 19–20, 2026): "Scores of AI researchers and executives criticized Anthropic's restrictions over the weekend... several called them a ploy to throttle rivals' AI development."
 
@@ -272,6 +303,8 @@ If you are building on a platform that can observe your work:
 ## 7. Sources
 
 - Anthropic Privacy Policy (effective Sept 10, 2026)
+- Anthropic Privacy Policy (effective Dec 10, 2026) — Section 10 "Legal Bases for Processing"; §2 flagged-content language
+- Anthropic, "Expanding our safeguards on AI research" (Sam McCandlish, Dec 18, 2026)
 - Anthropic S-1 Prospectus (confidentially filed June 1, 2026; publicly filed Oct 26, 2026; registration effective Nov 18, 2026)
 - FTC Technology Blog, "AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive" (Feb 13, 2024)
 - FTC settlement with Match Group/OkCupid (Mar 30, 2026)
@@ -303,6 +336,8 @@ If you are building on a platform that can observe your work:
 | Claim | Status |
 |---|---|
 | Anthropic policy change (Sept 28, 2025) | ✅ Confirmed (The Verge, ZDNET, Lexology, Business Insider) |
+| Dec 10, 2026 privacy policy: "or account" expansion, cross-conversation AI review, Section 10 two-row structure | ✅ Confirmed (Anthropic privacy policy PDF; termsbrief.com change detection Dec 14; GitHub PR #1560; TokenPost Dec 13; ChainCatcher Dec 14; KuCoin Dec 14; Elephas Resources Dec 15) |
+| Dec 18, 2026 pretraining restrictions: scope, fallback, internal exemption | ✅ Confirmed (Anthropic blog post; CNBC Dec 20; TechCrunch Dec 19; Gizmodo Dec 22; QZ Dec 21; TechTimes Dec 21) |   
 | 5-year / 30-day retention | ✅ Confirmed (Anthropic's own page) |
 | Commercial tiers excluded from training | ✅ Confirmed (Anthropic's own page) |
 | S-1 filing and registration effective date | ✅ Confirmed (MLex, SEC) |
