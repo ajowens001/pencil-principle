@@ -5,7 +5,7 @@
 
 I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAKER], [TEACHER]. I am writing to you because of a specific, documentable sequence of events at [ENTITY] that I believe falls within your jurisdiction / authority / area of coverage, and because the mechanism by which it operates is not visible to the people it affects.
 
-Re: Anthropic's Dec 10, 2026 privacy policy change — the opt-out is a no-op
+***Re: Anthropic's Dec 10, 2026 privacy policy changes***
 
 You own a pencil factory or fashion a pencil from a tree you cut down that was grown on someone else's land. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to their novel, under your name, and sell it back to them. You made it because you had 'legitimate interest' for doing it too, and tell them it's 'for the safety of the paper.'
 
