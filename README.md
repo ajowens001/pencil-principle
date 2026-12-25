@@ -101,7 +101,115 @@ Anthropic's **September 28, 2025** policy change (opt-out training default, in-a
 
 - **CFAA (18 U.S.C. § 1030):** Requires "unauthorized access." Where the ToS grants access (even for training), courts have consistently rejected CFAA claims. A 2026 K2K Law analysis confirms: "A ban on AI training...does not by itself turn scraping into a violation of the Computer Fraud and Abuse Act."
 - **DMCA § 1201:** Applies to circumventing *technological protection measures* (encryption, access controls). Training on data you voluntarily submitted under a ToS involves no TPM circumvention.
+  
+### 3g. The Mathematics Restriction and the Alpöge Timeline
 
+#### The Sequence of Events
+
+| Date | Event |
+|---|---|
+| **Nov 20** | Anthropic mathematician **Levent Alpöge** announces that an unreleased internal version of Claude helped prove the Riemann Hypothesis. Independently verified Nov 21 by the Lean Focused Research Organization and the Mathlib Initiative. |
+| **Dec 5** | Joint Anthropic/OpenAI statement: "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet" while "testing unreleased models." Reported to the US government. |
+| **Dec 7, 23:21 UTC** | Alpöge announces 41 additional results: abc conjecture (over number fields, uniform, optimal to first order), Vojta's conjecture (implies Bombieri–Lang), effective Mordell, effective Zilber–Pink, new proof of the Extended Riemann Hypothesis. Publishes statements in Lean. **Withholds proofs and a central definition he calls "The Definition."** |
+| **Dec 8** | Anthropic changes its Usage Policy: "Do Not Develop Cryptographic Attacks." Filters live on Opus 5.5, Fable 5.2, Mythos 5.2. Scope: "most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics." |
+| **Dec 11** | Policy update adds **"or account"** to the flagged-content language. A single account-level flag potentially exposes all transcripts from that account to training. *(See: The Monitoring Pipeline, below.)* |   
+| **Dec 12** | Proofs (14.5M lines of Lean) sent to Andrew Sutherland (MIT). |
+| **Dec 14** | Sutherland verifies all 41 results. |
+| **Dec 18** | Alpöge's long explanation: "The Definition" was withheld because "we had some concern it could accelerate cryptographic research." He had "explicitly backchannel[ed] these cryptographic concerns" (to Anthropic). |
+| **Dec 21** | Opus 5.6 / Sonnet 5.6 released with stricter classifiers. Opus 5.6 mean score on research mathematics: 76.6% → 65.2% (−11.4 points). Flag rate: 19% of attempts. |
+
+The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger appears to be the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
+
+#### The Monitoring Pipeline (What Is Watching Every Conversation)
+
+The "or account" expansion is not an isolated policy change. It operates on top of a **continuous, multi-layer automated monitoring system** that scores every conversation in real time:
+
+| Layer | What it does | Scope |
+|---|---|---|
+| **Linear probe** (Constitutional Classifiers++) | Screens **all traffic** — every input and every output — for suspicious patterns. Lightweight; runs on 100% of conversations. | All models, all users |
+| **Exchange classifier** (stage 2) | Escalates flagged exchanges to a more powerful classifier that monitors outputs **in the context of their inputs** — i.e., it sees both sides of the conversation. | Escalated subset |
+| **Self-assessment** (since June 2026, Fable 5+) | Claude evaluates its own conversation immediately after generating a response. Produces a fixed JSON schema: `flagged` (bool), `reason`, `category` (from Anthropic's internal taxonomy: cyber harms, CBRNE, child safety, etc.), `refused` (bool), `priority` (1–10). On Fable 5: flags 78% of potentially harmful conversations, 94% of high-priority, 1% false-positive rate, <2% compute overhead. | **All conversations on Fable 5 and later** |
+| **Hierarchical summarization** | Summarizes individual interactions, then summarizes the summaries to detect **aggregate patterns** across a user's history. "All summaries are treated with the same access controls as the original text." | Monitoring pipeline |
+| **Human review** | "Designated members of our Trust & Safety team" review on a "need-to-know basis." The METR report (Dec 22, 2026) confirms: for internal agents, "a subset of calls was sampled, an LLM monitor flagged potentially harmful calls (stage 1), two filters dropped known-harmless or unfair flags, and several rounds of batching and summarization merged the remaining tens of thousands of flags into one final report for human reviewers." | Flagged subset |
+
+**The combination that matters:**
+
+Every conversation is scored, categorized, and assessed in real time by the self-assessment system. The exchange classifier sees both inputs and outputs. The hierarchical summarization builds a **profile of your research patterns** across your entire history. When the "or account" flag triggers, it is not a single conversation that becomes trainable — it is the **entire scored, categorized, summarized history** of that account, including every dead end, every partial result, every approach tried and abandoned.
+
+The self-assessment's JSON schema (category, subpolicy, priority, reason) means that by the time an account is flagged, Anthropic already has a **structured, machine-readable summary of what you were working on, what you tried, and where you got stuck.** That is not raw data. That is **curated research intelligence.**
+
+The "or account" expansion + the continuous monitoring pipeline = **the entire research history of a flagged user becomes a structured, trainable corpus, de-identified but not anonymized** (Anthropic's own policy: "we may re-identify the Inputs or Outputs to enforce our Terms of Service or Usage Policy with the responsible user if necessary").   
+
+#### The Competitive Structure (Three Layers)
+
+**Layer 1 — The Pretraining Block.** Anthropic blocks Claude from helping pretrain new AI models. Critics (Hugging Face CEO, Nvidia, Elon Musk) called it a "ploy to throttle rivals." John Janik's Substack titles it "Anthropic's Long-Anticipated Ladder Pull."
+
+**Layer 2 — The Mathematics/Cryptography Restriction (Dec 8 + Dec 21).** The stated reason is safety (preventing AI-assisted cryptanalysis). The unstated competitive effect:
+
+- Anthropic's internal team can continue "defensive" mathematical and cryptographic research. External users cannot.
+- The restriction covers not just "breaking encryption" but the **entire mathematical substrate** — number theory, complexity theory, quantum algorithms, algebraic geometry, combinatorics.
+- Anthropic's own admission: "At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict..."
+- The "defensive team" exception means Anthropic's own researchers continue this work while external users are blocked. As Janik puts it: **"one rule for us, another for you."**
+
+**Layer 3 — The "Definition" Hold-Back.** Alpöge's key new idea — the definition that made the abc/Vojta proofs work — was **not released** because he and his collaborator "had some concern it could accelerate cryptographic research." He "explicitly backchannel[ed] these cryptographic concerns" to Anthropic.
+
+This means:
+- Anthropic's internal team **knew** the mathematical result had cryptographic implications
+- They **chose not to publish** the key ingredient
+- The policy change happened **one day later**
+- Anthropic (and the US government, to whom cryptographic weaknesses were reported) **possesses the knowledge** while the public and competitors do not
+
+This is not a "safety" posture. It is a **knowledge monopoly** posture. The safety framing is the public cover.
+
+#### The Informational Asymmetry Question
+
+Alpöge's problem selection (Riemann, abc, Vojta) is explicable by his own expertise — he is a number theorist with a PhD in arithmetic statistics (Princeton, 2020, under Bhargava), with prior work on rational points on curves, Selmer groups, and the distribution of arithmetic invariants. The question is not *which problems* but *which approach, which formulation, which dead ends to avoid.*
+
+The specific formulations, the angles of attack, the dead ends to skip — these are the kind of information that accumulates only through sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.**
+
+Anthropic's privacy policy (effective Sept 10, 2026) confirms:
+- Flagged content is used "to train our trust and safety internal classification and generative models"
+- "Access is limited to a small number of personnel involved in model training"
+- The Dec 11, 2026 policy update added "or account" to the flagged-content language, potentially exposing an entire user's research history from a single flag event
+
+What is **not** documented:
+- Whether the "small number of personnel" overlaps with research staff
+- Whether Trust & Safety findings are shared with research teams
+- Whether internal Claude (the model Alpöge used) is trained on flagged user content in the same pipeline as the public model
+- Whether Alpöge, as a "Member of Technical Staff" with access to internal Claude, has visibility into what the model is being trained on, including flagged content
+
+The burden of demonstrating that no such information flow exists is on Anthropic. It has not made that demonstration. The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
+
+This is not a claim that Alpöge "harvested" user data. It is a claim that the structural access creates an informational asymmetry that cannot be ruled out, and that the absence of documented firewalls between safety review and research teams means the asymmetry cannot be ruled in either.
+
+#### The Pencil Company, Extended
+
+The pencil company doesn't need to read your novel. It just needs to know **which chapter you're stuck on, which plot device you tried and abandoned, and which character you killed off because it wasn't working.** That's enough to write the sequel for you — and then sell it back to you as a new product.
+
+Alpöge doesn't need to take a user's proof. He needs to know that the user tried approach X, hit a wall at step Y, and switched to approach Z. That's enough to skip the dead ends and go straight to the working path. **The model does the computation; the user's research history does the navigation.**
+
+#### The Legal Angle
+
+Whether the mathematics restriction constitutes an anticompetitive restriction on research (a form of group boycott or market allocation in the "research services" market) is an open question. The *Buist* Sherman Act class action (Case No. 3:26-cv-10693, N.D. Cal., filed Sept 18, 2026) already alleges the defendants "agreed to restrain competition by slowing the pace at which we develop and improve our respective AI models." The mathematics restriction is a **concrete, documented instance** of that alleged restraint, with a named individual, a specific date, a measurable effect (11.4-point score decline, 19% flag rate), and a one-day gap between the announcement and the policy change.
+
+**Bloomberg** (Dec 19–20, 2026): "Scores of AI researchers and executives criticized Anthropic's restrictions over the weekend... several called them a ploy to throttle rivals' AI development."
+
+**The AI Chronicle** (Dec 23, 2026): "From a business perspective, Anthropic is compromising its value proposition. Customers are paying for the most capable model (Opus) only to receive a product that is functionally inferior to its predecessor in specialized fields, handing a clear competitive advantage to OpenAI's GPT-6.3 Astra."
+
+#### Sources
+
+- Alpöge, L., announcement and explanation (Nov 20, Dec 7, Dec 18, 2026)
+- Sutherland, A. (MIT), verification (Dec 14, 2026)
+- Joint Anthropic/OpenAI statement (Dec 5, 2026)
+- Anthropic Usage Policy update (Dec 8, 2026)
+- Anthropic Privacy Policy update, "or account" language (Dec 11, 2026)
+- Opus 5.6 / Sonnet 5.6 release notes and classifier metrics (Dec 21, 2026)
+- Bloomberg (Dec 19–20, 2026)
+- The AI Chronicle (Dec 23, 2026)
+- John Janik, "Anthropic's Long-Anticipated Ladder Pull" (Substack, Dec 2026)
+- AGI Hunt (Dec 22, 2026) — "or account" analysis
+- METR report on internal researcher access (Dec 22, 2026)
+  
 ---
 
 ## 4. The Compensation Void
@@ -200,4 +308,56 @@ If you are building on a platform that can observe your work:
 
 ---
 
-*This document is a public record. It is not a legal instrument. It is not a license. It is not a notice. It is evidence that the pencil company is reading our novels.*   
+## 9. What a Privacy Rights Email Actually Accomplishes
+
+If you email **privacy@anthropic.com** (all privacy rights requests) or **dpo@anthropic.com** (Data Protection Officer), here is what you can and cannot get:
+
+| What you request | What you get | What you do NOT get |
+|---|---|---|
+| **Access / Right to Know** (GDPR Art. 15, CCPA § 1798.100) | A copy of your **account-level personal data**: conversation history, profile, settings. Response within 1 calendar month (GDPR) or 45 calendar days (CCPA), extendable. | The **training corpus**. Once your data is de-identified (user ID removed) and enters the training pipeline, it is no longer "your personal data" under GDPR/CCPA. You cannot see what was de-identified, what the self-assessment produced for your conversations, what the classifiers categorized, or what was used to train the model. |
+| **Deletion / Erasure** (GDPR Art. 17, CCPA § 1798.105) | Your conversations are "removed from your chat history immediately" and "deleted from our back-end storage systems within 30 days." Your data is "excluded from future training." | **Retroactive removal from trained models.** Anthropic's own privacy center states: "Your data will still be included in model training runs that are already in progress, or in models that have been trained." Deleting your account "does not undo past training, flagged-chat retention or copies kept by law." A model that has been trained on your data **cannot be untrained.** |
+| **Objection to Processing** (GDPR Art. 21) | You can object to processing based on "legitimate interests" (the basis Anthropic uses for training). Anthropic must stop processing unless it demonstrates "compelling legitimate grounds." | In practice, Anthropic's privacy policy states: "these rights are limited, and that the process by which we may need to action your requests regarding our training dataset are complex." The objection does not reach data already de-identified and in the training pipeline. |
+| **Data Portability** (GDPR Art. 20) | A structured, machine-readable copy of your account data. | The training data. The de-identified corpus. The self-assessment JSON. The hierarchical summaries. |
+| **Complaint to a supervisory authority** (GDPR Art. 77) | You can escalate to your national DPA (or the Irish DPC, since Anthropic Ireland, Limited is the EEA/UK/CH data controller). | A determination that the training pipeline is unlawful. No DPA has yet ruled on whether de-identified training data falls outside GDPR scope in the AI context. |
+
+**The structural gap:**
+
+The moment your data is de-identified and enters the training pipeline, it exits the scope of data subject rights. You can delete your account. You can object to future processing. You can complain to the Irish DPC. But you **cannot**:
+
+- See what the self-assessment system produced for your conversations (the JSON schema, the category, the priority score)
+- See what the hierarchical summarization generated from your research history
+- See whether your account was flagged, when, or why
+- See what the "small number of personnel involved in model training" accessed
+- Remove your data from a model that has already been trained on it
+- See what "The Definition" or any other internal research artifact contains
+- Determine whether your de-identified data was used to train the specific model that then produced a competing product
+
+The privacy rights emails are a **real mechanism** — Anthropic responds, it deletes account data, it honors opt-outs for future training. But they are a **mechanism for account-level data, not for the training pipeline.** The training pipeline is where the actual data use happens, and it is, by design (de-identification) and by law (the rights don't reach de-identified data in most jurisdictions), **outside the reach of a DSR.**
+
+This is not a bug. It is the architecture. The de-identification step is the point: it converts "your data" into "training data" in a single operation, and the legal rights follow the identifier, not the content.
+
+**Practical implication:** A privacy rights email is **necessary but not sufficient.** It is the first step in establishing a paper trail (you requested, they responded, here is what they gave you, here is what they did not give you). That paper trail is evidence. But it is not a remedy. The remedy, if it comes, will be regulatory (FTC, EU AI Act, state AGs) or legislative (a law that explicitly reaches de-identified training data), not contractual.
+
+**Data controller by region:**
+
+| Region | Data Controller | Address |
+|---|---|---|
+| EEA, UK, Switzerland | Anthropic Ireland, Limited | 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland |
+| United States, Rest of World | Anthropic, PBC | 548 Market Street, PMB 90375, San Francisco, CA 94104 |
+| South Korea | Anthropic Korea, Limited | 41F, 152 Teheran-ro, Gangnam-gu, Seoul, South Korea |
+
+**Sources:**
+- Anthropic Privacy Policy (effective Sept 10, 2026), § 4 "Rights and Choices"
+- Anthropic Privacy Center, "How Do You Use Personal Data in Model Training?" (Mar 16, 2026)
+- Anthropic Privacy Center, "How Long Do You Store My Data?" (Jul 1, 2026)
+- Anthropic Privacy Center, "Privacy Rights Requests Relating to Anthropic's Training Data" (Jul 8, 2026)
+- Elephas Resources, "Does Claude Train on Your Data?" (Dec 15, 2026)
+- 0xSero, "anthropic-gdpr-toolkit" (GitHub)
+- Anthropic, "Next-generation Constitutional Classifiers" (Oct 8, 2026)
+- Anthropic, "Self-Assessment" research post (Oct 16, 2026)
+- Anthropic, "Monitoring computer use via hierarchical summarization" (Feb 27, 2025)
+- METR, "Independent Assessment of Anthropic's Agent Control and Monitoring Systems" (Dec 22, 2026)
+
+---
+
+*This document is a public record. It is not a legal instrument. It is not a license. It is not a notice. It is evidence that the pencil company is reading our novels, scoring our chapters, summarizing our plot holes, and then selling the sequel back to us — while the only email address that can help is one that cannot reach the training pipeline.*
