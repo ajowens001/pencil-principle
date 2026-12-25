@@ -11,11 +11,9 @@ You own a pencil factory or fashion a pencil from a tree you cut down that was g
 
 That is not a metaphor. That is the documented sequence of events at Anthropic, and the specific mechanism by which it operates became visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes:
 
-The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
-
-A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Continuous, cross-conversation scanning. Not subject to the training opt-out.
-
-Section 10 was restructured to list "legitimate interests" as a parallel legal basis to consent for model training. The opt-out toggle is framed as withdrawing consent. But "legitimate interests" operates independently of consent. Withdrawing consent does not remove the legitimate interests basis. The opt-out is a no-op.
+- The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
+- A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Continuous, cross-conversation scanning. Not subject to the training opt-out.
+- Section 10 was restructured to list "legitimate interests" as a parallel legal basis to consent for model training. The opt-out toggle is framed as withdrawing consent. But "legitimate interests" operates independently of consent. Withdrawing consent does not remove the legitimate interests basis. The opt-out is a no-op.
 
 The FTC's own guidance (Feb 2024) describes this exact pattern: "It may be unfair or deceptive for a company to adopt more permissive data practices...and to only inform consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy."
 
