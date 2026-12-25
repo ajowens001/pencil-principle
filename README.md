@@ -164,7 +164,7 @@ The "or account" language means a single flag event — the criteria for which a
 
 **This is the mechanism by which the "pencil company" gains access to the novel without reading it in real time.** It just needs to know which transcripts to keep for 2 years, and the "or account" change is how it decides.
 
-**The temptation is not a conspiracy. It exists and there *are* and it can be perceived as an incentive structure.** A company that:
+**The temptation is not a conspiracy. It exists and there and patterns that reveal the temptation can be easily manipulated or constructed into an incentive structure.** A company that:
 
 1. Has access to a corpus of unsolved problems, partial solutions, and dead ends (via flagged content retention)
 2. Has a research team (Alpöge and colleagues) working in the exact fields those problems inhabit
