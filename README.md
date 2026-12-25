@@ -138,7 +138,7 @@ The same Dec 10 update adds a second, independent mechanism: *"We may use automa
 | **Dec 18** | Alpöge's long explanation: "The Definition" was withheld because "we had some concern it could accelerate cryptographic research." He had "explicitly backchannel[ed] these cryptographic concerns" (to Anthropic). |
 | **Dec 21** | Opus 5.6 / Sonnet 5.6 released with stricter classifiers. Opus 5.6 mean score on research mathematics: 76.6% → 65.2% (−11.4 points). Flag rate: 19% of attempts. |
 
-The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger appears to be the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
+The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger is *claimed* as the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
 
 #### The Monitoring Pipeline (What Is Watching Every Conversation)
 
