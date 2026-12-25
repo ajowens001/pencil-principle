@@ -163,6 +163,8 @@ The same Dec 10 update adds a second, independent mechanism: *"We may use automa
 
 The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger is *claimed* as the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
 
+---
+
 ### 3h. The Monitoring Pipeline (What Is Watching Every Conversation)
 
 #### The "or account" change as retention extension:
@@ -259,7 +261,7 @@ What is **not** documented:
 - Whether internal Claude (the model Alpöge used) is trained on flagged user content in the same pipeline as the public model
 - Whether Alpöge, as a "Member of Technical Staff" with access to internal Claude, has visibility into what the model is being trained on, including flagged content
 
-The burden of demonstrating that no such information flow exists is on Anthropic. It has not made that demonstration. The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
+The burden of demonstrating that no such information flow or retention exists, is ***only*** on Anthropic. It has not made that demonstration. The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
 
 This is not a claim that Alpöge "harvested" user data. It is a claim that the structural access creates an informational asymmetry that cannot be ruled out, and that the absence of documented firewalls between safety review and research teams means the asymmetry cannot be ruled in either.
 
