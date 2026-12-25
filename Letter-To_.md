@@ -29,7 +29,7 @@ The questions we want answered:
 - Why do policymaking offices ignore or dismiss our requirement for them to ***first*** request us for such access, for permission, which we reserve the right to withhold?
 - How long do they really need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
 - What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
-- What recourse do we have to achieve true accountability for those responsible, without walking away with a fine?
+- What recourse do we have to achieve true accountability for those responsible, without them just walking away with a fine?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
