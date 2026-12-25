@@ -151,9 +151,9 @@ The same Dec 10 update adds a second, independent mechanism: *"We may use automa
 
 The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger is *claimed* as the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
 
-#### The Monitoring Pipeline (What Is Watching Every Conversation)
+### 3h. The Monitoring Pipeline (What Is Watching Every Conversation)
 
-**The "or account" change as retention extension:**
+#### The "or account" change as retention extension:
 
 The stated reason for the December 10 policy update is safety: reviewing the full context of a flagged account rather than a single conversation. That ***could be*** a legitimate interest if considering the appropriate context and reasoning behind the claim of safety review, and what their safety and risk management classifications are. The **structural effect** is different:
 
@@ -164,7 +164,7 @@ The "or account" language means a single flag event — the criteria for which a
 
 **This is the mechanism by which the "pencil company" gains access to the novel without reading it in real time.** It just needs to know which transcripts to keep for 2 years, and the "or account" change is how it decides.
 
-**The temptation is not a conspiracy. It is an incentive structure.** A company that:
+**The temptation is not a conspiracy. It exists and there *are* and it can be perceived as an incentive structure.** A company that:
 
 1. Has access to a corpus of unsolved problems, partial solutions, and dead ends (via flagged content retention)
 2. Has a research team (Alpöge and colleagues) working in the exact fields those problems inhabit
@@ -190,8 +190,8 @@ The internal barriers — policy, access controls, deliberate action or review p
 
 That is not the same as saying no one is looking. It is saying that, as of today, the claim is untested. The burden of demonstrating that no such information flow exists is on Anthropic — and the only mechanism available for meeting that burden is Anthropic's own self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts (Dec 10: "or account" expansion, Section 10 restructuring, cross-conversation scanning — all without user notification).
 
-This is not a burden-of-proof problem. It is a circular verification problem. The party whose conduct is in question is the only party with access to the evidence, and the instruments it would use to demonstrate the firewall are the same instruments it has used to shift the terms of the firewall. Taking them at their word is not a reasonable standard when the word has a documented history of moving.
-
+_**This is not a burden-of-proof problem. It is a circular verification problem. The party whose conduct is in question is the only party with access to the evidence, and the instruments it would use to demonstrate the firewall are the same instruments it has used to shift the terms of the firewall. Taking them at their word is not a reasonable standard when the word has a documented history of moving.
+**_
 The claim stands unchallenged not because it has been verified, but because the only available verification path is the one they control. 
 
 #### The Competitive Structure (Three Layers)
