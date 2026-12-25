@@ -32,7 +32,7 @@ The questions we want answered:
 - What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
 - What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
 - Why is a company named 'Anthropic' focusing on hiring competition-law attorneys, as if they are more concerned with profit from what they get in data; rather than the stewardship of knowledge and intelligence to which they claim right to gate access?
-- Why would you truly allow developers or inventors be fearful of continued building? 
+- Why would you truly allow researchers, developers or inventors to continue to be fearful of continued building for betterment with AI? Is there any benefit to not pursuing this?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
