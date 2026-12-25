@@ -23,12 +23,12 @@ The questions we want answered:
 - Does flagged user content reach Anthropic's research teams?  What do they do with it if so?
 - Why do users not have control over who sees their data?
 - Why is there no mechanism that forces these companies purporting legitimate interest to be required to request us for each time they claim they need access to the data?
-- What do they actually process our data for, which includes Inputs and Outputs we consider intellectual property, under claims of 'legitimate interests'? 
-- Why is what they do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
-- How do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
-- When do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we ***at least*** notified?
-- Why do both their own privacy offices and the policymaking offices meant to protect us either ignore or dismiss our reasonable requirement for these companies to: ***first*** request us for claimed access, for permission, which we reserve the right to withhold?
-- How long do they really need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
+- What do they truly process our data for, which includes Inputs and Outputs we consider intellectual property, under claims of 'legitimate interests'? 
+- Why is what they truly do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
+- How do they truly process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
+- When do they truly process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we ***at least*** notified?
+- What is the truth to why both their own privacy offices, and the policymaking offices meant to protect us, either ignore or dismiss our reasonable requirement for these companies to: ***first*** request us for claimed access, for permission, which we reserve the right to withhold?
+- How long do they truly need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
 - What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
 - What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
 
