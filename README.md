@@ -132,7 +132,7 @@ The one-day gap between the 41-result announcement (Dec 7) and the policy change
 
 **The "or account" change as retention extension:**
 
-The stated reason for the December 10/11 policy update is safety: reviewing the full context of a flagged account rather than a single conversation. That is a legitimate purpose. The **structural effect** is different:
+The stated reason for the December 10/11 policy update is safety: reviewing the full context of a flagged account rather than a single conversation. That ***could be*** a legitimate interest if considering the appropriate context and reasoning behind the claim of safety review, and what their safety and risk management classifications are. The **structural effect** is different:
 
 - A single flagged conversation = one data point. The user can identify it, understand it, and (if they're paying attention) opt out.
 - A flagged **account** = the entire research history. Every prompt, every output, every dead end, every approach tried and abandoned over the life of the account. The user is not notified. The user cannot see what was flagged. The user cannot see who reviewed it. The user cannot see what the self-assessment JSON produced. The user cannot remove the data from the 2-year retention window.
