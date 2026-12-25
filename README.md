@@ -19,6 +19,17 @@ This is **evidence, not a legal instrument.** It does not override any Terms of 
 - Map the legal landscape accurately (what's settled, what's contested, what's coming)
 - Provide practical guidance for independent developers
 
+A tool provider complies with the Pencil Principle if and only if:
+
+1. **Transparent criteria.** The conditions under which user data will be used beyond the immediate service are published, specific, and not subject to unilateral interpretation by the provider.
+2. **User notification.** The user is notified when their data is used for any purpose beyond the immediate service, including safety review, training, or research.
+3. **No retention beyond purpose.** Data is retained only for the duration necessary for the stated purpose. "7 years for classifier scores" with no specified purpose fails this test.
+4. **No scope creep.** The scope of what can be harvested cannot expand without explicit, separate user consent. "Your conversations" becoming "your conversations or account" is scope creep.
+5. **Working safety systems.** If data is harvested "for safety," the safety systems must demonstrably work. Independent verification should be a prerequisite, not an afterthought.
+6. **Audit right.** The user can request and receive a log of what data was used, when, and for what purpose.
+7. **No deception.** The stated purpose for data use must match the actual purpose. If the safety systems don't work, the "safety" justification is void.
+8. **No parallel legal bases that nullify opt-outs.** If a user can "opt out" of a processing activity, no independent legal basis (such as "legitimate interests") may be invoked to perform the same processing without separate, specific, informed consent for that basis.   
+
 ---
 
 ## 2. The Documented Problem
@@ -132,10 +143,10 @@ The same Dec 10 update adds a second, independent mechanism: *"We may use automa
 | **Dec 7, 23:21 UTC** | Alpöge announces 41 additional results: abc conjecture (over number fields, uniform, optimal to first order), Vojta's conjecture (implies Bombieri–Lang), effective Mordell, effective Zilber–Pink, new proof of the Extended Riemann Hypothesis. Publishes statements in Lean. **Withholds proofs and a central definition he calls "The Definition."** |
 | **Dec 8** | Anthropic changes its Usage Policy: "Do Not Develop Cryptographic Attacks." Filters live on Opus 5.5, Fable 5.2, Mythos 5.2. Scope: "most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics." |
 | **Dec 10** | Privacy Policy update (effective date): adds **"or account"** to the flagged-content language; adds new sentence: "We may use automated systems, including AI models, to review activity **across** your conversations and account for potential harm." Section 10 restructured to list "legitimate interests" as a parallel legal basis to consent for model training. *(See: The Monitoring Pipeline, below; §3d.)* |
-| **Dec 18** | Sam McCandlish (co-founder, Responsible Scaling Officer) publishes "Expanding our safeguards on AI research": starting with next Opus model, Claude will **block LLM pretraining research** (data, tokenizers, architectures, optimizers, scaling) for all users by default. **Anthropic's internal research models are exempt.** Training changes in Fable 5.2+ already slow LLM R&D improvement. |   
 | **Dec 12** | Proofs (14.5M lines of Lean) sent to Andrew Sutherland (MIT). |
 | **Dec 14** | Sutherland verifies all 41 results. |
-| **Dec 18** | Alpöge's long explanation: "The Definition" was withheld because "we had some concern it could accelerate cryptographic research." He had "explicitly backchannel[ed] these cryptographic concerns" (to Anthropic). |
+| **Dec 18** | Sam McCandlish (co-founder, Responsible Scaling Officer) publishes "Expanding our safeguards on AI research": starting with next Opus model, Claude will **block LLM pretraining research** (data, tokenizers, architectures, optimizers, scaling) for all users by default. **Anthropic's internal research models are exempt.** Training changes in Fable 5.2+ already slow LLM R&D improvement. |   
+| **Dec 18** (later) | Alpöge's long explanation: "The Definition" was withheld because "we had some concern it could accelerate cryptographic research." He had "explicitly backchannel[ed] these cryptographic concerns" (to Anthropic). |
 | **Dec 21** | Opus 5.6 / Sonnet 5.6 released with stricter classifiers. Opus 5.6 mean score on research mathematics: 76.6% → 65.2% (−11.4 points). Flag rate: 19% of attempts. |
 
 The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point. The direct trigger is *claimed* as the cryptographic weaknesses found in unreleased models (Dec 5 joint statement), with the Alpöge announcement as the public catalyst.
@@ -144,7 +155,7 @@ The one-day gap between the 41-result announcement (Dec 7) and the policy change
 
 **The "or account" change as retention extension:**
 
-The stated reason for the December 10/11 policy update is safety: reviewing the full context of a flagged account rather than a single conversation. That ***could be*** a legitimate interest if considering the appropriate context and reasoning behind the claim of safety review, and what their safety and risk management classifications are. The **structural effect** is different:
+The stated reason for the December 10 policy update is safety: reviewing the full context of a flagged account rather than a single conversation. That ***could be*** a legitimate interest if considering the appropriate context and reasoning behind the claim of safety review, and what their safety and risk management classifications are. The **structural effect** is different:
 
 - A single flagged conversation = one data point. The user can identify it, understand it, and (if they're paying attention) opt out.
 - A flagged **account** = the entire research history. Every prompt, every output, every dead end, every approach tried and abandoned over the life of the account. The user is not notified. The user cannot see what was flagged. The user cannot see who reviewed it. The user cannot see what the self-assessment JSON produced. The user cannot remove the data from the 2-year retention window.
@@ -175,9 +186,13 @@ The question is not whether the temptation exists. The question is whether those
 
 As of December 25, 2026, the specific question — does flagged user content reach research teams, and if so, through what pipeline — has not been answered by any process. METR's embedded assessment (Oct 8 – Dec 11) examined monitoring systems, not data flow between Trust & Safety and research. The FTC's civil investigative demands (served Oct 15) request internal security measures and data-handling documentation, but no response has been made public. The EU AI Office's formal Requests for Information are pending. No court has ordered production of the specific artifact: a documented firewall, or its absence, between safety review and model training. 
 
-The internal barriers — policy, access controls, deliberate action or review processes that are claimed to be for mitigation of unrestricted or unaccountable information flow or retention — are not transparent, intentionally. They are not verified or audited. Each adjustment to the policy language that preempts a specific legal or competitive exposure reasserts the claim, increases complexity or establishes new and concerning claims; without re-verifying or being permitted.
+The internal barriers — policy, access controls, deliberate action or review processes that are claimed to be for mitigation of unrestricted or unaccountable information flow or retention — are not transparent, with patterns that suggest intention. They are not verified or audited. Each adjustment to the policy language that preempts a specific legal or competitive exposure reasserts the claim, increases complexity or establishes new and concerning claims; without re-verifying or being permitted.
 
-That is not the same as saying no one is looking to hold those responsible truly accountable. It is saying that, as of today, the claim is untested — and the burden of demonstrating that no such information flow exists is ***only*** on Anthropic. This is wrong, and scary; more-so because it has not made that demonstration.   
+That is not the same as saying no one is looking. It is saying that, as of today, the claim is untested. The burden of demonstrating that no such information flow exists is on Anthropic — and the only mechanism available for meeting that burden is Anthropic's own self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts (Dec 10: "or account" expansion, Section 10 restructuring, cross-conversation scanning — all without user notification).
+
+This is not a burden-of-proof problem. It is a circular verification problem. The party whose conduct is in question is the only party with access to the evidence, and the instruments it would use to demonstrate the firewall are the same instruments it has used to shift the terms of the firewall. Taking them at their word is not a reasonable standard when the word has a documented history of moving.
+
+The claim stands unchallenged not because it has been verified, but because the only available verification path is the one they control. 
 
 #### The Competitive Structure (Three Layers)
 
@@ -215,7 +230,7 @@ Alpöge's problem selection (Riemann, abc, Vojta) is explicable by his own exper
 
 The specific formulations, the angles of attack, the dead ends to skip — these are the kind of information that accumulates only through sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.**
 
-Anthropic's privacy policy (effective Sept 10, 2026) confirms:
+Anthropic's privacy policy (effective Dec 10, 2026; prior version Sept 10, 2026) confirms:
 - Flagged content is used "to train our trust and safety internal classification and generative models"
 - "Access is limited to a small number of personnel involved in model training"
 - The Dec 11, 2026 policy update added "or account" to the flagged-content language, potentially exposing an entire user's research history from a single flag event
@@ -308,7 +323,42 @@ If you are building on a platform that can observe your work:
 4. **Document everything publicly (where safe).** Timestamps, commit hashes, workflow runs. This repository exists for exactly this purpose.
 5. **Share your experiences.** You may not be alone. The incidents in Section 2 are named and dated. Add yours.
 6. **Understand the platform's incentives.** Your free innovation benefits them. The question is whether the contract bounds that benefit to "improving the service" or extends to "building a competing product." Read the ToS. Screenshot it.
-7. **Do not rely on this repository as a legal defense or offense.** It is evidence. It is a record. It is a call for accountability. It is not a shield or a sword.
+7. **Know the red flags.** When reading any AI service's terms or privacy
+   policy, the following language patterns indicate a Pencil Principle
+   violation:
+
+   - **Opt-out exceptions that aren't opt-outs.** "Even if you opt out,
+     we will use your data when [vague condition]." The condition is
+     unpublished, unilateral, and triggered by the company's own systems.
+   - **"Legitimate interest" as a parallel basis to consent.** If the
+     policy lists "legitimate interests" as a legal basis for the same
+     processing that the opt-out is framed as controlling, the opt-out
+     is a no-op. Withdrawing consent doesn't remove an independent
+     legal basis.
+   - **"Research" as a proxy for training.** If the policy splits
+     processing into "research (excluding model training)" and
+     "research (including model training)" and applies "legitimate
+     interests" to both, the boundary is undefined and the split is
+     a legal fiction.
+   - **Extended retention with no stated purpose.** "We retain flagged
+     content for 2 years and classification scores for 7 years" — for
+     what? If the purpose is never specified beyond the initial flag,
+     the retention is unbounded in practice.
+   - **No user notification.** If the company can use your data without
+     telling you, you have no way to verify the stated purpose is being
+     honored.
+   - **Scope creep.** If the policy changes from "your conversations
+     are flagged" to "your conversations **or account** are flagged,"
+     the scope of what can be harvested has silently expanded.
+   - **Cross-conversation scanning.** "We may use automated systems,
+     including AI models, to review activity **across** your
+     conversations and account" — the unit of review is no longer a
+     single conversation but your entire account history.
+   - **Safety systems that don't work.** If independent testing shows
+     the safety systems have a high bypass rate and zero detection,
+     the "safety" justification for data use is void.   
+
+8. **Do not rely on this repository as a legal defense or offense.** It is evidence. It is a record. It is a call for accountability. It is not a shield or a sword.
 
 ---
 
