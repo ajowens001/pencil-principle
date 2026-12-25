@@ -7,7 +7,7 @@ I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAK
 
 ***Re: Anthropic's Dec 10, 2026 privacy policy changes***
 
-You own a pencil factory or fashion a pencil from a tree you cut down that was grown on someone else's land. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to their novel, under your name, and sell it back to them. You made it because you had 'legitimate interest' for doing it too, and tell them it's 'for the safety of the paper.'
+You own a pencil factory built on the backs and domain of someone else. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to one of the novels you read, under your name, and eventually sell it back to them. You made it because you had, or found inspiration for, a 'legitimate interest' that aligns, misdirecting them away from **how** the material for the sequel was obtained and written, and tell them it's 'for the safety of the paper.'
 
 That is not a metaphor. That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes are in focus here:
 
@@ -31,6 +31,8 @@ The questions we want answered:
 - How long do they truly need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
 - What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
 - What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
+- Why is a company named 'Anthropic' focusing on hiring competition-law attorneys, as if they are more concerned with profit from what they get in data; rather than the stewardship of knowledge and intelligence to which they claim right to gate access?
+- Why would you truly allow developers or inventors be fearful of continued building? 
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
