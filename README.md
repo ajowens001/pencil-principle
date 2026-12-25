@@ -165,7 +165,11 @@ The "or account" language means a single flag event — the criteria for which a
 
 Anyone who believes that no one in that position has ever considered using that data for competitive advantage is not being cautious. They are being naive. The question is not whether the temptation exists. The question is whether the firewall is real, and whether anyone outside the company can verify that it is.
 
-The answer, as of December 25, 2026, is: **no one can verify it. No one has tried to. No regulator has asked. No court has ordered production. The firewall is a claim, not a fact.**   
+As of December 25, 2026, the specific question — does flagged user content reach research teams, and if so, through what pipeline — has not been answered by any process. METR's embedded assessment (Oct 8 – Dec 11) examined monitoring systems, not data flow between Trust & Safety and research. The FTC's civil investigative demands (served Oct 15) request internal security measures and data-handling documentation, but no response has been made public. The EU AI Office's formal Requests for Information are pending. No court has ordered production of the specific artifact: a documented firewall, or its absence, between safety review and model training. 
+
+The internal barriers — policy, access controls, deliberate action or review processes that are claimed to be for mitigation of unrestricted or unaccountable information flow or retention — are not transparent, intentionally. They are not verified or audited. Each adjustment to the policy language that preempts a specific legal or competitive exposure reasserts the claim, increases complexity or establishes new and concerning claims; without re-verifying or being permitted.
+
+That is not the same as saying no one is looking to hold those responsible truly accountable. It is saying that, as of today, the claim is untested — and the burden of demonstrating that no such information flow exists is ***only*** on Anthropic. This is wrong, and scary; more-so because it has not made that demonstration.   
 
 #### The Competitive Structure (Three Layers)
 
