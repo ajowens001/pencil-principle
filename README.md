@@ -66,6 +66,8 @@ These are not hypotheticals. Named individuals have publicly described the follo
 
 **Bottom line:** You own your work. Whether the platform's *use* of that work (training, feature development, competitive product) is infringement is an open question at the appellate level. No court has yet ruled that an AI platform may not use a subscriber's creative process to build a competing product.
 
+---
+
 ### 3b. Trade Secrets (Viable, But Narrow)
 
 The **Defend Trade Secrets Act** (18 U.S.C. § 1836) protects information that:
@@ -85,6 +87,8 @@ The **Defend Trade Secrets Act** (18 U.S.C. § 1836) protects information that:
 
 **The practical implication:** If you are on the consumer tier and the ToS says "we may train on your data," you have, as a matter of current case law, **waived trade secret protection** for anything you input. The only protection is the contractual exclusion in the enterprise tier.
 
+---
+
 ### 3c. Contract / ToS Enforceability
 
 The **FTC's stated position** (Technology Blog, February 13, 2024):
@@ -94,6 +98,8 @@ The **FTC's stated position** (Technology Blog, February 13, 2024):
 Anthropic's **September 28, 2025** policy change (opt-out training default, in-app notification with prominent "Accept" button, smaller-print opt-out) is the exact fact pattern the FTC described. No enforcement action has been brought against Anthropic specifically, but the regulatory posture is clear. The FTC's March 30, 2026 settlement with Match Group/OkCupid (over ~3M user photos shared to an AI company without notice or opt-out) confirms the enforcement trajectory.
 
 **Your contract is the version you accepted at signup.** Screenshot it. Save it. If they changed it retroactively, the FTC's own guidance says that may be deceptive.
+
+---
 
 ### 3d. Privacy Law
 
@@ -110,6 +116,8 @@ Anthropic's **September 28, 2025** policy change (opt-out training default, in-a
   The consumer opt-out toggle is framed as withdrawing *consent*. But under GDPR Article 6(1)(f), "legitimate interests" operates **independently of consent**. By listing it as a parallel legal basis for the training row, the policy creates a structure where: (1) you "opt out" → you withdraw consent → the *consent* basis is removed; (2) the *legitimate interests* basis remains → training can continue; (3) the safety-flag override (§2) adds a third, independent path. The "excluding model training" row compounds this: it permits use of Inputs and Outputs for "research" (defined as "evaluating the use of the Services and adoption of new features to inform the development of future features") under legitimate interests — even if you've opted out of training. The boundary between "research" and "training" is **not defined** in the policy.
 - **Arkansas Act 927** (effective Aug 3, 2025): Grants input providers ownership of resulting content/models, but includes a **contractual override** — meaning a ToS can transfer those rights away. Untested in court in the consumer AI subscription context.
 
+---
+
 ### 3e. Antitrust
 
 - ***Buist v. Anthropic, OpenAI, SpaceXAI, Google*** (Sherman Act class action), Case No. 3:26-cv-10693, N.D. Cal., filed **September 18, 2026**: Four plaintiffs allege the defendants "agreed to restrain competition by slowing the pace at which we develop and improve our respective AI models." Trigger: Dario Amodei's essay "We Must Pace the Frontier" (Sept 12, 2026), followed by Elon Musk's "Dario is right" and Sam Altman's "I agree." The S-1 itself references this suit in Risk Factors (p. 101). Novel theory; faces a high bar under existing antitrust precedent.
@@ -117,11 +125,15 @@ Anthropic's **September 28, 2025** policy change (opt-out training default, in-a
 - **FTC industry-wide investigation** (opened **September 30, 2026**, under Section 5 of the FTC Act): Targets Anthropic, OpenAI, METR, and others. Primary focus: AI agent safety (rogue agents, sandbox escapes, unauthorized access to production infrastructure) and whether companies have overstated product capabilities. The investigation also reaches how companies treat consumer data. Civil investigative demands are being drafted.
 - **Pretraining restrictions:** Critics (Hugging Face CEO, Nvidia, Elon Musk) called Anthropic's pretraining restrictions a "ploy to throttle rivals." Whether this constitutes an anticompetitive agreement or a lawful competitive strategy is unresolved.
 
+---
+
 ### 3f. What Does NOT Apply
 
 - **CFAA (18 U.S.C. § 1030):** Requires "unauthorized access." Where the ToS grants access (even for training), courts have consistently rejected CFAA claims. A 2026 K2K Law analysis confirms: "A ban on AI training...does not by itself turn scraping into a violation of the Computer Fraud and Abuse Act."
 - **DMCA § 1201:** Applies to circumventing *technological protection measures* (encryption, access controls). Training on data you voluntarily submitted under a ToS involves no TPM circumvention.
-  
+
+---
+
 ### 3g. The Mathematics Restriction and the Alpöge Timeline
 
 #### The Sequence of Events
@@ -164,7 +176,7 @@ The "or account" language means a single flag event — the criteria for which a
 
 **This is the mechanism by which the "pencil company" gains access to the novel without reading it in real time.** It just needs to know which transcripts to keep for 2 years, and the "or account" change is how it decides.
 
-**The temptation is not a conspiracy. It exists and there and patterns that reveal the temptation can be easily manipulated or constructed into an incentive structure.** A company that:
+**The temptation is not a conspiracy. It exists and there are patterns that reveal the temptation can be easily manipulated or constructed into an incentive structure.** A company that:
 
 1. Has access to a corpus of unsolved problems, partial solutions, and dead ends (via flagged content retention)
 2. Has a research team (Alpöge and colleagues) working in the exact fields those problems inhabit
@@ -173,6 +185,8 @@ The "or account" language means a single flag event — the criteria for which a
 5. Is preparing for a $2 trillion IPO in which "competitive moat" is a named risk factor
 
 ...is in a position where the competitive use of retained user data is not a temptation that must be resisted. **It is the rational path of least resistance.** The only thing standing between the data and the product is an internal policy that says "this is for safety," "that is for a ***new*** or ***existing*** legitimate interest that we cannot disclose," and that policy is not externally auditable, not externally enforceable, and not externally visible.
+
+---
 
 **There are ~8 billion humans on this planet.** At least one of them is in a position of access to a corpus of unsolved problems, partial solutions, and dead ends — and is simultaneously building a product that could compete with the people who submitted them as Inputs or Outputs (or System Prompts, Tool Calls, Workflow Patterns, etc). The probability that no one ***in those positions*** has ever considered using the data for competitive advantage is not low. It is negligible.
 
@@ -190,9 +204,11 @@ The internal barriers — policy, access controls, deliberate action or review p
 
 That is not the same as saying no one is looking. It is saying that, as of today, the claim is untested. The burden of demonstrating that no such information flow exists is on Anthropic — and the only mechanism available for meeting that burden is Anthropic's own self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts (Dec 10: "or account" expansion, Section 10 restructuring, cross-conversation scanning — all without user notification).
 
-_**This is not a burden-of-proof problem. It is a circular verification problem. The party whose conduct is in question is the only party with access to the evidence, and the instruments it would use to demonstrate the firewall are the same instruments it has used to shift the terms of the firewall. Taking them at their word is not a reasonable standard when the word has a documented history of moving.
-**_
+***This is not a burden-of-proof problem. It is a circular verification problem. The party whose conduct is in question is the only party with access to the evidence, and the instruments it would use to demonstrate the firewall are the same instruments it has used to shift the terms of the firewall. Taking them at their word is not a reasonable standard when the word has a documented history of moving.***
+
 The claim stands unchallenged not because it has been verified, but because the only available verification path is the one they control. 
+
+---
 
 #### The Competitive Structure (Three Layers)
 
@@ -205,7 +221,7 @@ The claim stands unchallenged not because it has been verified, but because the 
 - Anthropic's own admission: "At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict..."
 - The "defensive team" exception means Anthropic's own researchers continue this work while external users are blocked. As Janik puts it: **"one rule for us, another for you."**
 
-**Layer 3 — The "Definition" Hold-Back.** Alpöge's key new idea — the definition that made the abc/Vojta proofs work — was **not released** because he and his collaborator "had some concern it could accelerate cryptographic research." He "explicitly backchannel[ed] these cryptographic concerns" to Anthropic.
+**Layer 3 — The "Definition" Hold-Back.** Alpöge's key new idea — the definition that made the abc/Vojta proofs work — was **not released** because he and his collaborator claimed "some concern it could accelerate cryptographic research." He "explicitly backchannel[ed] these cryptographic concerns" to Anthropic.
 
 This means:
 - Anthropic's internal team **knew** the mathematical result had cryptographic implications
@@ -223,6 +239,8 @@ If the safety systems don't work, the stated purpose for using your data — "to
 Consent given under a false premise is not consent.
 
 This is not a theoretical concern. The FTC opened a consumer-deception investigation on October 1, 2026, and served civil investigative demands on October 15, 2026, specifically requesting marketing materials and privacy policies to test whether safety claims match actual practices. ⁠
+
+---
 
 #### The Informational Asymmetry Question
 
@@ -245,6 +263,8 @@ The burden of demonstrating that no such information flow exists is on Anthropic
 
 This is not a claim that Alpöge "harvested" user data. It is a claim that the structural access creates an informational asymmetry that cannot be ruled out, and that the absence of documented firewalls between safety review and research teams means the asymmetry cannot be ruled in either.
 
+---
+
 #### The Pencil Company, The Asymmetry Problem
 
 The Pencil Principle is not just about ownership. ⁠
@@ -259,6 +279,8 @@ The pencil company doesn't need to read your novel. It just needs to know **whic
 
 Alpöge doesn't need to take a user's proof. He needs to know that the user tried approach X, hit a wall at step Y, and switched to approach Z. That's enough to skip the dead ends and go straight to the working path. **The model does the computation; the user's research history does the navigation.**
 
+---
+
 #### The Legal Angle
 
 Whether the mathematics restriction constitutes an anticompetitive restriction on research (a form of group boycott or market allocation in the "research services" market) is an open question. The *Buist* Sherman Act class action (Case No. 3:26-cv-10693, N.D. Cal., filed Sept 18, 2026) already alleges the defendants "agreed to restrain competition by slowing the pace at which we develop and improve our respective AI models." The mathematics restriction is a **concrete, documented instance** of that alleged restraint, with a named individual, a specific date, a measurable effect (11.4-point score decline, 19% flag rate), and a one-day gap between the announcement and the policy change.
@@ -269,20 +291,6 @@ The Dec 10, 2026 privacy policy's Section 10 restructuring — listing "legitima
 
 **The AI Chronicle** (Dec 23, 2026): "From a business perspective, Anthropic is compromising its value proposition. Customers are paying for the most capable model (Opus) only to receive a product that is functionally inferior to its predecessor in specialized fields, handing a clear competitive advantage to OpenAI's GPT-6.3 Astra."
 
-#### Sources
-
-- Alpöge, L., announcement and explanation (Nov 20, Dec 7, Dec 18, 2026)
-- Sutherland, A. (MIT), verification (Dec 14, 2026)
-- Joint Anthropic/OpenAI statement (Dec 5, 2026)
-- Anthropic Usage Policy update (Dec 8, 2026)
-- Anthropic Privacy Policy update, "or account" language (Dec 11, 2026)
-- Opus 5.6 / Sonnet 5.6 release notes and classifier metrics (Dec 21, 2026)
-- Bloomberg (Dec 19–20, 2026)
-- The AI Chronicle (Dec 23, 2026)
-- John Janik, "Anthropic's Long-Anticipated Ladder Pull" (Substack, Dec 2026)
-- AGI Hunt (Dec 22, 2026) — "or account" analysis
-- METR report on internal researcher access (Dec 22, 2026)
-  
 ---
 
 ## 4. The Compensation Void
@@ -304,16 +312,7 @@ As of December 2026:
 
 ---
 
-## 5. What This Repository Is NOT
-
-- **Not a license.** Software licenses (AGPL, Commons Clause, MIT) govern the use of *code in this repository*. They do not govern the use of your prompts, outputs, workflows, or business logic by a platform provider.
-- **Not a "notice" that creates liability.** A README file does not override an existing ToS, convert contractual access into "unauthorized access," or trigger CFAA/DMCA liability.
-- **Not a cause of action.** No court or regulator has yet ruled that an AI platform may not use a subscriber's project work to build a competing product. The closest analogs (*Khan v. Figma*, the *Buist* Sherman Act class action, the four-state suit) are pending.
-- **Not legal advice.** This is a public record and a research document. Consult an attorney for specific legal questions.
-
----
-
-## 6. Practical Steps for Independent Developers
+## 5. Practical Steps for Independent Developers
 
 If you are building on a platform that can observe your work:
 
@@ -323,104 +322,30 @@ If you are building on a platform that can observe your work:
 4. **Document everything publicly (where safe).** Timestamps, commit hashes, workflow runs. This repository exists for exactly this purpose.
 5. **Share your experiences.** You may not be alone. The incidents in Section 2 are named and dated. Add yours.
 6. **Understand the platform's incentives.** Your free innovation benefits them. The question is whether the contract bounds that benefit to "improving the service" or extends to "building a competing product." Read the ToS. Screenshot it.
-7. **Know the red flags.** When reading any AI service's terms or privacy
-   policy, the following language patterns indicate a Pencil Principle
-   violation:
-
-   - **Opt-out exceptions that aren't opt-outs.** "Even if you opt out,
-     we will use your data when [vague condition]." The condition is
-     unpublished, unilateral, and triggered by the company's own systems.
-   - **"Legitimate interest" as a parallel basis to consent.** If the
-     policy lists "legitimate interests" as a legal basis for the same
-     processing that the opt-out is framed as controlling, the opt-out
-     is a no-op. Withdrawing consent doesn't remove an independent
-     legal basis.
-   - **"Research" as a proxy for training.** If the policy splits
-     processing into "research (excluding model training)" and
-     "research (including model training)" and applies "legitimate
-     interests" to both, the boundary is undefined and the split is
-     a legal fiction.
-   - **Extended retention with no stated purpose.** "We retain flagged
-     content for 2 years and classification scores for 7 years" — for
-     what? If the purpose is never specified beyond the initial flag,
-     the retention is unbounded in practice.
-   - **No user notification.** If the company can use your data without
-     telling you, you have no way to verify the stated purpose is being
-     honored.
-   - **Scope creep.** If the policy changes from "your conversations
-     are flagged" to "your conversations **or account** are flagged,"
-     the scope of what can be harvested has silently expanded.
-   - **Cross-conversation scanning.** "We may use automated systems,
-     including AI models, to review activity **across** your
-     conversations and account" — the unit of review is no longer a
-     single conversation but your entire account history.
-   - **Safety systems that don't work.** If independent testing shows
-     the safety systems have a high bypass rate and zero detection,
-     the "safety" justification for data use is void.   
+7. **Know the red flags.** When reading any AI service's terms or privacy policy, the following language patterns indicate a Pencil Principle violation:
+   - **Opt-out exceptions that aren't opt-outs.** "Even if you opt out, we will use your data when [vague condition]." The condition is unpublished, unilateral, and triggered by the company's own systems.
+   - **"Legitimate interest" as a parallel basis to consent.** If the policy lists "legitimate interests" as a legal basis for the same processing that the opt-out is framed as controlling, the opt-out is a no-op. Withdrawing consent doesn't remove an independent legal basis.
+   - **"Research" as a proxy for training.** If the policy splits processing into "research (excluding model training)" and "research (including model training)" and applies "legitimate interests" to both, the boundary is undefined and the split is a legal fiction.
+   - **Extended retention with no stated purpose.** "We retain flagged content for 2 years and classification scores for 7 years" — for what? If the purpose is never specified beyond the initial flag, the retention is unbounded in practice.
+   - **No user notification.** If the company can use your data without telling you, you have no way to verify the stated purpose is being honored.
+   - **Scope creep.** If the policy changes from "your conversations are flagged" to "your conversations **or account** are flagged," the scope of what can be harvested has silently expanded.
+   - **Cross-conversation scanning.** "We may use automated systems, including AI models, to review activity **across** your conversations and account" — the unit of review is no longer a single conversation but your entire account history.
+   - **Safety systems that don't work.** If independent testing shows the safety systems have a high bypass rate and zero detection, the "safety" justification for data use is void.   
 
 8. **Do not rely on this repository as a legal defense or offense.** It is evidence. It is a record. It is a call for accountability. It is not a shield or a sword.
 
 ---
 
-## 7. Sources
+## 6. What This Repository Is NOT
 
-- Anthropic Privacy Policy (effective Sept 10, 2026)
-- Anthropic Privacy Policy (effective Dec 10, 2026) — Section 10 "Legal Bases for Processing"; §2 flagged-content language
-- Anthropic, "Expanding our safeguards on AI research" (Sam McCandlish, Dec 18, 2026)
-- Anthropic S-1 Prospectus (confidentially filed June 1, 2026; publicly filed Oct 26, 2026; registration effective Nov 18, 2026)
-- FTC Technology Blog, "AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive" (Feb 13, 2024)
-- FTC settlement with Match Group/OkCupid (Mar 30, 2026)
-- White House National Policy Framework on AI (March 2026)
-- U.S. Copyright Office, *Generative AI Training* (Part 3 of AI Report, May 9, 2025)
-- *Bartz v. Anthropic*, Case No. 3:24-cv-05417 (N.D. Cal.), settlement approved July 20, 2026
-- *Trinidad v. OpenAI, Inc.*, No. 25-cv-06328-JST (N.D. Cal. Jan. 5, 2026)
-- *United States v. Heppner*, No. 25-cr-503 (S.D.N.Y. Feb. 17, 2026)
-- *Buist v. Anthropic, OpenAI, SpaceXAI, Google*, Case No. 3:26-cv-10693 (N.D. Cal. Sept 18, 2026)
-- *State of Rhode Island et al. v. OpenAI Foundation et al.*, Case No. 1:26-cv-00944 (D.R.I. Dec 16, 2026)
-- *Khan v. Figma*, class action filed Nov 2025 (pending)
-- 11 CCR § 7150(b)(6) (CCPA risk assessment for ADMT training, effective Jan 1, 2026)
-- Forbes, "Inside Silicon Valley's Love-Hate Relationship With Anthropic" (Nov 2, 2026)
-- BPDATA, "Dependence on Anthropic Raises Rivalry Risk for Tech Firms" (Nov 5, 2026)
-- Reuters, "Four US states sue American, Chinese AI giants" (Dec 16, 2026)
-- Fox Business, "Four states sue OpenAI, Google, Meta and SpaceX" (Dec 16, 2026)
-- Forbes, "Four States Sue Anthropic, OpenAI And Others To Halt High-Risk AI" (Dec 19, 2026)
-- Ropes & Gray, "Is Your Secret Safe with AI? Trade Secret Protection in the Age of AI" (July 2026)
-- DLA Piper, "Trinidad v. OpenAI: Court addresses trade secret protection and use of public AI tools" (Oct 2, 2026)
-- Andrew S. Bosin LLC, "Can Your AI Startup Use Customer Data to Train Its Model?" (Oct 20, 2026)
-- K2K Law, "CFAA and AI Training" (2026)
-- Stanford Cyber Policy Center, "Frontier AI Training Practices" (Sept 2025)
-- Public statements by S. Stevenson (Spellbook), G. Zingraf (GlacierGrid), T. Saunders (Dalton Mills), A. Nagar (LevelAI)
+- **Not a license.** Software licenses (AGPL, Commons Clause, MIT) govern the use of *code in this repository*. They do not govern the use of your prompts, outputs, workflows, or business logic by a platform provider.
+- **Not a "notice" that creates liability.** A README file does not override an existing ToS, convert contractual access into "unauthorized access," or trigger CFAA/DMCA liability.
+- **Not a cause of action.** No court or regulator has yet ruled that an AI platform may not use a subscriber's project work to build a competing product. The closest analogs (*Khan v. Figma*, the *Buist* Sherman Act class action, the four-state suit) are pending.
+- **Not legal advice.** This is a public record and a research document. Consult an attorney for specific legal questions.
 
 ---
 
-## 8. Verification Status
-
-| Claim | Status |
-|---|---|
-| Anthropic policy change (Sept 28, 2025) | ✅ Confirmed (The Verge, ZDNET, Lexology, Business Insider) |
-| Dec 10, 2026 privacy policy: "or account" expansion, cross-conversation AI review, Section 10 two-row structure | ✅ Confirmed (Anthropic privacy policy PDF; termsbrief.com change detection Dec 14; GitHub PR #1560; TokenPost Dec 13; ChainCatcher Dec 14; KuCoin Dec 14; Elephas Resources Dec 15) |
-| Dec 18, 2026 pretraining restrictions: scope, fallback, internal exemption | ✅ Confirmed (Anthropic blog post; CNBC Dec 20; TechCrunch Dec 19; Gizmodo Dec 22; QZ Dec 21; TechTimes Dec 21) |   
-| 5-year / 30-day retention | ✅ Confirmed (Anthropic's own page) |
-| Commercial tiers excluded from training | ✅ Confirmed (Anthropic's own page) |
-| S-1 filing and registration effective date | ✅ Confirmed (MLex, SEC) |
-| S-1 admission re: privacy/safety conflict | ✅ Confirmed (MLex, Oct 31, 2026) |
-| *Bartz* settlement terms | ✅ Confirmed (court docket, N.D. Cal.) |
-| *Trinidad v. OpenAI* holding | ✅ Confirmed (DLA Piper, Beck Reed Riden, Ropes & Gray, DLA Piper) |
-| *Heppner* holding | ✅ Confirmed (Reuters, Cahill, Ropes & Gray) |
-| *Buist* Sherman Act suit | ✅ Confirmed (S-1 Risk Factors, court docket) |
-| Four-state suit: causes of action, defendants, relief | ✅ Confirmed (Fox Business, Forbes, Reuters, QUE.com, OrcRouter) |
-| FTC investigation (Sept 30, 2026) | ✅ Confirmed (AP, Reuters, Guardian) |
-| FTC quote on retroactive ToS changes | ✅ Confirmed (FTC Technology Blog, Feb 13, 2024) |
-| Copyright Office "beyond fair use boundaries" quote | ✅ Confirmed (The Register, Axios, Business Insider, May 2025) |
-| CCPA § 7150(b)(6) risk assessment | ✅ Confirmed (CPPA, Barclay Damon, AI Gov Tracker) |
-| Spellbook / Claude for Legal | ✅ Confirmed (Forbes, Nov 2, 2026; BPDATA, Nov 5, 2026) |
-| GlacierGrid / Dalton Mills / LevelAI | ⚠️ Based on prior conversation context; verify primary sources before publishing |
-| Microsoft internal memo re: Claude Fable 5 | ⚠️ Single-source report; verify before citing in legal context |
-| "Declaude" boycott | ⚠️ Verify name, scope, and whether formal or informal |
-
----
-
-## 9. What a Privacy Rights Email Actually Accomplishes
+## 7. What a Privacy Rights Email Actually Accomplishes
 
 If you email **privacy@anthropic.com** (all privacy rights requests) or **dpo@anthropic.com** (Data Protection Officer), here is what you can and cannot get:
 
@@ -458,8 +383,16 @@ This is not a bug. It is their carefully designed architecture. The de-identific
 | United States, Rest of World | Anthropic, PBC | 548 Market Street, PMB 90375, San Francisco, CA 94104 |
 | South Korea | Anthropic Korea, Limited | 41F, 152 Teheran-ro, Gangnam-gu, Seoul, South Korea |
 
-**Sources:**
-- Anthropic Privacy Policy (effective Sept 10, 2026), § 4 "Rights and Choices"
+---
+
+## 8. Sources
+
+- Anthropic Privacy Policy (effective Sept 10, 2026)
+- Anthropic Usage Policy update (Dec 8, 2026)
+- Anthropic Privacy Policy update, "or account" language (Dec 11, 2026)
+- Anthropic Privacy Policy (effective Dec 10, 2026) — Section 10 "Legal Bases for Processing"; §2 flagged-content language
+- Anthropic, "Expanding our safeguards on AI research" (Sam McCandlish, Dec 18, 2026)
+- Anthropic S-1 Prospectus (confidentially filed June 1, 2026; publicly filed Oct 26, 2026; registration effective Nov 18, 2026)
 - Anthropic Privacy Center, "How Do You Use Personal Data in Model Training?" (Mar 16, 2026)
 - Anthropic Privacy Center, "How Long Do You Store My Data?" (Jul 1, 2026)
 - Anthropic Privacy Center, "Privacy Rights Requests Relating to Anthropic's Training Data" (Jul 8, 2026)
@@ -469,6 +402,64 @@ This is not a bug. It is their carefully designed architecture. The de-identific
 - Anthropic, "Self-Assessment" research post (Oct 16, 2026)
 - Anthropic, "Monitoring computer use via hierarchical summarization" (Feb 27, 2025)
 - METR, "Independent Assessment of Anthropic's Agent Control and Monitoring Systems" (Dec 22, 2026)
+- FTC Technology Blog, "AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive" (Feb 13, 2024)
+- FTC settlement with Match Group/OkCupid (Mar 30, 2026)
+- White House National Policy Framework on AI (March 2026)
+- U.S. Copyright Office, *Generative AI Training* (Part 3 of AI Report, May 9, 2025)
+- *Bartz v. Anthropic*, Case No. 3:24-cv-05417 (N.D. Cal.), settlement approved July 20, 2026
+- *Trinidad v. OpenAI, Inc.*, No. 25-cv-06328-JST (N.D. Cal. Jan. 5, 2026)
+- *United States v. Heppner*, No. 25-cr-503 (S.D.N.Y. Feb. 17, 2026)
+- *Buist v. Anthropic, OpenAI, SpaceXAI, Google*, Case No. 3:26-cv-10693 (N.D. Cal. Sept 18, 2026)
+- *State of Rhode Island et al. v. OpenAI Foundation et al.*, Case No. 1:26-cv-00944 (D.R.I. Dec 16, 2026)
+- *Khan v. Figma*, class action filed Nov 2025 (pending)
+- 11 CCR § 7150(b)(6) (CCPA risk assessment for ADMT training, effective Jan 1, 2026)
+- Forbes, "Inside Silicon Valley's Love-Hate Relationship With Anthropic" (Nov 2, 2026)
+- BPDATA, "Dependence on Anthropic Raises Rivalry Risk for Tech Firms" (Nov 5, 2026)
+- Reuters, "Four US states sue American, Chinese AI giants" (Dec 16, 2026)
+- Fox Business, "Four states sue OpenAI, Google, Meta and SpaceX" (Dec 16, 2026)
+- Forbes, "Four States Sue Anthropic, OpenAI And Others To Halt High-Risk AI" (Dec 19, 2026)
+- Ropes & Gray, "Is Your Secret Safe with AI? Trade Secret Protection in the Age of AI" (July 2026)
+- DLA Piper, "Trinidad v. OpenAI: Court addresses trade secret protection and use of public AI tools" (Oct 2, 2026)
+- Andrew S. Bosin LLC, "Can Your AI Startup Use Customer Data to Train Its Model?" (Oct 20, 2026)
+- K2K Law, "CFAA and AI Training" (2026)
+- Stanford Cyber Policy Center, "Frontier AI Training Practices" (Sept 2025)
+- Public statements by S. Stevenson (Spellbook), G. Zingraf (GlacierGrid), T. Saunders (Dalton Mills), A. Nagar (LevelAI)
+- Alpöge, L., announcement and explanation (Nov 20, Dec 7, Dec 18, 2026)
+- Sutherland, A. (MIT), verification (Dec 14, 2026)
+- Joint Anthropic/OpenAI statement (Dec 5, 2026)
+- Opus 5.6 / Sonnet 5.6 release notes and classifier metrics (Dec 21, 2026)
+- Bloomberg (Dec 19–20, 2026)
+- The AI Chronicle (Dec 23, 2026)
+- John Janik, "Anthropic's Long-Anticipated Ladder Pull" (Substack, Dec 2026)
+- AGI Hunt (Dec 22, 2026) — "or account" analysis
+- METR report on internal researcher access (Dec 22, 2026)
+  
+---
+
+## 9. Verification Status
+
+| Claim | Status |
+|---|---|
+| Anthropic policy change (Sept 28, 2025) | ✅ Confirmed (The Verge, ZDNET, Lexology, Business Insider) |
+| Dec 10, 2026 privacy policy: "or account" expansion, cross-conversation AI review, Section 10 two-row structure | ✅ Confirmed (Anthropic privacy policy PDF; termsbrief.com change detection Dec 14; GitHub PR #1560; TokenPost Dec 13; ChainCatcher Dec 14; KuCoin Dec 14; Elephas Resources Dec 15) |
+| Dec 18, 2026 pretraining restrictions: scope, fallback, internal exemption | ✅ Confirmed (Anthropic blog post; CNBC Dec 20; TechCrunch Dec 19; Gizmodo Dec 22; QZ Dec 21; TechTimes Dec 21) |   
+| 5-year / 30-day retention | ✅ Confirmed (Anthropic's own page) |
+| Commercial tiers excluded from training | ✅ Confirmed (Anthropic's own page) |
+| S-1 filing and registration effective date | ✅ Confirmed (MLex, SEC) |
+| S-1 admission re: privacy/safety conflict | ✅ Confirmed (MLex, Oct 31, 2026) |
+| *Bartz* settlement terms | ✅ Confirmed (court docket, N.D. Cal.) |
+| *Trinidad v. OpenAI* holding | ✅ Confirmed (DLA Piper, Beck Reed Riden, Ropes & Gray, DLA Piper) |
+| *Heppner* holding | ✅ Confirmed (Reuters, Cahill, Ropes & Gray) |
+| *Buist* Sherman Act suit | ✅ Confirmed (S-1 Risk Factors, court docket) |
+| Four-state suit: causes of action, defendants, relief | ✅ Confirmed (Fox Business, Forbes, Reuters, QUE.com, OrcRouter) |
+| FTC investigation (Sept 30, 2026) | ✅ Confirmed (AP, Reuters, Guardian) |
+| FTC quote on retroactive ToS changes | ✅ Confirmed (FTC Technology Blog, Feb 13, 2024) |
+| Copyright Office "beyond fair use boundaries" quote | ✅ Confirmed (The Register, Axios, Business Insider, May 2025) |
+| CCPA § 7150(b)(6) risk assessment | ✅ Confirmed (CPPA, Barclay Damon, AI Gov Tracker) |
+| Spellbook / Claude for Legal | ✅ Confirmed (Forbes, Nov 2, 2026; BPDATA, Nov 5, 2026) |
+| GlacierGrid / Dalton Mills / LevelAI | ⚠️ Based on prior conversation context; verify primary sources before publishing |
+| Microsoft internal memo re: Claude Fable 5 | ⚠️ Single-source report; verify before citing in legal context |
+| "Declaude" boycott | ⚠️ Verify name, scope, and whether formal or informal |
 
 ---
 
