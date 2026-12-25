@@ -161,7 +161,7 @@ The "or account" language means a single flag event — the criteria for which a
 4. Has a pretraining block that prevents competitors from replicating the model
 5. Is preparing for a $2 trillion IPO in which "competitive moat" is a named risk factor
 
-...is in a position where the competitive use of retained user data is not a temptation that must be resisted. **It is the rational path of least resistance.** The only thing standing between the data and the product is an internal policy that says "this is for safety," and that policy is not externally auditable, not externally enforceable, and not externally visible.
+...is in a position where the competitive use of retained user data is not a temptation that must be resisted. **It is the rational path of least resistance.** The only thing standing between the data and the product is an internal policy that says "this is for safety," "that is for a ***new*** or ***existing*** legitimate interest that we cannot disclose," and that policy is not externally auditable, not externally enforceable, and not externally visible.
 
 Anyone who believes that no one in that position has ever considered using that data for competitive advantage is not being cautious. They are being naive. The question is not whether the temptation exists. The question is whether the firewall is real, and whether anyone outside the company can verify that it is.
 
