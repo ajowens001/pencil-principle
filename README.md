@@ -64,7 +64,7 @@ These are not hypotheticals. Named individuals have publicly described the follo
 - The **U.S. Copyright Office**, in Part 3 of its AI report (*Generative AI Training*, released May 9, 2025), stated: *"Making commercial use of vast troves of copyrighted works to produce expressive content that competes with them in existing markets, especially where this is accomplished through illegal access, goes beyond established fair use boundaries."* The Office also noted that training is "most transformative when the purpose is to deploy it for research, or in a closed system that constrains it to a non-substitutive task" — a distinction directly relevant to the pencil company scenario.
 - The **White House National Policy Framework** (March 2026) states that training on copyrighted material "does not violate copyright" but "acknowledges arguments to the contrary exist and therefore supports allowing the Courts to resolve this issue."
 
-**Bottom line:** You own your work. Whether the platform's *use* of that work (training, feature development, competitive product) is infringement is an open question at the appellate level. No court has yet ruled that an AI platform may not use a subscriber's creative process to build a competing product.
+**Bottom line:** You own your work. Whether the platform's *use* of that work (training, feature development, competitive product) is infringement is an open question at the appellate level. The institutions that are meant to protect your Intellectual Property seem just as indifferent to us as the Goliath companies they outwardly condemn or indict, with no true accountability in sight. No court has yet ruled that an AI platform may not use a subscriber's creative process to build a competing product.
 
 ---
 
