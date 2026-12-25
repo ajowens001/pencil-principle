@@ -261,7 +261,7 @@ What is **not** documented:
 - Whether internal Claude (the model Alpöge used) is trained on flagged user content in the same pipeline as the public model
 - Whether Alpöge, as a "Member of Technical Staff" with access to internal Claude, has visibility into what the model is being trained on, including flagged content
 
-The burden of demonstrating that no such information flow or retention exists, is ***only*** on Anthropic. It has not made that demonstration. The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
+The burden of demonstrating that no such information flow or retention exists, is ***only*** on the human beings with aligned interest at the company. They have not made that demonstration. The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
 
 This is not a claim that Alpöge "harvested" user data. It is a claim that the structural access creates an informational asymmetry that cannot be ruled out, and that the absence of documented firewalls between safety review and research teams means the asymmetry cannot be ruled in either.
 
