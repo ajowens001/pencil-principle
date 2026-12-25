@@ -9,7 +9,7 @@ I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAK
 
 You own a pencil factory or fashion a pencil from a tree you cut down that was grown on someone else's land. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to their novel, under your name, and sell it back to them. You made it because you had 'legitimate interest' for doing it too, and tell them it's 'for the safety of the paper.'
 
-That is not a metaphor. That is the documented sequence of events at Anthropic, and the specific mechanism by which it operates became visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes:
+That is not a metaphor. That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes:
 
 - The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
 - A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Continuous, cross-conversation scanning. Not subject to the training opt-out.
@@ -21,15 +21,16 @@ The stated justification for retaining this data are loose, unverifiable "legiti
 
 The questions we want answered: 
 - Does flagged user content reach Anthropic's research teams?  What do they do with it if so?
-- Why do users not have control over who sees their data, why is there no mechanism that forces these companies purporting legitimate interest to be required to request us for each time they claim they need access to the data?
+- Why do users not have control over who sees their data?
+- Why is there no mechanism that forces these companies purporting legitimate interest to be required to request us for each time they claim they need access to the data?
 - What do they actually process our data for, which includes Inputs and Outputs we consider intellectual property, under claims of 'legitimate interests'? 
-- Why is that not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
+- Why is what they do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
 - How do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
 - When do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we ***at least*** notified?
-- Why do policymaking offices ignore or dismiss our requirement for them to ***first*** request us for such access, for permission, which we reserve the right to withhold?
+- Why do both their own privacy offices and the policymaking offices meant to protect us either ignore or dismiss our reasonable requirement for these companies to: ***first*** request us for claimed access, for permission, which we reserve the right to withhold?
 - How long do they really need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
 - What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
-- What recourse do we have to achieve true accountability for those responsible, without them just walking away with a fine?
+- What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
