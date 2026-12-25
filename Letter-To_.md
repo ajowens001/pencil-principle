@@ -29,7 +29,7 @@ The questions we want answered:
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
-I am an independent developer who built extensively on Claude over many long-hour sessions, which are prime targets for these mechanisms. I have documented thorough research on patterns of the company, evolving timelines, the legal landscape, the specific policy language, and the verification status of every claim in a public repository: https://github.com/ajowens001/pencil-principle
+I am an independent developer who built extensively on Claude over long, many-hour sessions, which are *****prime***** targets for these mechanisms. I have documented thorough research validated on various surreptitious patterns of the company, evolving timelines, the legal landscape, the specific policy language, and the verification status of every claim in a public repository: https://github.com/ajowens001/pencil-principle. This applies to more than just Anthropic (GitHub/Microsoft; OpenAI; Meta; xAI; etc.) and we need to do something about it now before further harm can be done to the public and all aspects of their own Intellectual Property.
 
 ---
 [PERSONALIZED ASK — one sentence, see below]
@@ -47,64 +47,45 @@ December 25, 2026
 #
 #
 
-##
-FTC (ReportFraud.ftc.gov form, "What happened" field):
+## FTC (ReportFraud.ftc.gov form, "What happened" field):
 
 On December 10, 2026, Anthropic updated its privacy policy without user notification. Section 10 was restructured to list "legitimate interests" as a parallel legal basis to consent for model training, rendering the consumer opt-out a no-op. The flagged-content language expanded from "your conversations" to "your conversations or account," converting a single flagged conversation into the entire account history, retained for 2 years. This is the exact fact pattern described in the FTC's February 2024 guidance on "surreptitious, retroactive amendments." I am requesting that the Dec 10, 2026 privacy policy be included in the scope of the civil investigative demands served on October 15, 2026, and that the FTC request production of the documented firewall — or its absence — between Anthropic's Trust & Safety flagged-content review and its research teams.
 
-##
-
-CA AG Bonta (oag.ca.gov/report, "Describe the problem" field):
+## CA AG Bonta (oag.ca.gov/report, "Describe the problem" field):
 
 On December 10, 2026, Anthropic updated its privacy policy to list "legitimate interests" as a parallel legal basis to consent for model training. The consumer opt-out toggle is framed as withdrawing consent, but "legitimate interests" operates independently of consent. The opt-out is a no-op. This may violate CCPA § 1798.120 (right to opt out of sale/sharing) and the CCPA's requirement that a business honor a consumer's opt-out signal. I am requesting that your office flag this for the consumer protection division and assess whether the Dec 10 change constitutes a material change to the scope of data processing that requires separate, specific, informed consent.
 
----
-
-CPPA (calprivacy.ca.gov, complaint form):
+## CPPA (calprivacy.ca.gov, complaint form):
 
 Anthropic has not published the training data disclosure required by AB 2013 (effective January 1, 2026), which requires developers of generative AI systems to publicly disclose the sources and types of data used to train their models, including whether personal information is included. ⁠
 Additionally, the December 10, 2026 privacy policy update restructured Section 10 to list "legitimate interests" as a parallel legal basis to consent for model training, rendering the consumer opt-out a no-op. I am requesting that the CPPA (1) assess whether Anthropic is in compliance with AB 2013, and (2) add Anthropic to its investigation docket for potential CCPA violations related to the Dec 10 opt-out nullification.
 
----
-
-SEC (tips@sec.gov):
+## SEC (tips@sec.gov):
 
 Anthropic's S-1 (filed Oct 26, 2026; registration effective Nov 18, 2026) describes a "competitive moat" that depends on user data acquired through the Sept 28, 2025 opt-out policy change and the Dec 10, 2026 "legitimate interests" parallel basis. The FTC's own guidance (Feb 2024) describes retroactive ToS amendments expanding data use as potentially "unfair or deceptive." If the moat depends on data acquired through a potentially deceptive policy change, the S-1's description of competitive advantages is a material misstatement under Section 17(a)(2) of the Securities Act. Negligence is sufficient.
 
----
-
-Sen. McNerney (SB 813 / IVO framework):
+## Sen. McNerney (SB 813 / IVO framework):
 
 SB 813 (your bill, signed Sept 9, 2026) creates the IVO framework. ⁠
 The first IVO designations will be the test case for whether independent verification can actually see inside a frontier lab. I am asking that the IVO designation criteria explicitly include assessment of the data-use pipeline — not just model safety. The "circular verification problem" (the party whose conduct is in question is the only party with access to the evidence) is the reason independent verification must have embedded access to the data pipeline, not just the model.
 
----
-
-Sen. Padilla (SB 30):
+## Sen. Padilla (SB 30):
 
 SB 30 (introduced Dec 7, 2026) requires opt-in consent for AI training and expungement on revocation. The Dec 10, 2026 Anthropic privacy policy is the specific fact pattern that makes the bill urgent: "legitimate interests" is now listed as a parallel legal basis to consent, rendering the opt-out a no-op. I am asking that SB 30's expungement requirement explicitly cover de-identified training data, and that "consent" be defined to exclude "legitimate interests" as a substitute.
 
----
-
-Tim Sweeney (public reply to his Dec 9 X thread):
+## Tim Sweeney (public reply to his Dec 9 X thread):
 
 You called it Dec 9: "regulatory capture, plain and simple." Here's the specific mechanism. ⁠
 Dec 7: Alpöge announces 41 verified mathematical results (abc, Vojta, Mordell, Zilber-Pink, ERH) using internal Claude. Withholds the key definition. Dec 8: Anthropic blocks "most research on cryptography, number theory, complexity theory" for all external users. Internal models exempt. Dec 10: Privacy policy expands flagged-content retention from "your conversations" to "your conversations or account" — the entire history of a flagged user, retained 2 years, criteria unpublished, user not notified. Dec 18: Pretraining block. Internal models exempt. One rule for us, another for you. The opt-out is a no-op (legitimate interests as parallel basis). METR: 85% bypass rate, 0% human detection.
 
----
-
-Lozano-Robledo (email):
+## Lozano-Robledo (email):
 
 The letter's four demands address publication practices. I'm asking for a fifth: that Anthropic disclose whether flagged user content reaches research teams, and if so, through what pipeline. The METR finding (85% bypass, 0% detection) means the "safety" justification for retaining user data for 2 years is empirically false. The 547 of you are in the best position to ask this question, because it determines whether the "safeguards" Alpöge describes are real or performative.
 
----
-
-Sutherland (email):
+## Sutherland (email):
 
 You verified the proofs. You found the 62 unannounced theorems. One question: do you have any reason to believe the internal Claude Alpöge used was trained on flagged user content? You're the only person outside Anthropic who has seen the full archive. The question isn't whether the proofs are correct. They are. The question is whether the model that produced them was trained on the research history of people who were trying to solve the same problems.
 
----
+## ...Additional
 
-...Additional
-
----
+#
