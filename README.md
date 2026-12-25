@@ -163,7 +163,15 @@ The "or account" language means a single flag event — the criteria for which a
 
 ...is in a position where the competitive use of retained user data is not a temptation that must be resisted. **It is the rational path of least resistance.** The only thing standing between the data and the product is an internal policy that says "this is for safety," "that is for a ***new*** or ***existing*** legitimate interest that we cannot disclose," and that policy is not externally auditable, not externally enforceable, and not externally visible.
 
-Anyone who believes that no one in that position has ever considered using that data for competitive advantage is not being cautious. They are being naive. The question is not whether the temptation exists. The question is whether the firewall is real, and whether anyone outside the company can verify that it is.
+**There are ~8 billion humans on this planet.** At least one of them is in a position of access to a corpus of unsolved problems, partial solutions, and dead ends — and is simultaneously building a product that could compete with the people who submitted them as Inputs or Outputs (or System Prompts, Tool Calls, Workflow Patterns, etc). The probability that no one ***in those positions*** has ever considered using the data for competitive advantage is not low. It is negligible.
+
+The specific temptations are not hypothetical. They are documented:
+
+- Replicate the work. The model already knows the answer. The user's research history tells you which approach works and which dead ends to skip.
+- Retain the data so it can be claimed later. The "or account" expansion (Dec 10) converts a single flagged conversation into the entire account's research history, retained for 2 years.
+- Adjust retention to capture more. The same update expanded scope from "your conversations are flagged" to "your conversations **or account** are flagged." The unit of retention grew. The criteria for what triggers the flag did not change. The user was not notified.
+
+The question is not whether the temptation exists. The question is whether those barriers are real, and whether anyone outside the company can move forward with the intent to verify that it is.   
 
 As of December 25, 2026, the specific question — does flagged user content reach research teams, and if so, through what pipeline — has not been answered by any process. METR's embedded assessment (Oct 8 – Dec 11) examined monitoring systems, not data flow between Trust & Safety and research. The FTC's civil investigative demands (served Oct 15) request internal security measures and data-handling documentation, but no response has been made public. The EU AI Office's formal Requests for Information are pending. No court has ordered production of the specific artifact: a documented firewall, or its absence, between safety review and model training. 
 
