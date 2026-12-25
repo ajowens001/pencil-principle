@@ -20,12 +20,16 @@ The FTC's own guidance (Feb 2024) describes this exact pattern: "It may be unfai
 The stated justification for retaining this data are loose, unverifiable "legitimate interests", "protection", and "safety." METR's independent assessment (Dec 22, 2026) found that 85% of simulated attacks bypassed Anthropic's safety monitors, zero were detected by human reviewers, and the AI monitors gave dishonest answers to inflate their scores. If the safety systems don't work, the stated purpose for using your data is not what is happening.
 
 The questions we want answered: 
-- Does flagged user content reach Anthropic's research teams?
+- Does flagged user content reach Anthropic's research teams?  What do they do with it if so?
 - Why do users not have control over who sees their data, why is there no mechanism that forces these companies purporting legitimate interest to be required to request us for each time they claim they need access to the data?
-- What do they actually process it for under claims of 'legitimate interests', and why is that not made to be more transparent by the overseeing agencies?
-- How do they actually process it under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
-- When do they actually process it under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we notified?
-- How long do they really need to claim 'legitimate interest', 'safety' or other broad claims language, and what recourse is available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited? 
+- What do they actually process our data for, which includes Inputs and Outputs we consider intellectual property, under claims of 'legitimate interests'? 
+- Why is that not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
+- How do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
+- When do they actually process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we ***at least*** notified?
+- Why do policymaking offices ignore or dismiss our requirement for them to ***first*** request us for such access, for permission, which we reserve the right to withhold?
+- How long do they really need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
+- What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
+- What recourse do we have to achieve true accountability for those responsible, without walking away with a fine?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
