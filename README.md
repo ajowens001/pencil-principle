@@ -349,7 +349,7 @@ The moment your data is de-identified and enters the training pipeline, it exits
 
 The privacy rights emails are a **real mechanism** — Anthropic responds, it deletes account data, it honors opt-outs for future training. But they are a **mechanism for account-level data, not for the training pipeline.** The training pipeline is where the actual data use happens, and it is, by design (de-identification) and by law (the rights don't reach de-identified data in most jurisdictions), **outside the reach of a DSR.**
 
-This is not a bug. It is the architecture. The de-identification step is the point: it converts "your data" into "training data" in a single operation, and the legal rights follow the identifier, not the content.
+This is not a bug. It is their carefully designed architecture. The de-identification step is the point where user consent is ignored completely: it converts "your data" into "training data" in a single operation, and the legal rights follow the identifier, not the content.
 
 **Practical implication:** A privacy rights email is **necessary but not sufficient.** It is the first step in establishing a paper trail (you requested, they responded, here is what they gave you, here is what they did not give you). That paper trail is evidence. But it is not a remedy. The remedy, if it comes, will be regulatory (FTC, EU AI Act, state AGs) or legislative (a law that explicitly reaches de-identified training data), not contractual.
 
