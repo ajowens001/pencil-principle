@@ -4,11 +4,17 @@
 >
 > Owning GitHub ≠ owning, or having an inherent interest in, the code written with your platform.
 >
-> Owning an AI model ≠ owning, or having an inherent interest in, your customer's ideas analyzed by that model.
+> Owning an AI model ≠ owning, or having an inherent interest in, your customers' ideas analyzed by that model.
 
 **You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
-*Last reviewed: December 26, 2026.* Each factual claim carries a status: ✅ confirmed at a primary source (the company's own pages, a court, an agency, the report itself) · 🟡 reported by an established outlet, or only partly confirmed · ❓ open. Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Passages marked **Argument** are the author's reasoning, not findings.
+*Last reviewed: December 26, 2026.* Each factual claim carries a status: 
+
+✅ confirmed at a primary source (the company's own pages, a court, an agency, the report itself) · 
+
+🟡 reported by an established outlet, or only partly confirmed · 
+
+❓ open. Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Passages marked **Argument** are the author's reasoning, not findings.
 
 **Reading this for a lawmaker, a regulator or a newsroom?** Section 1 is the summary. [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic. Every quote links to the document it comes from.
 
