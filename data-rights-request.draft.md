@@ -48,6 +48,8 @@ I also ask the following. Whether or not you consider each one required by the C
 8. Whether any flag was later found unwarranted or reversed, and what happened to the material if so.
 9. For any flagged conversation I deleted: whether it was deleted from your back-end within 30 days (as your retention page says of deleted conversations) or kept for up to 2 years (as the same page says of flagged ones); whether its trust and safety classification scores were kept; and whether it was used to train trust and safety classification or generative models after I deleted it.
 10. Whether, after I opted out of model training, any of my Inputs or Outputs were used in de-identified or aggregated form (your Privacy Policy, Section 6) to train or evaluate any model, and if so which categories of model.
+11. Whether you received any of my content through another company's service that uses Claude (through your API, Amazon Bedrock, Google Cloud or Microsoft Foundry), including under any identifier that company attached to my requests (such as the `user_id` field in your API's request metadata); and if so, whether any of it was flagged, kept beyond 30 days, or used to train or evaluate any model, including trust and safety classifiers.
+12. Whether any of my prompts or outputs on a "covered model" (your Privacy Center names "Mythos-class models" and "Claude Opus 5.6") were retained for 30 days under the policy you put into effect on June 9, 2026; on which platform; and whether any person reviewed them.
 
 **Part C. Request to limit** (Civil Code § 1798.121)
 
@@ -65,6 +67,8 @@ Please confirm receipt and respond within 45 days, as § 1798.130(a)(2) requires
 ---
 
 ## Notes before you send (delete this section from your copy)
+
+- **If you used Claude through another company's product** (Perplexity, a coding tool, office software), Anthropic may answer that it acted as that company's processor and send you to it. Send that company a request of your own too, asking which model providers and routes received your queries, what connected accounts (such as GitHub) sent along, how long each provider keeps it, and whether anything was flagged.
 
 - DON'T ask for deletion yet. Deleting your account or data now could destroy the flag records and scores you are asking about. Get the answer first; decide about deletion afterwards.
 - Save a copy of what you send, with the date and time. What they answer, and what they leave out, is evidence.
