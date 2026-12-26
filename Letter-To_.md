@@ -52,20 +52,20 @@ December 25, 2026
 #
 #
 
-## FTC (ReportFraud.ftc.gov form, "What happened" field):
+## FTC (ReportFraud.ftc.gov - "What happened" field):
 
 On December 10, 2026, Anthropic updated its privacy policy without user notification. Section 10 was restructured to list "legitimate interests" as a parallel legal basis to consent for model training, rendering the consumer opt-out a no-op. The flagged-content language expanded from "your conversations" to "your conversations or account," converting a single flagged conversation into the entire account history, retained for 2 years. This is the exact fact pattern described in the FTC's February 2024 guidance on "surreptitious, retroactive amendments." I am requesting that the Dec 10, 2026 privacy policy be included in the scope of the civil investigative demands served on October 15, 2026, and that the FTC request production of the documented firewall — or its absence — between Anthropic's Trust & Safety flagged-content review and its research teams.
 
-## CA AG Bonta (oag.ca.gov/report, "Describe the problem" field):
+## CA AG Bonta (oag.ca.gov/report - "Describe the problem" field):
 
 On December 10, 2026, Anthropic updated its privacy policy to list "legitimate interests" as a parallel legal basis to consent for model training. The consumer opt-out toggle is framed as withdrawing consent, but "legitimate interests" operates independently of consent. The opt-out is a no-op. This may violate CCPA § 1798.120 (right to opt out of sale/sharing) and the CCPA's requirement that a business honor a consumer's opt-out signal. I am requesting that your office flag this for the consumer protection division and assess whether the Dec 10 change constitutes a material change to the scope of data processing that requires separate, specific, informed consent.
 
-## CPPA (calprivacy.ca.gov, complaint form):
+## CPPA (calprivacy.ca.gov - complaint form):
 
 Anthropic has not published the training data disclosure required by AB 2013 (effective January 1, 2026), which requires developers of generative AI systems to publicly disclose the sources and types of data used to train their models, including whether personal information is included. ⁠
 Additionally, the December 10, 2026 privacy policy update restructured Section 10 to list "legitimate interests" as a parallel legal basis to consent for model training, rendering the consumer opt-out a no-op. I am requesting that the CPPA (1) assess whether Anthropic is in compliance with AB 2013, and (2) add Anthropic to its investigation docket for potential CCPA violations related to the Dec 10 opt-out nullification.
 
-## SEC (tips@sec.gov):
+## SEC (sec.gov/submit-tip-or-complaint):
 
 Anthropic's S-1 (filed Oct 26, 2026; registration effective Nov 18, 2026) describes a "competitive moat" that depends on user data acquired through the Sept 28, 2025 opt-out policy change and the Dec 10, 2026 "legitimate interests" parallel basis. The FTC's own guidance (Feb 2024) describes retroactive ToS amendments expanding data use as potentially "unfair or deceptive." If the moat depends on data acquired through a potentially deceptive policy change, the S-1's description of competitive advantages is a material misstatement under Section 17(a)(2) of the Securities Act. Negligence is sufficient.
 
