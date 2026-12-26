@@ -9,7 +9,7 @@ I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAK
 
 You own a pencil factory built on the backs and domain of someone else. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to one of the novels you read, under your name, and eventually sell it back to them. You made it because you had, or found inspiration for, a 'legitimate interest' that aligns, misdirecting them away from **how** the material for the sequel was obtained and written, and tell them it's 'for the safety of the paper.'
 
-That is not a metaphor. That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes are in focus here:
+That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes are in focus here:
 
 - The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
 - A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Continuous, cross-conversation scanning. Not subject to the training opt-out.
