@@ -4,7 +4,7 @@
 >
 > Owning GitHub ≠ owning, or having an inherent interest in, the code written with your platform.
 >
-> Owning an AI model ≠ owning, or having an inherent interest in, your customer's ideas analyzed by that model.
+> Owning an AI model ≠ owning, or having an inherent interest in, your customers' ideas analyzed by that model.
 
 **You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
