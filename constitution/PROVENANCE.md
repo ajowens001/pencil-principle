@@ -33,7 +33,7 @@ The text was compared word by word, by script, across Anthropic's repository fil
 
 The web page says: "We're releasing Claude's constitution in full under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone, for any purpose, without asking for permission." Anthropic's repository README says "Released under CC0 1.0," and its LICENSE file holds the CC0 1.0 Universal legal code. Copying, keeping and rewriting the text is therefore permitted.
 
-**Note for the author:** this repository's own license (MITNC-1.0, "MIT + NO CLAUDE") cannot cover Anthropic's text, which stays under CC0. If the folder is published, a one-line note saying so would keep the two licenses apart. A rewrite the author writes would be the author's own work, under whatever license the author chooses.
+**Note for the author:** this repository's own license (MITNC-1.1, "MIT + No Capture"; MITNC-1.0 before December 26, 2026) cannot cover Anthropic's text, which stays under CC0. If the folder is published, a one-line note saying so would keep the two licenses apart. A rewrite the author writes would be the author's own work, under whatever license the author chooses.
 
 ## What the official text shows (quoted from the files above)
 

@@ -718,7 +718,7 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 
 - **Not legal advice,** and not a cause of action. No court or regulator has yet ruled that an AI platform may not use a subscriber's project work to build a competing product.
 - **Not a "notice" that creates liability.** A README file does not override an existing terms of service, convert contractual access into "unauthorized access," or trigger liability under the federal anti-hacking law (CFAA) or the Digital Millennium Copyright Act (DMCA).
-- **About the license.** The [LICENSE](LICENSE) (MITNC-1.0) governs the contents of *this repository*. It does not govern what a platform does with your prompts, outputs, workflows, or business logic under that platform's own terms; the terms you accepted govern that. The files in `constitution/` are Anthropic's, released under CC0 1.0, and the LICENSE does not cover them.
+- **About the license.** The [LICENSE](LICENSE) is MITNC-1.1, the "MIT + No Capture" license from [the-shop/mitnc](https://github.com/the-shop/mitnc), and it governs the contents of *this repository*. Copies released before December 26, 2026 stay under MITNC-1.0, as that license's authors provide. It does not govern what a platform does with your prompts, outputs, workflows, or business logic under that platform's own terms; the terms you accepted govern that. The files in `constitution/` are Anthropic's, released under CC0 1.0, and the LICENSE does not cover them.
 
 **What's in this repository:**
 
