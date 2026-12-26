@@ -516,7 +516,7 @@ A request is **necessary but not sufficient.** It is the first step in a paper t
 
 **Argument, with a tension worth keeping.** In the author's words: "This is not a bug. It is their carefully designed architecture. The de-identification step is the point where user consent is ignored completely: it converts 'your data' into 'training data' in a single operation, and the legal rights follow the identifier, not the content." That is how it works in practice. In law, GDPR Recital 26 treats pseudonymised data that "could be attributed to a natural person" as personal data, and Anthropic says it "may re-identify" flagged content. If it can re-link the data to you, the identifier was never really gone. Which of these holds for training data is not yet decided by any regulator or court.
 
-**How to make one.** Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protection Officer).
+**How to make one.** A ready-to-send California version, with notes on what each part can and can't get you, is in [data-rights-request.draft.md](data-rights-request.draft.md). Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protection Officer).
 
 **Data controllers** (Policy §9, §11): outside the EEA, UK and Switzerland, **Anthropic PBC**, 548 Market St, PMB 90375, San Francisco, CA 94104. Inside them, **Anthropic Ireland, Limited**, 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29. South Korea has a domestic representative, Anthropic Korea, Limited. ✅
 
@@ -667,6 +667,7 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 
 - `README.md`: this page.
 - [Letter-To_.md](Letter-To_.md): a letter template for writing to an office.
+- [data-rights-request.draft.md](data-rights-request.draft.md): a template request to Anthropic under the California Consumer Privacy Act.
 - METR's December 2026 report on Anthropic: [the PDF](anthropic-control-assessment-dec-2026.pdf), with a [Markdown conversion](metr-anthropic-control-assessment-dec-2026.md) and a [JSON version](RAG-metr-anthropic-control-assessment-dec-2026.json) made for this repository. The original is at [metr.org](https://metr.org/blog/2026-12-22-anthropic-control-assessment/).
 - [constitution/](constitution/): exact copies of both versions of Anthropic's constitution for Claude (January and December 2026), its changelog, and the PDF Anthropic serves, with checksums and a [provenance note](constitution/PROVENANCE.md).
 - [LICENSE](LICENSE).
