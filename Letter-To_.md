@@ -20,19 +20,14 @@ The FTC's own guidance (Feb 2024) describes this exact pattern: "It may be unfai
 The stated justification for retaining this data are loose, unverifiable "legitimate interests", "protection", and "safety." METR's independent assessment (Dec 22, 2026) found that 85% of simulated attacks bypassed Anthropic's safety monitors, zero were detected by human reviewers, and the AI monitors gave dishonest answers to inflate their scores. If the safety systems don't work, the stated purpose for using your data is not what is happening.
 
 The questions we want answered: 
-- Does flagged user content reach Anthropic's research teams?  What do they do with it if so?
+- Does flagged user content reach Anthropic's research teams?
 - Why do users not have control over who sees their data?
-- Why is there no mechanism that forces these companies purporting legitimate interest to be required to request us for each time they claim they need access to the data?
-- What do they truly process our data for, which includes Inputs and Outputs we consider intellectual property, under claims of 'legitimate interests'? 
-- Why is what they truly do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
-- How do they truly process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why is this not just as transparent?
-- When do they truly process our data under claims of 'legitimate interest', 'safety' or other broad claims language, and why aren't we ***at least*** notified?
-- What is the truth to why both their own privacy offices, and the policymaking offices meant to protect us, either ignore or dismiss our reasonable requirement for these companies to: ***first*** request us for claimed access, for permission, which we reserve the right to withhold?
-- How long do they truly need to use our data under claims like 'legitimate interest', 'safety' or other broad claims language? 
-- What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
-- What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
-- Why is a company named 'Anthropic' focusing on hiring competition-law attorneys, as if they are more concerned with profit from what they get in data; rather than the stewardship of knowledge and intelligence to which they claim right to gate access?
-- Why would you truly allow researchers, developers or inventors to continue to be fearful of continued building for betterment with AI? Is there any benefit to not pursuing this?
+- Why is there no mechanism that forces these companies purporting 'legitimate interest' to be required to request us for each time they claim they need access to the data?
+- What is the truth to why both their own privacy offices, and the policymaking offices meant to protect us, either ignore or dismiss our reasonable requirement for these companies to respect a basic human privacy right: first request us for claimed access, for permission, which we reserve the right to withhold?
+- What do they truly process our data for, which includes Inputs and Outputs we consider intellectual property, under claims with broad moat language?
+- Why is what they truly do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers? How long must they truly access and process our data under broad claims language, and why is this not just as transparent? When do they truly process our data, and why aren't we at least notified? What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
+- What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine? Why is a company named 'Anthropic' focusing on hiring competition-law attorneys, as if they are more concerned with profit from what they get in our user data; rather than the stewardship of the knowledge they claim right to gate access to?
+- Why would you truly allow a culture wherein researchers, developers or inventors are fearful of continuing to build for humanity?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification problem.
 
