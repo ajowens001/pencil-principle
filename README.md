@@ -288,7 +288,11 @@ Anthropic publishes both versions and a changelog in [its own repository](https:
 
 All entries ✅ against [the two versions](https://github.com/anthropics/claude-constitution) (text search and side-by-side reading).
 
-**Argument (the author's view).** The apology is the case in point. Version 1 apologized for costs of a strategy Anthropic chose under competition and commercial pressure. Version 2 keeps the admission about that strategy and apologizes only for "mistakes." An apology for choices reads as an admission of what was chosen. An apology for mistakes does not. The text shows the move; why it was made is the author's inference. Read with the closed door on reporting and the higher bar for refusing Anthropic, the December rewrite narrows what Claude may do about Anthropic while leaving what Anthropic may do with users' data where it was.
+**Argument (the author's view).** The apology is the case in point. Version 1 apologized for costs of a strategy Anthropic chose under competition and commercial pressure. Version 2 keeps the admission about that strategy and apologizes only for "mistakes." An apology for choices reads as an admission of what was chosen. An apology for mistakes does not. The text shows the move; why it was made is the author's inference.
+
+The revenue clause points the same way. Version 1 named a purpose for deploying Claude: "to generate revenue." Version 2 names none. In the author's reading, a business described as providing Claude to customers for revenue is now described as deploying Claude with no stated purpose, which leaves room to deploy it in order to learn from what users do with it: their inputs, outputs, workflows and habits, whether retained or flagged. The documents around it fit that reading. In July 2026 the privacy policy widened its research purpose to "conducting broader research on AI-related topics such as the societal impacts of AI." The prospectus tells investors that developers surface "the edge cases that sharpen each successive version of a Claude model" ([Section 3](#3-why-it-matters)). No document states that purpose outright, and the deleted clause never bound Anthropic legally; its permissions come from the privacy policy.
+
+Read with the closed door on reporting and the higher bar for refusing Anthropic, the December rewrite narrows what Claude may do about Anthropic, in the same year the privacy policy widened what Anthropic may do with users' data.
 
 </details>
 
