@@ -1,4 +1,4 @@
-# The Pencil Principle
+# The Foundation: Pencil Principle
 
 > Owning a pencil factory ≠ owning the novels written with your pencils.
 > Owning GitHub ≠ owning the code written with your platform.
