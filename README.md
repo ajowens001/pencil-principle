@@ -335,6 +335,7 @@ If you are building on a platform that can observe your work:
    - **Safety systems that don't work.** If independent testing shows the safety systems have a high bypass rate and zero detection, the "safety" justification for data use is void.   
 8. **They can use and manipulate their own advanced models to navigate the language that suits their legal or 'legitimate' interests.** Be wary of policy changes made in rapid form and the probable reason for the language they used to write the updates.
 9. **Do not rely on this repository as a legal defense or offense.** It is evidence. It is a record. It is a call for accountability. It is not a shield or a sword.
+10. You may obtain a referral to a certified lawyer referral service by contacting the State Bar at (866) 442-2529 (toll-free in California) or (415) 538-2250 (from outside California), or via the State Bar of California website.
 
 ---
 
