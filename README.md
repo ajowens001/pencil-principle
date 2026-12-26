@@ -41,7 +41,7 @@
 - **Section 4:** [what changed in the constitution, January to December 2026](#4-what-no-one-outside-can-check) · the argument on barriers
 - **Section 6:** [Anthropic's statements set against its actions](#6-the-wider-pattern) (shown open) · the two research restrictions · the mathematics timeline · platform customers · what users get in return
 - **Section 8:** [what each data right can and can't get you](#what-a-data-rights-request-can-and-cant-get-you) · red flags in AI terms
-- **Section 9:** copyright · trade secrets · changing the terms · privacy law · competition and litigation · what does not apply
+- **Section 9:** [copyright](#9-legal-landscape-reference) · trade secrets · changing the terms · privacy law · competition and litigation · what does not apply
 - **Section 11:** [sources by section, and corrections](#11-sources-and-verification)
 
 ---
