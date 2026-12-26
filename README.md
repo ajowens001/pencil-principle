@@ -8,7 +8,13 @@
 
 **You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
-*Last reviewed: December 26, 2026.* Each factual claim carries a status: ✅ confirmed at a primary source (the company's own pages, a court, an agency, the report itself) · 🟡 reported by an established outlet, or only partly confirmed · ❓ open. Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Passages marked **Argument** are the author's reasoning, not findings.
+*Last reviewed: December 26, 2026.* Each factual claim carries a status: 
+
+✅ confirmed at a primary source (the company's own pages, a court, an agency, the report itself) · 
+
+🟡 reported by an established outlet, or only partly confirmed · 
+
+❓ open. Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Passages marked **Argument** are the author's reasoning, not findings.
 
 **Reading this for a lawmaker, a regulator or a newsroom?** Section 1 is the summary. [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic. Every quote links to the document it comes from.
 
