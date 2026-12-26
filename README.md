@@ -479,7 +479,21 @@ An investigation with the right subject is already open. Anthropic told investor
 | **Other state attorneys general** | Four states have already sued 16 AI developers, Anthropic among them, and asked for "independent, unconflicted third-party monitoring." Each state's attorney general enforces its own consumer-protection and privacy laws. | [Section 9](#9-legal-landscape-reference) |
 | **Reporters** | Each row of the statements-and-actions table quotes both sides with a date and a link. Put the questions below to Anthropic's press office. | [Said, then done](#6-the-wider-pattern); [Sources](#11-sources-and-verification) |
 
-**Questions to put to Anthropic** (for a letter, a hearing or a press inquiry):
+**The author's questions**, from the author's [letter to officials](Letter-To_.md):
+
+- Does flagged user content reach Anthropic's research teams?
+- Why do users not have control over who sees their data?
+- Why is there no mechanism that forces these companies purporting 'legitimate interest' to be required to request us for each time they claim they need access to the data?
+- What is the truth to why both their own privacy offices, and the policymaking offices meant to protect us, either ignore or dismiss our reasonable requirement for these companies to respect a basic human privacy right: first request us for claimed access, for permission, which we reserve the right to withhold?
+- What do they truly process our data for, which includes Inputs and Outputs we consider intellectual property, under claims with broad moat language?
+- Why is what they truly do with our data not made to be more transparent by the overseeing agencies meant to protect the public from such maneuvers?
+- How long must they truly access and process our data under broad claims language, and why is this not just as transparent?
+- When do they truly process our data, and why aren't we at least notified? What recourse is truly available for users who object to such actions or claims that are not requested, permitted, externally verifiable or audited?
+- What recourse do we have to achieve true accountability for those responsible, without letting history repeat and letting them walk away with a fine?
+- Why is a company named 'Anthropic' focusing on hiring competition-law attorneys, as if they are more concerned with profit from what they get in our user data; rather than the stewardship of the knowledge they claim right to gate access to? *(On the record: Anthropic's job board lists a "Policy Development, Competition" role to "craft Anthropic's policy positions and strategy on competition and antitrust issues." It asks for "A strong grounding in competition law," prefers "A law degree," and was first published December 10, 2026, by the board's own data. ✅ [listing](https://job-boards.greenhouse.io/anthropic/jobs/5508116008), read December 26, 2026)*
+- Why would you truly allow a culture wherein researchers, developers or inventors are fearful of continuing to build for humanity?
+
+**Questions to put to Anthropic, tied to the documents** (for a letter, a hearing or a press inquiry):
 
 1. How many consumer accounts have been flagged for safety review since September 28, 2025? How many since December 10, 2026, when flags began to apply to whole accounts? How many flags were later reversed? ([2a](#2a-when-your-data-is-used-for-training-even-if-you-said-no-section-2))
 2. What criteria trigger a flag? Does a research-topic classifier (cryptography, number theory, complexity theory, quantum algorithms, pretraining research) count as a flag? ([Section 4](#4-what-no-one-outside-can-check))
