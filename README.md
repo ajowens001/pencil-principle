@@ -1,8 +1,10 @@
 # The Pencil Principle
 
-> Owning a pencil factory ≠ owning the novels written with your pencils.
-> Owning GitHub ≠ owning the code written with your platform.
-> Owning an AI model ≠ owning the ideas analyzed by that model.
+> Owning a pencil factory ≠ owning, or having an inherent interest in, the novels being actively written with your pencils.
+>
+> Owning GitHub ≠ owning, or having an inherent interest in, the code written with your platform.
+>
+> Owning an AI model ≠ owning, or having an inherent interest in, your customer's ideas analyzed by that model.
 
 **You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
