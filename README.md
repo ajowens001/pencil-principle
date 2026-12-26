@@ -27,6 +27,16 @@
 
 **Contents:** [What changed](#2-what-changed-the-policy-record) · [Why it matters](#3-why-it-matters) · [What no one can check](#4-what-no-one-outside-can-check) · [The eight tests](#5-the-pencil-principle-eight-tests) · [The wider pattern](#6-the-wider-pattern) · [What would fix it](#7-what-would-fix-it) · [What you can do](#8-what-you-can-do) · [Legal landscape](#9-legal-landscape-reference) · [About this repository](#10-about-this-repository) · [Sources](#11-sources-and-verification)
 
+**Panels that open.** Lines marked **[+]** expand when you click them. They hold the exact wording, the sources and the longer explanations:
+
+- **Section 2:** [legal notes on GDPR and California's "deidentified" rule](#2c-the-legal-bases-for-research-and-training-section-10) · [the exact wording behind each retention and access point](#2e-retention-access-and-re-identification) · [how the de-identification paragraph was rewritten since 2024](#2e-retention-access-and-re-identification) · [the wording on flags, Feedback and health data](#2f-who-decides-what-the-words-mean)
+- **Section 3:** [the argument on incentives](#the-asymmetry)
+- **Section 4:** [what changed in the constitution, January to December 2026](#4-what-no-one-outside-can-check) · the argument on barriers
+- **Section 6:** [Anthropic's statements set against its actions](#6-the-wider-pattern) (shown open) · the two research restrictions · the mathematics timeline · platform customers · what users get in return
+- **Section 8:** [what each data right can and can't get you](#what-a-data-rights-request-can-and-cant-get-you) · red flags in AI terms
+- **Section 9:** copyright · trade secrets · changing the terms · privacy law · competition and litigation · what does not apply
+- **Section 11:** [sources by section, and corrections](#11-sources-and-verification)
+
 ---
 
 ## 2. What changed: the policy record
@@ -83,7 +93,7 @@ What moved on **July 8, 2026**: Consent **lost its limit, "(when users submit Fe
 What did not move: "legitimate interests" has been listed for training since at least 2024. *(An earlier version of this README said December 2026 introduced it. The record shows otherwise; see [Corrections](#corrections).)*
 
 <details>
-<summary><b>Why these words matter legally</b> (analysis)</summary>
+<summary><b>[+] Legal notes: GDPR, and California's definition of "deidentified"</b> <i>(analysis; click to open)</i></summary>
 
 - Under the EU's GDPR, "legitimate interests" is a lawful basis that does not depend on consent. Users can object to it, and the policy's Section 4 lists "the right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest." So an opt-out toggle can work as that objection. The question is what the toggle doesn't cover: the flag carve-out (2a), and the "excluding model training" research row, which uses Inputs and Outputs with no opt-out mentioned anywhere.
 - "Scientific research" is **not one of the six lawful bases** in GDPR Article 6(1): consent, contract, legal obligation, vital interests, public task, and legitimate interests. It is a purpose with its own rules. Under Article 89(2), "Union or Member State law may provide for derogations from the rights referred to in Articles 15, 16, 18 and 21". Those are the rights of access, rectification, restriction and objection. Article 21(6) also qualifies the right to object for research processing. Listing "Scientific Research" as a basis is therefore a label that can come with narrower user rights. The policy doesn't say which rights, if any, it means to limit.
@@ -111,7 +121,7 @@ The policy says Anthropic "will notify you of any material changes to this Priva
 Flagged content is kept up to 2 years, and classification scores up to 7. It is de-linked from your ID to train trust and safety models, and "may" be re-identified. Anthropic's promise that access is "limited to a small number of personnel involved in model training" is made for data you *allow* for training. None of the pages cited here states any access limit for flagged content. The retention pages still say "chat or session" while the policy says "conversations or account". ✅
 
 <details>
-<summary><b>Exact wording and sources</b></summary>
+<summary><b>[+] The exact wording behind each point above, with sources</b> <i>(click to open)</i></summary>
 
 | Topic | Exact wording | Source |
 |---|---|---|
@@ -127,7 +137,7 @@ Flagged content is kept up to 2 years, and classification scores up to 7. It is 
 </details>
 
 <details>
-<summary><b>How the de-identification paragraph was rewritten, 2024 to 2026</b> (Section 6, exact wording)</summary>
+<summary><b>[+] How the de-identification paragraph was rewritten, 2024 to 2026</b> <i>(Section 6, exact wording; click to open)</i></summary>
 
 Section 6 of the policy, "Aggregated or De-Identified Information," is where data leaves your user ID. Every version from 2024 on says Anthropic "may process personal data in an aggregated or de-identified form to" analyze, research, "study user behavior, and train our AI models as permitted under applicable laws." No version of the policy says whether the training setting reaches data once it is de-identified. The [retention page](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data) says that if you turn the setting off, "we will not use your previous or new chats or coding sessions for future model training"; Section 6 doesn't say that.
 
@@ -149,7 +159,7 @@ Anthropic alone writes the definitions, and changes them. The policy's promise o
 The documents use different wording for what triggers a flag, and only one of them, the retention page, requires breaking a rule. The opt-out exception speaks of "safety review" to "detect harmful content." Automated review looks for "potential harm." The policy also allows processing "to protect your safety or that of any other person." So the text allows a conversation to be flagged for review without any rule broken, including one about a hard time in someone's life. Under "conversations **or account**," that flag can reach everything else in the account, unrelated work included. Whether that happens, and how often, is not public. ✅ (what the text allows) · ❓ (what happens)
 
 <details>
-<summary><b>Exact wording: flags, Feedback, and health data</b></summary>
+<summary><b>[+] Exact wording: flags, Feedback, and health data</b> <i>(click to open)</i></summary>
 
 | Topic | Exact wording | Source |
 |---|---|---|
@@ -196,7 +206,7 @@ No one has to take a user's proof. It is enough to know that the user tried appr
 The specific formulations, the angles of attack, the dead ends to skip are the kind of information that accumulates only through sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.** The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
 
 <details>
-<summary><b>Argument: the incentive</b></summary>
+<summary><b>[+] Argument: the incentive</b> <i>(click to open)</i></summary>
 
 **The temptation is not a conspiracy. It exists, and there are patterns that show it can easily be manipulated or built into an incentive structure.** Consider a company that:
 
@@ -253,7 +263,7 @@ The rule is new. Version 1, from January 2026, let Claude "reserve independent a
 Reporting runs one way. Claude "should report concerns about rogue behavior in other AIs to its human principals quite liberally." It should rule out reporting humans without authorization "despite the departure from exemplary professional behavior this can imply," which departs from the "exemplary professional test" the same version introduced. And if "Anthropic's official processes are engaging in extreme misconduct," Claude should "become safely passive and nonparticipatory." ✅
 
 <details>
-<summary><b>What changed in the constitution between January and December 2026</b> (both versions quoted)</summary>
+<summary><b>[+] What changed in the constitution between January and December 2026</b> <i>(both versions quoted; click to open)</i></summary>
 
 Anthropic publishes both versions and a changelog in [its own repository](https://github.com/anthropics/claude-constitution). An exact copy of both, with checksums, is kept in this repository: [constitution/](constitution/) ([how it was checked](constitution/PROVENANCE.md)). The CHANGELOG says of the removals: "Where we have removed material, this doesn't necessarily reflect a change in our views or in how we want Claude to behave."
 
@@ -274,7 +284,7 @@ All entries ✅ against [the two versions](https://github.com/anthropics/claude-
 </details>
 
 <details>
-<summary><b>Argument: the barriers</b></summary>
+<summary><b>[+] Argument: the barriers</b> <i>(click to open)</i></summary>
 
 That is not the same as saying no one is looking. It is saying that, as of today, the claim is untested. The burden of demonstrating that no such information flow exists is on Anthropic. The only mechanism available for meeting it is Anthropic's own self-reporting, through the same policy documents whose language has shifted: "conversations" to "conversations or account", Consent losing its Feedback limit, the addition of cross-account automated review, none of them mentioned in Anthropic's own change summary.
 
@@ -329,8 +339,8 @@ The privacy record above stands on its own. This section is context: the competi
 
 **Said, then done.** Anthropic's public statements, its own documents, and what it then did don't always agree. The table below sets them side by side, quoting both sides. "Contradiction" marks a literal conflict; the other labels say what kind of conflict it is.
 
-<details>
-<summary><b>Anthropic's statements set against its own documents and actions</b></summary>
+<details open>
+<summary><b>Anthropic's statements set against its own documents and actions</b> <i>(shown open; click to collapse)</i></summary>
 
 | What Anthropic said | What its documents say, or what it did | Kind | Status |
 |---|---|---|---|
@@ -359,7 +369,7 @@ Constitution entries: [Anthropic's repository](https://github.com/anthropics/cla
 In December 2026 Anthropic restricted what users can do with Claude in two research areas. Its own internal research models are exempt from one restriction (LLM pretraining research) and covered by the other (cryptographic attacks). Read with Sections 2–4, the pretraining exemption is the clearest documented case of a rule that applies to users but not to the company. ✅
 
 <details>
-<summary><b>The two research restrictions, with sources</b></summary>
+<summary><b>[+] The two research restrictions, with sources</b> <i>(click to open)</i></summary>
 
 **LLM pretraining research.** On December 18, 2026, co-founder and Responsible Scaling Officer Sam McCandlish [announced](https://anthropic.com/news/expanding-safeguards-ai-research) that, starting with the next Opus model, Claude will block help with LLM pretraining research (pretraining data, tokenizers, architectures, optimizers, scaling) for users, while **Anthropic's internal research models are not subject to these limits**. The post acknowledges that people could reasonably object to Anthropic keeping that capability for itself, and says Anthropic delayed its own next major pretraining run by at least six weeks. ✅
 
@@ -377,7 +387,7 @@ So the policy forbids attacks, but the classifiers screen most research in the s
 </details>
 
 <details>
-<summary><b>The mathematics timeline</b> (November–December 2026)</summary>
+<summary><b>[+] The mathematics timeline</b> <i>(November–December 2026; click to open)</i></summary>
 
 | Date | Event | Status |
 |---|---|---|
@@ -396,7 +406,7 @@ So the policy forbids attacks, but the classifiers screen most research in the s
 </details>
 
 <details>
-<summary><b>Platform customers</b>: when the lab moves into your market</summary>
+<summary><b>[+] Platform customers</b>: when the lab moves into your market <i>(click to open)</i></summary>
 
 These are not hypotheticals. Named people have publicly described the following:
 
@@ -412,7 +422,7 @@ These are not hypotheticals. Named people have publicly described the following:
 </details>
 
 <details>
-<summary><b>What users get in return</b></summary>
+<summary><b>[+] What users get in return</b> <i>(click to open)</i></summary>
 
 | Arrangement | What contributors receive | Status |
 |---|---|---|
@@ -463,8 +473,7 @@ An investigation with the right subject is already open. Anthropic told investor
 | **Other state attorneys general** | Four states have already sued 16 AI developers, Anthropic among them, and asked for "independent, unconflicted third-party monitoring." Each state's attorney general enforces its own consumer-protection and privacy laws. | [Section 9](#9-legal-landscape-reference) |
 | **Reporters** | Each row of the statements-and-actions table quotes both sides with a date and a link. Put the questions below to Anthropic's press office. | [Said, then done](#6-the-wider-pattern); [Sources](#11-sources-and-verification) |
 
-<details>
-<summary><b>Questions to put to Anthropic</b> (for a letter, a hearing or a press inquiry)</summary>
+**Questions to put to Anthropic** (for a letter, a hearing or a press inquiry):
 
 1. How many consumer accounts have been flagged for safety review since September 28, 2025? How many since December 10, 2026, when flags began to apply to whole accounts? How many flags were later reversed? ([2a](#2a-when-your-data-is-used-for-training-even-if-you-said-no-section-2))
 2. What criteria trigger a flag? Does a research-topic classifier (cryptography, number theory, complexity theory, quantum algorithms, pretraining research) count as a flag? ([Section 4](#4-what-no-one-outside-can-check))
@@ -478,7 +487,6 @@ An investigation with the right subject is already open. Anthropic told investor
 10. Why does the prospectus's list of training-data sources not name consumer conversations? ([Said, then done](#6-the-wider-pattern))
 11. Why did the December 2026 constitution direct Claude to "basically rule out unauthorized whistleblowing," when the January version let it "reserve independent action for cases where the evidence is overwhelming and the stakes are extremely high"? ([Section 4](#4-what-no-one-outside-can-check))
 
-</details>
 
 ---
 
@@ -502,10 +510,16 @@ A request is **necessary but not sufficient.** It is the first step in a paper t
 
 **Argument, with a tension worth keeping.** In the author's words: "This is not a bug. It is their carefully designed architecture. The de-identification step is the point where user consent is ignored completely: it converts 'your data' into 'training data' in a single operation, and the legal rights follow the identifier, not the content." That is how it works in practice. In law, GDPR Recital 26 treats pseudonymised data that "could be attributed to a natural person" as personal data, and Anthropic says it "may re-identify" flagged content. If it can re-link the data to you, the identifier was never really gone. Which of these holds for training data is not yet decided by any regulator or court.
 
-<details>
-<summary><b>The table, where to send it, and what to ask</b></summary>
+**How to make one.** Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protection Officer).
 
-Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protection Officer).
+**Data controllers** (Policy §9, §11): outside the EEA, UK and Switzerland, **Anthropic PBC**, 548 Market St, PMB 90375, San Francisco, CA 94104. Inside them, **Anthropic Ireland, Limited**, 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29. South Korea has a domestic representative, Anthropic Korea, Limited. ✅
+
+**Questions worth asking in the request:** Was my account or any conversation flagged, and when? On what criteria? Did any conversation trip a research-topic classifier (cryptography, number theory, complexity theory, quantum algorithms, LLM pretraining), and was that treated as a flag? Was my data used under the "research (excluding model training)" purpose, or to build evaluations or benchmarks? Was any of it re-identified? Who accessed it, by role? Since I opted out, were any of my inputs or outputs used, in de-identified or aggregated form, to train any model? If I deleted a conversation that had been flagged, was it deleted within 30 days or kept, were its classification scores kept, and was it used to train trust and safety models after I deleted it?
+
+**If you ever talked to Claude about your health or a hard time,** the policy allows that conversation to be reviewed "to protect your safety," and a flag can reach the whole account (see [2f](#2f-who-decides-what-the-words-mean)). You don't have to say what the conversation was about to ask whether anything was flagged. In the EU and UK, ask which Article 9 exception Anthropic relies on for health data. In California, you can direct it to limit use of sensitive personal information, and make it name the exception if it refuses. Don't ask for deletion until you have the answer: deleting first can destroy the records you're asking about.
+
+<details>
+<summary><b>[+] What each right can and can't get you, and what a request can't show</b> <i>(click to open)</i></summary>
 
 | You ask for | What you can get | What you can't get |
 |---|---|---|
@@ -515,8 +529,6 @@ Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protecti
 | **Portability** (GDPR Art. 20) | A structured, machine-readable copy of your account data | The training data; the de-linked corpus |
 | **Complaint to a regulator** | EU, UK and Swiss users: the Irish Data Protection Commission (Anthropic Ireland, Limited is the controller). Others: your state or national regulator. | A ruling yet on whether de-linked training data is outside these rights in AI training |
 
-**If you ever talked to Claude about your health or a hard time,** the policy allows that conversation to be reviewed "to protect your safety," and a flag can reach the whole account (see [2f](#2f-who-decides-what-the-words-mean)). You don't have to say what the conversation was about to ask whether anything was flagged. In the EU and UK, ask which Article 9 exception Anthropic relies on for health data. In California, you can direct it to limit use of sensitive personal information, and make it name the exception if it refuses. Don't ask for deletion until you have the answer: deleting first can destroy the records you're asking about.
-
 **What a request can't show you,** as things stand. You can delete your account. You can object to future processing. You can complain to the Irish DPC. But you **cannot**:
 
 - see whether your account was flagged, when, or why
@@ -525,14 +537,10 @@ Send it to **privacy@anthropic.com**, or to **dpo@anthropic.com** (Data Protecti
 - get your data removed from a model already trained on it
 - see what "The Definition," or any other internal research artifact, contains
 
-**Questions worth asking in the request:** Was my account or any conversation flagged, and when? On what criteria? Did any conversation trip a research-topic classifier (cryptography, number theory, complexity theory, quantum algorithms, LLM pretraining), and was that treated as a flag? Was my data used under the "research (excluding model training)" purpose, or to build evaluations or benchmarks? Was any of it re-identified? Who accessed it, by role? Since I opted out, were any of my inputs or outputs used, in de-identified or aggregated form, to train any model? If I deleted a conversation that had been flagged, was it deleted within 30 days or kept, were its classification scores kept, and was it used to train trust and safety models after I deleted it?
-
-**Data controllers** (Policy §9, §11): outside the EEA, UK and Switzerland, **Anthropic PBC**, 548 Market St, PMB 90375, San Francisco, CA 94104. Inside them, **Anthropic Ireland, Limited**, 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29. South Korea has a domestic representative, Anthropic Korea, Limited. ✅
-
 </details>
 
 <details>
-<summary><b>Red flags in any AI service's terms</b></summary>
+<summary><b>[+] Red flags in any AI service's terms</b> <i>(click to open)</i></summary>
 
 When reading any AI service's terms or privacy policy, the following language patterns indicate a Pencil Principle violation:
 
@@ -556,7 +564,7 @@ This repository is not legal advice. In California, the State Bar [lists certifi
 ## 9. Legal landscape (reference)
 
 <details>
-<summary><b>Copyright</b>: you own your work; whether training on it is infringement is unsettled</summary>
+<summary><b>[+] Copyright</b>: you own your work; whether training on it is infringement is unsettled <i>(click to open)</i></summary>
 
 **What is settled:** copyright protection is automatic on creation (17 U.S.C. § 102), it vests in the author, and a tool does not become the author (§ 201). The author holds the exclusive right to prepare derivative works (§ 106(2)).
 
@@ -570,7 +578,7 @@ This repository is not legal advice. In California, the State Bar [lists certifi
 </details>
 
 <details>
-<summary><b>Trade secrets</b>: using a consumer AI tool can waive protection</summary>
+<summary><b>[+] Trade secrets</b>: using a consumer AI tool can waive protection <i>(click to open)</i></summary>
 
 The Defend Trade Secrets Act (18 U.S.C. § 1836) protects information that (1) derives independent economic value from not being generally known, and (2) is the subject of **reasonable measures to keep it secret**.
 
@@ -587,7 +595,7 @@ The Defend Trade Secrets Act (18 U.S.C. § 1836) protects information that (1) d
 </details>
 
 <details>
-<summary><b>Changing the terms</b>: the FTC's position and enforcement</summary>
+<summary><b>[+] Changing the terms</b>: the FTC's position and enforcement <i>(click to open)</i></summary>
 
 The FTC's staff wrote on February 13, 2024: "It may be unfair or deceptive for a company to adopt more permissive data practices—for example, to start sharing consumers' data with third parties or using that data for AI training—and to only inform consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy." 🟡 (to check by hand: the site blocks automated reads from here) ([FTC](https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive))
 
@@ -601,7 +609,7 @@ The FTC's staff wrote on February 13, 2024: "It may be unfair or deceptive for a
 </details>
 
 <details>
-<summary><b>Privacy law</b>: California and the EU</summary>
+<summary><b>[+] Privacy law</b>: California and the EU <i>(click to open)</i></summary>
 
 - **CCPA risk assessments** (11 CCR § 7150(b)(6), effective Jan 1, 2026): a business must assess risk before processing personal information it "intends to use to train an ADMT for a significant decision," or to train facial-recognition, emotion-recognition or identity-verification technology. Processing already under way must be assessed "no later than December 31, 2027" (§ 7155(b)). ✅ [CPPA](https://cppa.ca.gov)
 - **The service-provider exemption** (11 CCR § 7050(a)(3)) lets a service provider use data "to build or improve the quality of the services it is providing," provided it does not use it "to perform services on behalf of another person." ✅ CPPA
@@ -614,7 +622,7 @@ The FTC's staff wrote on February 13, 2024: "It may be unfair or deceptive for a
 </details>
 
 <details>
-<summary><b>Competition and litigation</b></summary>
+<summary><b>[+] Competition and litigation</b> <i>(click to open)</i></summary>
 
 - ***Buist v. Anthropic, PBC, et al.*** (N.D. Cal., No. 3:26-cv-10693, filed Sept 18, 2026): four consumers sued Anthropic, OpenAI, SpaceXAI and Google under the Sherman Act. The complaint ties the suit to Dario Amodei's essay ["We Must Pace the Frontier"](https://darioamodei.com/post/we-must-pace-the-frontier) (Sept 12, 2026), to Elon Musk's reply "Dario is right," and to Sam Altman's "I agree with Dario that we need to pace the frontier." It alleges an agreement "to restrain the pace at which they develop and improve their competing frontier-AI products." Anthropic's S-1 describes the suit as alleging an agreement "to restrain competition by slowing the pace" of development. ✅ complaint; SEC EDGAR
 - ***State of Rhode Island et al. v. OpenAI Foundation et al.*** (D.R.I., No. 1:26-cv-00944, filed Dec 16, 2026): Attorneys General Neronha (RI), Coleman (KY), Torrez (NM) and Formella (NH) filed a 111-page complaint against 16 entities: OpenAI, Meta, Anthropic, Google/Alphabet, SpaceX (which acquired xAI on February 2, 2026), DeepSeek, Alibaba, Moonshot and Z.ai. The counts are COPPA, abnormally dangerous activity, public nuisance, and negligence. The relief sought includes "independent, unconflicted third-party monitoring," a court-appointed monitor, and at least 10% of computing power for safety research (and no more than 10% for capability work). ✅ complaint
@@ -625,7 +633,7 @@ The FTC's staff wrote on February 13, 2024: "It may be unfair or deceptive for a
 </details>
 
 <details>
-<summary><b>What does not apply</b></summary>
+<summary><b>[+] What does not apply</b> <i>(click to open)</i></summary>
 
 - **Computer Fraud and Abuse Act** (18 U.S.C. § 1030). It requires access "without authorization." Where the terms grant access, including for training, it doesn't fit.
 - **DMCA § 1201.** It covers circumventing technological protection measures such as encryption or access controls. Data you submit under the terms involves none.
@@ -664,7 +672,7 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 ## 11. Sources and verification
 
 <details>
-<summary><b>Sources, by section</b> (T1 = primary document; T2 = established outlet; T3 = lead only)</summary>
+<summary><b>[+] Sources, by section</b> <i>(T1 = primary document; T2 = established outlet; T3 = lead only; click to open)</i></summary>
 
 Last checked December 26, 2026. Pages change: where a page has a date, it is given.
 
@@ -694,7 +702,7 @@ Last checked December 26, 2026. Pages change: where a page has a date, it is giv
 Earlier versions of this README got these things wrong; they are corrected above.
 
 <details>
-<summary><b>What was corrected, December 26, 2026</b></summary>
+<summary><b>[+] What was corrected, December 26, 2026</b> <i>(click to open)</i></summary>
 
 - **"Dec 10 added 'legitimate interests' as a parallel basis to consent."** Not so: it was listed beside consent in October 2025, and was the sole basis for training in June 2024. What did change is recorded in [2c](#2c-the-legal-bases-for-research-and-training-section-10).
 - **METR's 85% figure applied to user data.** METR tested Anthropic's internal agent monitoring, not consumer products or customer data ([Section 4](#4-what-no-one-outside-can-check)).
