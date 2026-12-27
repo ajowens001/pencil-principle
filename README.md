@@ -21,7 +21,7 @@
 
 **Reading this for a lawmaker, a regulator or a newsroom?** Section 1 is the summary. [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic. Every quote links to the document it comes from.
 
-*They want you to ignore this or think it daunting to read. Please, give yourself a moment and consider the futures of everyone, **globally**.*
+*They want you to ignore this or think it daunting to read. Please, give yourself a moment and consider the futures of everyone, **worldwide**.*
 
 ---
 
