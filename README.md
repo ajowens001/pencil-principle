@@ -226,7 +226,7 @@ A single flag event can convert an entire user's project work into a retained, r
 
 No one has to take a user's proof. It is enough to know that the user tried approach X, hit a wall at step Y, and switched to approach Z. That's enough to skip the dead ends and go straight to the working path. **The model does the computation; the user's research history does the navigation.**
 
-The specific formulations, the angles of attack, the dead ends to skip are the kind of information that accumulates only through sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.** The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
+The specific formulations, the angles of attack, the dead ends to skip in our own research and projects: are the kind of information that accumulates for their benefit only through our sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.** The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
 
 <details>
 <summary><b>[+] Argument: the incentive</b> <i>(click to open)</i></summary>
