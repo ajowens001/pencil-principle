@@ -371,7 +371,7 @@ The privacy record above stands on its own. This section is context: the competi
 - **What Anthropic may do with users' data widens.** Feedback trains models without the words "and provide us permission" (2024). Flags feed "model improvement" to "advance AI safety research" (2025). Research purposes broaden, and flags cover "harmful content" as well as violations (July 2026). Flags reach whole accounts (December 2026). ✅ ([Section 2](#2-what-changed-the-policy-record))
 - **The check inside the product weakens.** Claude may refuse Anthropic only for "seriously unethical" requests, and must "basically rule out unauthorized whistleblowing" (December 2026). ✅ ([Section 4](#4-what-no-one-outside-can-check))
 
-**In the author's view,** no single step has to be decisive, or binding in law, to matter. Each is a rung that makes the next look normal. The end point is a company that learns from everyone's work while deciding who else may use frontier AI, and for what.
+**In the author's view,** no single step has to be decisive, or binding in law, to matter. Each is a rung that makes the next look normal. The company is at the top of the ladder and obscured by a cloudy haze while they learn from everyone's work, while deciding who else may use the knowledge and wisdom that work reveals, and for what.
 
 **Said, then done.** Anthropic's public statements, its own documents, and what it then did don't always agree. The table below sets them side by side, quoting both sides. "Contradiction" marks a literal conflict; the other labels say what kind of conflict it is.
 
