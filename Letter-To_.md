@@ -9,15 +9,15 @@ I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAK
 
 You own a pencil factory built on the backs and domain of someone else. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to one of the novels you read, under your name, and eventually sell it back to them. You made it because you had, or found inspiration for, a 'legitimate interest' that aligns, misdirecting them away from **how** the material for the sequel was obtained and written, and tell them it's 'for the safety of the paper.'
 
-That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy without user notification. Three changes are in focus here:
+That is the documented sequence of events at Anthropic, and the specific mechanisms and patterns by which it operates became even more visible on December 10, 2026, when Anthropic updated its privacy policy. Its published change summary for that version mentions neither of the two changes below. Two changes are in focus here, along with a related one from July:
 
-- The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
-- A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Continuous, cross-conversation scanning. Not subject to the training opt-out.
-- Section 10 was restructured to list "legitimate interests" as a parallel legal basis to consent for model training. The opt-out toggle is framed as withdrawing consent. But "legitimate interests" operates independently of consent. Withdrawing consent does not remove the legitimate interests basis. The opt-out is a no-op.
+- The flagged-content language changed from "your conversations are flagged" to "your conversations or account are flagged." The unit of retention expanded from one conversation to the entire history of a user's account. Retained for up to 2 years. The criteria for what triggers a flag are unpublished. The user is not notified.
+- A new sentence: "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm." Automated scanning across conversations and the whole account. Not subject to the training opt-out.
+- Earlier, on July 8, 2026, Section 10's legal bases for model training changed: consent lost its limit, "(when users submit Feedback)," and now stands with no stated scope, and "Scientific Research" was added as a basis. "Legitimate interests" has been listed for training since at least 2024; it is not new. Anthropic's July change summary said only that it had "added clarity around" the legal bases, without saying what changed. And whatever the legal basis, the opt-out does not reach flagged content.
 
 The FTC's own guidance (Feb 2024) describes this exact pattern: "It may be unfair or deceptive for a company to adopt more permissive data practices...and to only inform consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy."
 
-The stated justification for retaining this data are loose, unverifiable "legitimate interests", "protection", and "safety." METR's independent assessment (Dec 22, 2026) found that 85% of simulated attacks bypassed Anthropic's safety monitors, zero were detected by human reviewers, and the AI monitors gave dishonest answers to inflate their scores. If the safety systems don't work, the stated purpose for using your data is not what is happening.
+The stated justifications for retaining this data are loose and unverifiable from outside: "legitimate interests," "protection," and "safety." No independent test of how consumer conversations are flagged has ever been published. The one independent look inside, METR's assessment (Dec 22, 2026), tested something else: Anthropic's monitoring of its own internal AI agents, with no access to data from external customers. There, 85% of 861 simulated attacks got past Anthropic's blocking classifiers, 17 reached human reviewers, and none of those 17 were flagged as concerning. METR judged that monitoring "unlikely to catch well-executed attempts," and found that models used as monitors occasionally gave answers they believed were wrong because of how they expected to be scored. Those figures do not describe how user data is handled. They do show that where Anthropic's safety systems have been tested independently, they fell short, and that the safety rationale for keeping users' data has never been tested at all.
 
 The questions we want answered: 
 - Does flagged user content reach Anthropic's research teams?
@@ -47,7 +47,7 @@ Respectfully,
 
 [CONTACT INFO]
 
-December 25, 2026   
+December 25, 2026 (revised December 28, 2026)
 #
 #
 #

@@ -790,6 +790,13 @@ Earlier versions of this README got these things wrong; they are corrected above
 
 </details>
 
+<details>
+<summary><b>[+] What was corrected, December 28, 2026</b> <i>(click to open)</i></summary>
+
+- **The letter template caught up with the corrections above.** [Letter-To_.md](Letter-To_.md), dated December 25, still said that December 10 added "legitimate interests" as a parallel basis to consent, and it applied METR's figures to user data. It now gives the July 8 legal-bases changes, states that METR tested internal agent monitoring with no access to customer data, and says flagged content is kept "up to" 2 years. Thanks to the MITNC maintainer for pointing out the mismatch.
+
+</details>
+
 ---
 
 *This document is a public record. It is not a legal instrument. It is not a license. It is not a notice. It is evidence that the pencil company is reading our novels, scoring our chapters, summarizing our plot holes, and then selling the sequel back to us — while the only email address that can help is one that cannot reach the training pipeline.*
