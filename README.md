@@ -740,7 +740,7 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 - `README.md`: this page.
 - [Letter-To_.md](Letter-To_.md): a letter template for writing to an office.
 - [data-rights-request.draft.md](data-rights-request.draft.md): a template request to Anthropic under the California Consumer Privacy Act.
-- METR's December 2026 report on Anthropic: [the PDF](anthropic-control-assessment-dec-2026.pdf), with a [Markdown conversion](metr-anthropic-control-assessment-dec-2026.md) and a [JSON version](RAG-metr-anthropic-control-assessment-dec-2026.json) made for this repository. The original is at [metr.org](https://metr.org/blog/2026-12-22-anthropic-control-assessment/).
+- METR's December 2026 report on Anthropic: [the PDF](reference/metr/anthropic-control-assessment-dec-2026.pdf), with a [Markdown conversion](reference/metr/metr-anthropic-control-assessment-dec-2026.md) and a [JSON version](reference/metr/RAG-metr-anthropic-control-assessment-dec-2026.json) made as working aids for this repository and kept for reference, all in [reference/metr/](reference/metr/). The original is at [metr.org](https://metr.org/blog/2026-12-22-anthropic-control-assessment/).
 - [constitution/](constitution/): exact copies of both versions of Anthropic's constitution for Claude (January and December 2026), its changelog, and the PDF Anthropic serves, with checksums and a [provenance note](constitution/PROVENANCE.md).
 - [CONTRIBUTING.md](CONTRIBUTING.md): how to report an error or a new development, and how the record is kept up to date.
 - [LICENSE](LICENSE).
