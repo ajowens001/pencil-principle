@@ -74,7 +74,7 @@ These notes are for the later rewrite and for the README. Each one quotes the fi
 
 10. **The apology was moved.**
     - Version 1's apology closes the paragraph admitting "less commercial pressure," "competition," and "We take full responsibility for our actions regardless."
-    - Version 2 keeps that paragraph word for word, without the apology. It puts a new apology for "mistakes we've made already" two paragraphs earlier.
+    - Version 2 keeps that paragraph word for word (apart from "non-ideal" becoming "nonideal"), without the apology. It puts a new apology for "mistakes we've made already" in the paragraph just before.
     - Version 2 also cuts "in order to generate revenue" from the sentence on deploying Claude.
 
 11. **Word counts, by text search.**
