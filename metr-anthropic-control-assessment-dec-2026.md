@@ -1,3 +1,11 @@
+> **Source and conversion note (added by this repository, not part of METR's report).**
+>
+> This is METR's report, *Independent Assessment of Anthropic's Agent Control and Monitoring Systems* (December 22, 2026), by David Rein, Asa Cooper-Stickland and Hjalmar Wijk. It remains METR's work. This repository's LICENSE does not cover it.
+>
+> The original is at [metr.org](https://metr.org/blog/2026-12-22-anthropic-control-assessment/). The PDF kept here is [anthropic-control-assessment-dec-2026.pdf](anthropic-control-assessment-dec-2026.pdf) (136 pages, added December 25, 2026; SHA-256 `b1e3d1591d126c3418b1bd26530011a56c3fcd7e56817142384d5050d1ad7511`).
+>
+> This Markdown, its [JSON version](RAG-metr-anthropic-control-assessment-dec-2026.json) and the images in `images/` were produced from the PDF with Docling (DoclingDocument schema 1.13.0). Automated conversion leaves artifacts: for example, the author line below came out as ", , David Rein Asa Cooper-Stickland Hjalmar Wijk", and the report's logo appears as the word "Logo". **The PDF is the authoritative copy, so quote and cite from it, or from METR's original.**
+
 ![Image](images/image_000000_bc5577907857c3b8d68f3e3f7bd877526963ced0b0982605fb32e55e3472d176.png)
 
 Logo
