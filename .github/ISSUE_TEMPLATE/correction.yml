@@ -1,0 +1,53 @@
+name: Correction
+description: Something on this page is wrong, out of date, or overstated.
+title: "[Correction] "
+labels: ["correction", "needs-source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Confirmed corrections are logged in the README's Corrections section, with credit if you want it.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The section, or a link to the heading (e.g. README.md#2c-...).
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What it says now
+      description: Quote the sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What the source actually shows
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source link
+      description: The company's own page, a court filing, an agency release, or the report itself.
+    validations:
+      required: true
+  - type: input
+    id: archive
+    attributes:
+      label: Archived copy (optional)
+      description: Save the page at https://web.archive.org/save and paste the link here.
+  - type: input
+    id: date
+    attributes:
+      label: Date of the source
+      description: When it was published or took effect.
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit in the Corrections log?
+      options:
+        - "Yes, by my GitHub username"
+        - "No, keep it anonymous"

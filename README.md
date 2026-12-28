@@ -732,9 +732,10 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 - [data-rights-request.draft.md](data-rights-request.draft.md): a template request to Anthropic under the California Consumer Privacy Act.
 - METR's December 2026 report on Anthropic: [the PDF](anthropic-control-assessment-dec-2026.pdf), with a [Markdown conversion](metr-anthropic-control-assessment-dec-2026.md) and a [JSON version](RAG-metr-anthropic-control-assessment-dec-2026.json) made for this repository. The original is at [metr.org](https://metr.org/blog/2026-12-22-anthropic-control-assessment/).
 - [constitution/](constitution/): exact copies of both versions of Anthropic's constitution for Claude (January and December 2026), its changelog, and the PDF Anthropic serves, with checksums and a [provenance note](constitution/PROVENANCE.md).
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to report an error or a new development, and how the record is kept up to date.
 - [LICENSE](LICENSE).
 
-**Contributing:** open an issue with the incident, the date, and a link to a public source. A report without a source stays open in the issue until one is found; it isn't added to this page.
+**Contributing:** corrections are as welcome as new material. Open an issue with the [correction](https://github.com/ajowens001/pencil-principle/issues/new?template=correction.yml) or [new development](https://github.com/ajowens001/pencil-principle/issues/new?template=new-development.yml) form, or ask in [Discussions](https://github.com/ajowens001/pencil-principle/discussions). A report without a source stays open in the issue until one is found; it isn't added to this page. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

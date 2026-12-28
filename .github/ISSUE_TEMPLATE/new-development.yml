@@ -1,0 +1,43 @@
+name: New development
+description: A policy change, ruling, filing, investigation, or news story, about Anthropic or any other AI company.
+title: "[New] "
+labels: ["new-development", "needs-source"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company or body involved
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Quote the exact wording where policy or terms changed.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: When it was published, filed, or took effect.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source link
+      description: The company's own page, a court filing, or an agency release. If you only have a news story, put it below.
+  - type: input
+    id: coverage
+    attributes:
+      label: News coverage (optional)
+  - type: input
+    id: archive
+    attributes:
+      label: Archived copy (optional)
+      description: Save the page at https://web.archive.org/save and paste the link here.
+  - type: input
+    id: sections
+    attributes:
+      label: Which part of the README does it affect? (optional)
