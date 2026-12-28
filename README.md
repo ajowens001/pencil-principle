@@ -9,19 +9,29 @@
 >
 > Owning an AI model ≠ owning, or having an inherent interest in, your customers' ideas analyzed by that model.
 
-**You don't own the pencil you sell us or what we write with it. Get your own ideas.**
+**What this is.** A dated record of how one AI company's consumer privacy terms changed, version by version, from 2024 to December 2026, quoted word for word from its own pages. The case is Anthropic. The method (exact wording, dated versions, a status on every claim) works on any company's terms, and [reports about other companies](https://github.com/ajowens001/pencil-principle/issues/new?template=new-development.yml) are welcome. It sets out what users, officials and reporters can do, and leaves you to check it and decide for yourself.
 
-*Last reviewed: December 26, 2026.* Each factual claim carries a status: 
+**The core finding.** Since December 10, 2026, if your conversations *or account* are flagged for safety review, Anthropic will use your inputs and outputs for model improvement, even if you opted out of training. Every earlier version said "your conversations." The flag criteria are not published, the policy doesn't say you will be told, and Anthropic's own summary of the December changes doesn't mention it. ✅ ([2a](#2a-when-your-data-is-used-for-training-even-if-you-said-no-section-2), [2d](#2d-what-anthropics-change-summaries-say))
+
+**Why you can check it.** Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Every quote links to the document it comes from. When this page gets something wrong, the fix is logged in [Corrections](#corrections). Each factual claim carries a status:
 
 ✅ confirmed at a primary source (the company's own pages, a court, an agency, the report itself) · 
 
 🟡 reported by an established outlet, or only partly confirmed · 
 
-❓ open. Anthropic's policy wording is quoted exactly and dated, because the wording is the evidence. Passages marked **Argument** are the author's reasoning, not findings.
+❓ open. Passages marked **Argument** are the author's reasoning, not findings.
 
-**Reading this for a lawmaker, a regulator or a newsroom?** Section 1 is the summary. [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic. Every quote links to the document it comes from.
+**Start where you are.**
+- **You use Claude:** [what you can do today](#8-what-you-can-do)
+- **You use Claude inside another company's product** (Perplexity, coding tools, office software): [2g](#2g-when-claude-reaches-you-through-another-company)
+- **Lawmaker, regulator or newsroom:** [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic
+- **The whole case in a few minutes:** [Section 1](#1-in-one-minute)
+
+**You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
 *They want you to ignore this or think it daunting to read. Please, give yourself a moment and consider the futures of everyone, **universally**.*
+
+*Last reviewed: December 26, 2026.*
 
 ---
 
