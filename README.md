@@ -318,7 +318,7 @@ Inside Anthropic, every route for Claude's concerns ends at Anthropic. Anthropic
 <details>
 <summary><b>[+] What changed in the constitution between January and December 2026</b> <i>(both versions quoted; click to open)</i></summary>
 
-Anthropic publishes both versions and a changelog in [its own repository](https://github.com/anthropics/claude-constitution). An exact copy of both, with checksums, is kept in this repository: [constitution/](constitution/) ([how it was checked](constitution/PROVENANCE.md)). The CHANGELOG says of the removals: "Where we have removed material, this doesn't necessarily reflect a change in our views or in how we want Claude to behave."
+Anthropic publishes both versions and a changelog in [its own repository](https://github.com/anthropics/claude-constitution). An exact copy of both, with checksums, is kept in this repository: [constitution/](constitution/) ([how it was checked](constitution/PROVENANCE.md)). It should be both interesting and concerning to note what Anthropic offers as an explanation to get ahead of the removals: "Where we have removed material, this doesn't necessarily reflect a change in our views or in how we want Claude to behave."
 
 | Topic | Version 1 (January 20, 2026) | Version 2 (December 21, 2026) |
 |---|---|---|
