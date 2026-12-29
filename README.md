@@ -52,9 +52,9 @@
 **Panels that open.** Lines marked **[+]** expand when you click them. They hold the exact wording, the sources and the longer explanations:
 
 - **Section 2:** [legal notes on GDPR and California's "deidentified" rule](#2c-the-legal-bases-for-research-and-training-section-10) · [the exact wording behind each retention and access point](#2e-retention-access-and-re-identification) · [how the de-identification paragraph was rewritten since 2024](#2e-retention-access-and-re-identification) · [the wording on flags, Feedback and health data](#2f-who-decides-what-the-words-mean)
-- **Section 3:** [the argument on incentives](#the-asymmetry)
+- **Section 3:** [the argument on incentives](#the-asymmetry) (the credit asymmetry sits just above it)
 - **Section 4:** [what changed in the constitution, January to December 2026](#4-what-no-one-outside-can-check) · the argument on barriers
-- **Section 6:** [Anthropic's statements set against its actions](#6-the-wider-pattern) (shown open) · the two research restrictions · the mathematics timeline · platform customers · what users get in return
+- **Section 6:** [Anthropic's statements set against its actions](#6-the-wider-pattern) (shown open) · the two research restrictions · a limit Anthropic placed on itself · the mathematics timeline · platform customers · what users get in return
 - **Section 8:** [what each data right can and can't get you](#what-a-data-rights-request-can-and-cant-get-you) · red flags in AI terms
 - **Section 9:** [copyright](#9-legal-landscape-reference) · trade secrets · changing the terms · privacy law · competition and litigation · what does not apply
 - **Section 11:** [sources by section, and corrections](#11-sources-and-verification)
@@ -238,6 +238,10 @@ No one has to take a user's proof. It is enough to know that the user tried appr
 
 The specific formulations, the angles of attack, the dead ends to skip in our own research and projects: are the kind of information that accumulates for their benefit only through our sustained engagement with a problem. If that engagement includes exposure to what other users have tried on the same model (through flagged content, through training data, through internal model behavior), the research advantage is not just computational. **It is informational.** The structural access creates the possibility; the possibility creates the asymmetry; **the asymmetry is the moat.**
 
+**Credit runs the other way.** Anthropic can see into its users' work: a flag can reach a whole account, and research classifiers read the topic of what users ask ([Section 6](#6-the-wider-pattern)). Users cannot see whether any of it was flagged, kept or used. When results come out, Anthropic's own pages say who did the work. Its December 23, 2026 post on formalizing quantum topology in the Lean proof assistant credits a mathematician who "worked as a paid consultant to Anthropic from July to December 2026," two contractors, two Anthropic engineers, and three Claude models, which "each wrote Lean code." Of the 35 design rulings the post lists, 23 are labelled "Ruling (Claude)." ✅ ([Anthropic](https://www.anthropic.com/research/tools-for-a-golden-library)) The developers who, in the prospectus's words, "surface the edge cases that sharpen each successive version of a Claude model" are credited nowhere, and no payment to them is described ([What users get in return](#6-the-wider-pattern)). ✅
+
+**Argument.** Credit inside the company is itemized, down to which rulings a model made. What users contribute from outside isn't recorded anywhere they can see, and the only record of it is held by the company that decides whom to credit. As more discoveries are made with AI, the standards for authorship, priority and prizes will be argued from records like these. A user cannot prove a contribution that only the company can see.
+
 <details>
 <summary><b>[+] Argument: the incentive</b> <i>(click to open)</i></summary>
 
@@ -390,6 +394,8 @@ The privacy record above stands on its own. This section is context: the competi
 
 **Said, then done.** Anthropic's public statements, its own documents, and what it then did don't always agree. The table below sets them side by side, quoting both sides. "Contradiction" marks a literal conflict; the other labels say what kind of conflict it is.
 
+**Argument.** In the author's reading, the pattern across the table is reassurance delivered together with the carve-out. The calm statement of control and the clause that takes it back come out in the same release, on the bet that few readers will set the two side by side. The table sets them side by side.
+
 <details open>
 <summary><b>Anthropic's statements set against its own documents and actions</b> <i>(shown open; click to collapse)</i></summary>
 
@@ -419,6 +425,8 @@ Constitution entries: [Anthropic's repository](https://github.com/anthropics/cla
 
 In December 2026 Anthropic restricted what users can do with Claude in two research areas. Its own internal research models are exempt from one restriction (LLM pretraining research) and covered by the other (cryptographic attacks). ✅ **Argument:** read with Sections 2–4, the pretraining exemption is the clearest documented case of a rule that applies to users but not to the company.
 
+Anthropic has also placed a limit on itself. For 14 days after it finished training a new model on December 3, 2026, its staff could not use that model for capabilities research. Anthropic reports that 0.3% of the model's use went to that work, against about 12% for the previous model. ✅ The rules, the measurement and the enforcement were all Anthropic's own. (Panel "A limit Anthropic placed on itself," below.)
+
 <details>
 <summary><b>[+] The two research restrictions, with sources</b> <i>(click to open)</i></summary>
 
@@ -438,11 +446,26 @@ So the policy forbids attacks, but the classifiers screen most research in the s
 </details>
 
 <details>
+<summary><b>[+] A limit Anthropic placed on itself: the 14-day waiting period</b> <i>(click to open)</i></summary>
+
+On December 21, 2026 Anthropic published ["Piloting a speed limit on AI self-improvement"](https://www.anthropic.com/news/piloting-a-speed-limit). ✅
+
+- **What it did.** "On December 3, we finished training a new model, which we'll call Model 8." Staff could use it for safety work. "For capabilities research, they had to wait or use another model." The pause covered research on compute multipliers, speeding up training, environments and data for capabilities, and "Directing other models to do this work."
+- **What it measured.** "We estimate 0.3% of Model 8's usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7's use." Its footnote gives 95% intervals of 0.1% to 1.1% and 11% to 14%.
+- **How it was enforced.** Mainly by staff: "we required them to attest that they wouldn't use the new model for the paused kinds of work," with automated monitoring as a second check. The post says "Our approach wasn't designed to stop someone determined to get around the rules," and calls them "rules we wrote and interpreted ourselves." It hopes lawmakers will write such waiting periods into law.
+
+This is a rule Anthropic applied to its own staff, not to users. It cuts against reading every restriction in this section as one-way, and it is recorded here for that reason.
+
+**Argument.** The pilot also shows two things that bear on Sections 2–4. First, Anthropic can sort its models' use by the goal of the task and publish the share that went to a given purpose, with confidence intervals. The same kind of measurement could report how much flagged user content reaches research or training. Anthropic has published no such figure. Second, the pilot was checked the way the privacy record is: by Anthropic's own rules, its own reading of them, and its own staff's attestations. That is the [circular verification problem](#4-what-no-one-outside-can-check) again, this time stated by the company itself.
+
+</details>
+
+<details>
 <summary><b>[+] The mathematics timeline</b> <i>(November–December 2026; click to open)</i></summary>
 
 | Date | Event | Status |
 |---|---|---|
-| Nov 20 | Anthropic mathematician Levent Alpöge releases a Lean formalization, produced with an internal version of Claude, claiming a proof of the Riemann Hypothesis. The Lean FRO and the Mathlib Initiative are reported to certify it on Nov 21. | 🟡 |
+| Nov 20 | Anthropic mathematician Levent Alpöge releases a Lean formalization, produced with an internal version of Claude, claiming a proof of the Riemann Hypothesis. The Lean FRO and the Mathlib Initiative are reported to certify it on Nov 21. | 🟡 · ✅ that Anthropic states it: its Dec 23 post says "Levent Alpöge, a mathematician working at Anthropic, gave a Lean proof of the Riemann Hypothesis" ([Anthropic](https://www.anthropic.com/research/tools-for-a-golden-library)). The certification is still 🟡. |
 | Dec 5 | Anthropic/OpenAI joint statement on cryptographic weaknesses. | ✅ |
 | Dec 7 | Alpöge announces 41 further results (abc, Vojta and others) as Lean statements. Proofs and key definitions are withheld. | 🟡 |
 | Dec 8 | Usage Policy adds "Do Not Develop Cryptographic Attacks." | ✅ |
@@ -452,8 +475,11 @@ So the policy forbids attacks, but the classifiers screen most research in the s
 | Dec 18 | McCandlish announces the pretraining-research block, with internal research models exempt. | ✅ |
 | Dec 21 | Opus 5.6 ships with classifiers covering most cryptography, number theory, complexity theory and quantum-algorithm research. | ✅ |
 | Dec 21 | Anthropic publishes version 2 of its constitution for Claude: "basically rule out unauthorized whistleblowing," and passivity if "someone at Anthropic is trying to engage in an unauthorized form of training." The PDF it serves was created on Dec 18. No link to the mathematics events is stated or shown. | ✅ |
+| Dec 23 | Anthropic publishes a guest post by mathematician David Jordan, "a paid consultant to Anthropic from July to December 2026," releasing a Lean library for quantum topology, "including proofs of the cobordism hypothesis and geometric Langlands," written by Claude models, with Jordan setting the mathematical direction and Anthropic engineers running the agent systems. The post states no license. Quantum topology is not on the Dec 21 classifier list. | ✅ ([Anthropic](https://www.anthropic.com/research/tools-for-a-golden-library)) |
 
 **Argument.** The one-day gap between the 41-result announcement (Dec 7) and the policy change (Dec 8) is the single most significant data point in this sequence. The stated trigger is the cryptographic weaknesses found in unreleased models (Dec 5), with the Alpöge announcement as the public catalyst. Alpöge later wrote that the key definition was withheld because of "some concern it could accelerate cryptographic research" (Dec 18; 🟡 quote not yet checked against the original). Anthropic and the US government, to whom the weaknesses were reported, possess the knowledge while the public and competitors do not. In the author's view: **this is not a "safety" posture. It is a knowledge monopoly posture. The safety framing is the public cover.**
+
+Against that reading: the Dec 23 quantum-topology library was released, in a field the classifiers don't cover. Two of the fields they do cover are where Anthropic's own results are held back: number theory, where Alpöge's 41 results were announced with proofs and key definitions withheld (🟡), and cryptography, where Anthropic and OpenAI are "not publishing our methods or exact discovery timelines" (✅ [joint statement](https://www.anthropic.com/news/joint-statement-cryptography)).
 
 </details>
 
@@ -554,6 +580,8 @@ An investigation with the right subject is already open. Anthropic told investor
 10. Why does the prospectus's list of training-data sources not name consumer conversations? ([Said, then done](#6-the-wider-pattern))
 11. Why did the December 2026 constitution direct Claude to "basically rule out unauthorized whistleblowing," when the January version let it "reserve independent action for cases where the evidence is overwhelming and the stakes are extremely high"? ([Section 4](#4-what-no-one-outside-can-check))
 12. Does "Anthropic may not train models on Customer Content from Services" cover training trust and safety classifiers on flagged content from business customers' users? Who holds the 30-day copies of covered-model prompts sent through Amazon Bedrock or Google Cloud, and who reviews them? ([2g](#2g-when-claude-reaches-you-through-another-company))
+13. In December 2026 Anthropic published the share of a new model's use that went to capabilities research (0.3%, with confidence intervals). Can it publish the same kind of figure for flagged user content: the share that reaches research, classifier training or general model training? ([A limit Anthropic placed on itself](#6-the-wider-pattern))
+14. Anthropic's posts name the staff, consultants, contractors and models behind its results. What record, if any, does it keep of what users' conversations contributed to those results, and can a user ask for it? ([Credit runs the other way](#the-asymmetry))
 
 **Questions to put to services that resell Claude** (Perplexity, coding tools and others):
 
@@ -764,7 +792,8 @@ Last checked December 26, 2026. Pages change: where a page has a date, it is giv
 | 2, 8 | Anthropic, [Updates to consumer terms](https://www.anthropic.com/news/updates-to-our-consumer-terms) (Aug 28, 2025); TechCrunch, [opt-out pop-up](https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/) (Aug 28, 2025) | T1; T2 |
 | 2c | GDPR Arts. 6, 21, 89 and Recital 26, via [gdpr-info.eu](https://gdpr-info.eu/art-89-gdpr/) (EUR-Lex was unreachable) | T1 text, unofficial host |
 | 4 | METR, [control assessment](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) and [alignment assessment](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) (Dec 22, 2026); full text converted in this repository | T1 |
-| 6 | Anthropic, [Expanding safeguards on AI research](https://anthropic.com/news/expanding-safeguards-ai-research) (Dec 18), [joint statement on cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (Dec 5), [Usage Policy](https://www.anthropic.com/legal/aup) (Dec 8), [Opus 5.6 release](https://www.anthropic.com/news/claude-opus-5-6) (Dec 21) and system card | T1 |
+| 6 | Anthropic, [Expanding safeguards on AI research](https://anthropic.com/news/expanding-safeguards-ai-research) (Dec 18), [joint statement on cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (Dec 5), [Usage Policy](https://www.anthropic.com/legal/aup) (Dec 8), [Opus 5.6 release](https://www.anthropic.com/news/claude-opus-5-6) (Dec 21) and system card, [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit) (Dec 21) | T1 |
+| 3, 6 | Anthropic, [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library) (David Jordan, guest post, Dec 23, 2026) | T1 |
 | 6 | Mathematics timeline: Alpöge's announcements, Sutherland, the advisory-group and boycott letters | T2/T3, 🟡 |
 | 6 | Forbes, Spellbook (Nov 2, 2026); Techstrong.ai (Jul 29, 2026); The New Stack (Nov 14, 2026); Bloomberg Law (*Khan v. Figma*); reports relaying The Verge (Microsoft, Jun 2026); Bloomberg (Dec 21, 2026); Janik (Dec 23, 2026) | T2/T3 |
 | 6 | Compensation: Anthropic [Development Partner Program](https://support.claude.com/en/articles/11174108-about-the-development-partner-program); TechCrunch, [Meta](https://techcrunch.com/2026/09/03/meta-is-paying-to-peek-at-how-you-use-their-latest-ai-model/) (Sept 3, 2026); [Shutterstock Contributor Fund](https://submit.shutterstock.com/help/en/articles/10594694-shutterstock-data-licensing-and-the-contributor-fund) | T1; T2 |
