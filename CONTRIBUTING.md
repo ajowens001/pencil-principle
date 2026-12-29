@@ -35,6 +35,7 @@ When a source is upgraded, for example when a 🟡 news report is confirmed by t
 These rules keep updates small when something changes:
 
 - **Write absolute dates, not relative ones.** Write "as of December 28, 2026," not "currently" or "recently." An absolute date stays true. A relative one goes stale without anyone noticing.
+- **Name the source, not the search.** Say what a claim rests on ("the Authors Guild's account of the order," "as described in the senator's release") and give its status mark. Don't describe how or where it was checked: which sites loaded, which were blocked, what tools were used. That belongs in the issue or the commit message, not on the page.
 - **Change only what the new fact touches.** A breaking story changes the sections it affects, plus one entry in the Corrections log if an earlier claim was wrong. No other part of the page has to be redated.
 - **Log corrections, not every edit.** Git already keeps every edit, with its date, in the [commit history](https://github.com/ajowens001/pencil-principle/commits/main). The Corrections log is only for claims that turned out wrong.
 - **"Last reviewed"** at the top of the README means a full pass over every claim. It is not updated for spot fixes.
