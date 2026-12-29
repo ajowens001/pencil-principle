@@ -1,0 +1,51 @@
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Something on the page should be adjusted, added or reconsidered.** Interpretations, disagreements and missing angles are welcome here. If you already have a primary source showing a factual error, the [correction form](https://github.com/ajowens001/pencil-principle/issues/new?template=correction.yml) is faster.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options:
+        - Something is missing
+        - Something is overstated
+        - Something is understated
+        - The wording is unclear
+        - I disagree with an argument
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where on the page?
+      description: A section number or a link to the heading.
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now (optional)
+      description: Quote it.
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and why
+    validations:
+      required: true
+  - type: dropdown
+    id: basis
+    attributes:
+      label: What is this based on?
+      multiple: true
+      options:
+        - A document I can link
+        - My own experience
+        - Something reported elsewhere
+        - My own reasoning
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links (optional)

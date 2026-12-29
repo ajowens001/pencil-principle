@@ -1,0 +1,69 @@
+title: "[Building on Claude] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **For anyone building on Claude:** through Anthropic's API, Amazon Bedrock, Google Cloud, Microsoft Foundry, a product that resells Claude, or Claude tools at work. Your users' words can pass through more than one company's terms, and they may never know which ([README, 2g](https://github.com/ajowens001/pencil-principle#2g-when-claude-reaches-you-through-another-company)).
+
+        **Before you post.** This is public. Leave out customer data, credentials, API keys, and the confidential terms of any contract. If you work at Anthropic or under a confidentiality agreement, don't post confidential material here: a public post is not one of the channels whistleblower law lists. The README's [Section 4](https://github.com/ajowens001/pencil-principle#who-holds-the-evidence-and-who-could-destroy-it) names the ones it does.
+  - type: dropdown
+    id: route
+    attributes:
+      label: How do you reach Claude?
+      multiple: true
+      options:
+        - Anthropic's API directly
+        - Amazon Bedrock
+        - Google Cloud
+        - Microsoft Foundry
+        - Through another company's product
+        - Claude apps or Claude Code for work
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: terms
+    attributes:
+      label: Which terms govern your data?
+      options:
+        - Anthropic's commercial terms
+        - Anthropic's consumer terms
+        - A cloud provider's terms
+        - A reseller's terms
+        - More than one of these
+        - I don't know, and that's part of the problem
+    validations:
+      required: true
+  - type: textarea
+    id: users
+    attributes:
+      label: What do your own users know?
+      description: What do you tell them about where their words go, how long they're kept, and whether a safety flag could reach them? What can't you tell them, because you don't know?
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: What did you find out, or fail to find out?
+      description: Answers from support, contract negotiations, documentation, data-rights requests. Quote exact wording where you can.
+  - type: textarea
+    id: verify
+    attributes:
+      label: What would let you check it, without taking anyone's word?
+      description: A log, an audit right, a notice, a contract clause, a technical control. What would you need to see?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links (optional)
+      description: Documentation, terms, or public posts. Add an archived copy from https://web.archive.org/save where you can.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I've left out customer data, credentials and confidential contract terms.
+          required: true
+        - label: I've made no claims about private individuals.
+          required: true

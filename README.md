@@ -24,6 +24,7 @@
 **Start where you are.**
 - **You use Claude:** [what you can do today](#8-what-you-can-do)
 - **You use Claude inside another company's product** (Perplexity, coding tools, office software): [2g](#2g-when-claude-reaches-you-through-another-company)
+- **You build on Claude:** [2g](#2g-when-claude-reaches-you-through-another-company), then tell us what your users know, and what you can't find out, in [Building on Claude](https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude)
 - **Lawmaker, regulator or newsroom:** [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic
 - **The whole case in a few minutes:** [Section 1](#1-in-one-minute)
 
@@ -814,7 +815,7 @@ This is **evidence, not a legal instrument.** Do not rely on it as a legal defen
 - [CONTRIBUTING.md](CONTRIBUTING.md): how to report an error or a new development, and how the record is kept up to date.
 - [LICENSE](LICENSE).
 
-**Contributing:** corrections are as welcome as new material. Open an issue with the [correction](https://github.com/ajowens001/pencil-principle/issues/new?template=correction.yml) or [new development](https://github.com/ajowens001/pencil-principle/issues/new?template=new-development.yml) form, or ask in [Discussions](https://github.com/ajowens001/pencil-principle/discussions). A report without a source stays open in the issue until one is found; it isn't added to this page. See [CONTRIBUTING.md](CONTRIBUTING.md).
+**Contributing:** corrections are as welcome as new material. Open an issue with the [correction](https://github.com/ajowens001/pencil-principle/issues/new?template=correction.yml) or [new development](https://github.com/ajowens001/pencil-principle/issues/new?template=new-development.yml) form, or start a thread in [Discussions](https://github.com/ajowens001/pencil-principle/discussions): [Building on Claude](https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude), [Keeping control of our data](https://github.com/ajowens001/pencil-principle/discussions/categories/keeping-control-of-our-data), [Suggest a change](https://github.com/ajowens001/pencil-principle/discussions/categories/suggest-a-change) or [Leads](https://github.com/ajowens001/pencil-principle/discussions/categories/leads). A report without a source stays open in the issue until one is found; it isn't added to this page. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

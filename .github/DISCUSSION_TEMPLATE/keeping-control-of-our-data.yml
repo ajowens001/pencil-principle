@@ -1,0 +1,65 @@
+title: "[Control] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **How do we keep control of who has interest in, or access to, our data, without having to trust the words written to let it happen?** Bring a mechanism, a precedent, or a hole in one. Ideas are welcome half-formed. The questions below are there to make them checkable.
+
+        The README's [eight tests](https://github.com/ajowens001/pencil-principle#5-the-pencil-principle-eight-tests) and [what would fix it](https://github.com/ajowens001/pencil-principle#7-what-would-fix-it) are a starting point, not the limit.
+  - type: dropdown
+    id: gap
+    attributes:
+      label: Which gap does this address?
+      multiple: true
+      options:
+        - Notice when content or an account is flagged
+        - Published flag criteria
+        - The line between safety review, research and training
+        - Retention tied to a stated purpose
+        - Logs of who accessed what, and why
+        - Re-identification of "de-identified" data
+        - Preserving records while investigations run
+        - Credit for what users contribute
+        - Terms that change without notice
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: The idea
+      description: What should exist, and who would run it?
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: How would someone outside the company check that it works?
+      description: If the only proof is the company's own word, say so. That is the problem this repository documents.
+    validations:
+      required: true
+  - type: textarea
+    id: gamed
+    attributes:
+      label: How could it be worded around?
+      description: Broad definitions, "as appropriate," "legitimate interests," a new purpose added later. How would the idea hold up against the language the company writes?
+    validations:
+      required: true
+  - type: textarea
+    id: precedent
+    attributes:
+      label: Precedent (optional)
+      description: Has another field done this? For example, finance's information barriers between research and banking (FINRA Rule 2241), or court-ordered deletion of models built from improperly used data.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who could make it happen? (optional)
+      multiple: true
+      options:
+        - Users themselves
+        - Companies building on Claude
+        - Anthropic or other AI companies
+        - Lawmakers
+        - Regulators
+        - Courts
+        - Standards bodies or auditors

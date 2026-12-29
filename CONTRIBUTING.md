@@ -6,7 +6,14 @@ This repository is a dated public record. It is only worth anything if it is acc
 
 1. **Report an error.** Open an issue with the [correction form](https://github.com/ajowens001/pencil-principle/issues/new?template=correction.yml). Say where the claim is, what it says, and what the source actually shows.
 2. **Report a new development.** A policy change, a ruling, a filing, an investigation, or a news story, about Anthropic or any other AI company. Use the [new development form](https://github.com/ajowens001/pencil-principle/issues/new?template=new-development.yml).
-3. **Ask or discuss.** For questions, interpretations, or anything that isn't a sourced claim yet, use [Discussions](https://github.com/ajowens001/pencil-principle/discussions).
+3. **Discuss.** For anything that isn't a sourced claim yet, use [Discussions](https://github.com/ajowens001/pencil-principle/discussions). Each category has a short form:
+   - **[Building on Claude](https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude)**: you build on Claude or use it at work. What do your users know about where their words go, and what can't you find out?
+   - **[Keeping control of our data](https://github.com/ajowens001/pencil-principle/discussions/categories/keeping-control-of-our-data)**: mechanisms, precedents and holes in them. Every idea is asked the same two questions: how would someone outside the company check that it works, and how could it be worded around?
+   - **[Suggest a change](https://github.com/ajowens001/pencil-principle/discussions/categories/suggest-a-change)**: something on the page should be adjusted, added or reconsidered.
+   - **[Leads](https://github.com/ajowens001/pencil-principle/discussions/categories/leads)**: something that belongs in the record, still looking for its primary source. Once one is found, it moves to an issue.
+   - **Q&A**: questions about the record or how to use it.
+
+**Don't post anything confidential.** That means customer data, credentials, contract terms, or material you're bound to keep private. If you work at an AI company, a public post is not one of the channels whistleblower law lists; the README's [Section 4](README.md#who-holds-the-evidence-and-who-could-destroy-it) names the ones it does.
 
 Disagreement is welcome. Personal attacks, and claims about private individuals, are not.
 

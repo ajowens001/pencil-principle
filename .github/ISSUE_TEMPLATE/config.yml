@@ -1,5 +1,14 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Questions and discussion
-    url: https://github.com/ajowens001/pencil-principle/discussions
-    about: For questions, interpretations, or anything that isn't a sourced claim yet.
+  - name: Building on Claude
+    url: https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude
+    about: You build on Claude, or use it at work. What do your users know, and what can't you find out?
+  - name: Keeping control of our data
+    url: https://github.com/ajowens001/pencil-principle/discussions/categories/keeping-control-of-our-data
+    about: Ideas for controlling who has access to our data that don't depend on trusting the company's wording.
+  - name: Suggest a change
+    url: https://github.com/ajowens001/pencil-principle/discussions/categories/suggest-a-change
+    about: Something on the page should be adjusted, added or reconsidered, but you don't have a primary source yet.
+  - name: Leads
+    url: https://github.com/ajowens001/pencil-principle/discussions/categories/leads
+    about: Something that belongs in the record, still looking for its source.

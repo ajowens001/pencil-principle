@@ -1,0 +1,42 @@
+title: "[Lead] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Seen something that belongs in the record, but don't have the primary source yet?** Post it here. Others can help find the company's own page, the filing, or the report. A lead isn't added to the README until a source is found; once it is, it moves to an issue. See [CONTRIBUTING](https://github.com/ajowens001/pencil-principle/blob/main/CONTRIBUTING.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you see?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When and where
+      description: The date, and where you saw it (a site, a newsletter, a post, a conversation).
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links you have
+      description: Even a secondary one. Add an archived copy from https://web.archive.org/save where you can.
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How sure are you?
+      options:
+        - I've seen the primary source myself
+        - An established outlet reported it
+        - I saw it in a digest, summary or social post
+        - I heard it, unconfirmed
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I've made no claims about private individuals, and posted nothing confidential.
+          required: true
