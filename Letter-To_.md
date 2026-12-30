@@ -3,9 +3,9 @@
 #
 [RECIPIENT NAME / OFFICE]
 
-I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAKER], [TEACHER]. I am writing to you because of a specific, documentable sequence of events at [ENTITY] that I believe falls within your jurisdiction / authority / area of coverage, and because the mechanism by which it operates is not visible to the people it affects.
-
 ***Re: Anthropic's Dec 10, 2026 privacy policy changes***
+
+I am an independent [DEVELOPER], [RESEARCHER], [STUDENT], [ENGINEER], [POLICYMAKER], [TEACHER]. I am writing to you because of a specific, documentable sequence of events at [ENTITY] that I believe falls within your jurisdiction / authority / area of coverage, and because the mechanism by which it operates is not visible to the people it affects.
 
 You own a pencil factory built on the backs and domain of someone else. You sell pencils to novelists around the globe. You see every page they write. You then publish a sequel to one of the novels you read, under your name, and eventually sell it back to them. You made it because you had, or found inspiration for, a 'legitimate interest' that aligns, misdirecting them away from **how** the material for the sequel was obtained and written, and tell them it's 'for the safety of the paper.'
 
@@ -17,21 +17,24 @@ That is the documented sequence of events at Anthropic, and the specific mechani
 
 The FTC's own guidance (Feb 2024) describes this exact pattern: "It may be unfair or deceptive for a company to adopt more permissive data practices...and to only inform consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy."
 
+The FTC has already issued Anthropic a civil investigative demand about its "consumer protection, data protection, and privacy practices," by Anthropic's own account to investors (October 2026). The records that investigation needs have an expiry date. Anthropic keeps flagged content for up to 2 years and classification scores for up to 7. No one at the company has to decide to destroy anything: the retention schedule, published in advance and lawful until a duty to preserve applies, does it on its own. Content flagged in December 2024 reaches the 2-year limit this month. The scores outlive the content they judged by up to five years, so the company's verdict survives the only record a user could use to contest it. Unless routine deletion has been suspended, the evidence behind the questions below is expiring while they are asked.
+
 The stated justifications for retaining this data are loose and unverifiable from outside: "legitimate interests," "protection," and "safety." No independent test of how consumer conversations are flagged has ever been published. The one independent look inside, METR's assessment (Dec 22, 2026), tested something else: Anthropic's monitoring of its own internal AI agents, with no access to data from external customers. There, 735 of 861 simulated attack injections (85%) got past Anthropic's blocking classifiers, 17 were surfaced to human reviewers, and none of those 17 were flagged as concerning. METR judged that monitoring "unlikely to catch well-executed attempts," and found that models used as monitors occasionally gave answers they believed were wrong because of how they expected to be scored. Those figures do not describe how user data is handled. They do show that where Anthropic's safety systems have been tested independently, they fell short, and that the safety rationale for keeping users' data has never been tested at all.
 
 The questions we want answered: 
 1. Does flagged user content (Inputs/Outputs) reach Anthropic's research teams, and if so, under which specific policy clause and for what purpose? ⁠
 2. What exactly is encompassed by the terms Inputs and Outputs, what are they processed for, and which specific clauses define that scope? ⁠
 3. How long are Inputs and Outputs retained and processed under each claim, and is that duration stated explicitly rather than in broad language?
-4. At what points is data processed, and is there any notification to the user at those points?
-5. What specific controls do users have over who accesses their data, and what are the documented limits of those controls?
-6. Is there any mechanism requiring a company to request per-instance permission when it claims "legitimate interest," or is the current model opt-out only?
-7. If a user objects to processing that was not requested, permitted, externally verifiable, or audited, what is the specific, documented recourse?
-8. Which agencies are responsible for overseeing these data practices, and what specific transparency obligations do they impose?
-9. What concrete accountability mechanisms exist beyond fines for responsible parties, and how can a user invoke them?
-10. What is the specific purpose of the "Policy Development, Competition" role, and which of Anthropic's current practices - team member and model-access exclusions, pacing advocacy, data retention, etc. - does it address? ✅ [listing](https://job-boards.greenhouse.io/anthropic/jobs/5508116008), read December 26, 2026)*
-11. Given that Anthropic's S-1 identifies antitrust risk from its own safety-coordination advocacy, what accountability does that create for users whose data is processed under those same commercial terms?
-12. Why would you truly allow a culture wherein researchers, developers or inventors are fearful of continuing to build for humanity?
+4. Since the FTC's civil investigative demand in October 2026, has Anthropic suspended routine deletion of flag records, classifier scores, and access logs for flagged content, and who made that decision?
+5. At what points is data processed, and is there any notification to the user at those points?
+6. What specific controls do users have over who accesses their data, and what are the documented limits of those controls?
+7. Is there any mechanism requiring a company to request per-instance permission when it claims "legitimate interest," or is the current model opt-out only?
+8. If a user objects to processing that was not requested, permitted, externally verifiable, or audited, what is the specific, documented recourse?
+9. Which agencies are responsible for overseeing these data practices, and what specific transparency obligations do they impose?
+10. What concrete accountability mechanisms exist beyond fines for responsible parties, and how can a user invoke them?
+11. What is the specific purpose of the "Policy Development, Competition" role, and which of Anthropic's current practices - team member and model-access exclusions, pacing advocacy, data retention, etc. - does it address? ✅ [listing](https://job-boards.greenhouse.io/anthropic/jobs/5508116008), read December 26, 2026)*
+12. Given that Anthropic's S-1 identifies antitrust risk from its own safety-coordination advocacy, what accountability does that create for users whose data is processed under those same commercial terms?
+13. Why would you truly allow a culture wherein researchers, developers or inventors are fearful of continuing to build for humanity?
 
 The flagging criteria are unpublished. The volume is undisclosed. The overlap between "approved reviewers" and research staff is not documented. The only verification path is Anthropic's own claims of accountability during their self-reporting, through the same policy documents that have a documented pattern of retroactive language shifts. The party whose conduct is in question is the only party with access to the evidence. This is not a burden-of-proof problem. It is a circular verification and accountability problem.
 
@@ -48,7 +51,7 @@ Respectfully,
 
 [CONTACT INFO]
 
-December 25, 2026 (revised December 28, 2026)
+December 25, 2026 (revised December 30, 2026)
 #
 #
 #
