@@ -1,6 +1,7 @@
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 [![Frozen: MITNC-1.0](https://img.shields.io/badge/Frozen-MITNC--1.0-lightgrey.svg)](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)
 
+*Last reviewed: December 30, 2026.*
 # The Pencil Principle
 
 > Owning a pencil factory ≠ owning, or having an inherent interest in, the novels being actively written with your pencils.
@@ -22,17 +23,15 @@
 ❓ open. Passages marked **Argument** are the author's reasoning, not findings.
 
 **Start where you are.**
-- **You use Claude:** [what you can do today](#8-what-you-can-do)
-- **You use Claude inside another company's product** (Perplexity, coding tools, office software): [2g](#2g-when-claude-reaches-you-through-another-company)
-- **You build on Claude:** [2g](#2g-when-claude-reaches-you-through-another-company), then tell us what your users know, and what you can't find out, in [Building on Claude](https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude)
-- **Lawmaker, regulator or newsroom:** [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic
-- **The whole case in a few minutes:** [Section 1](#1-in-one-minute)
+- **You use a model provided by an AI company (like Claude, or "Model 8"):** [what you can do today](#8-what-you-can-do)
+- **You use a model inside another company's product** (Perplexity, coding tools, office software): [2g](#2g-when-claude-reaches-you-through-another-company)
+- **You build on models or services offered by another company (Perplexity, Anthropic, GitHub, etc.):** [2g](#2g-when-claude-reaches-you-through-another-company), then tell us what your users know, and what you can't find out, in [Building on Claude](https://github.com/ajowens001/pencil-principle/discussions/categories/building-on-claude)
+- **Lawmakers, regulators or newsrooms:** [Section 7](#what-lawmakers-regulators-and-reporters-can-do) sets out what each office can do, with questions ready to send to Anthropic
+- **The whole case in a nutshell:** [Section 1](#1-in-one-minute)
 
 **You don't own the pencil you sell us or what we write with it. Get your own ideas.**
 
 *They want you to ignore this or think it daunting to read. Please, give yourself a moment and consider the futures of everyone, **universally**.*
-
-*Last reviewed: December 28, 2026, against the sources kept in this repository and the README's own record. Quotes from live web pages were last checked December 26, 2026.*
 
 ---
 
