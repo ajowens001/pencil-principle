@@ -580,8 +580,8 @@ We found no AI developer that pays consumers cash for chat data used in training
 9. **Disclosure one layer out.** Require services that resell Claude to say which model providers receive users' words, by which route and for how long, and to pass any flag on to the user it concerns ([2g](#2g-when-claude-reaches-you-through-another-company)).
 10. **A training record that outlasts the model.** Keep every data point a model was trained on, traceable to its original, outside the company's control, for as long as the model is in use. Without it, a model can be released before anyone asks what it was trained on, and by the time anyone asks, the company can say the source is gone. **Argument**; the full proposal is in the panel below.
 
-<details>
-<summary><b>[+] A training record that outlasts the model: the proposal in full</b> <i>(Argument; click to open)</i></summary>
+<details open>
+<summary><b>[+] A training record that outlasts the model: the proposal in full</b> <i>(shown open; click to collapse)</i></summary>
 
 **The gap.** Models ship faster than retention windows close. A model can go on sale within weeks of its training data being collected, and keep selling long after every record of that data has expired on schedule ([no one has to shred anything](#who-holds-the-evidence-and-who-could-destroy-it)). Once only de-identified traces remain inside the model, the company can say, accurately, that the source data no longer exists. An investigation then depends on evidence the company alone decided not to keep, and any revenue the model earned in the meantime has already been earned. Each provision below is written to work even if the company acts in bad faith.
 
